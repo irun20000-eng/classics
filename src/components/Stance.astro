@@ -1,0 +1,56 @@
+---
+interface Props {
+  workId: string;
+  questionId: string;
+  views: [{ name: string }, { name: string }];
+  third?: { choice: string };
+}
+const { workId, questionId, views, third } = Astro.props;
+const choices = [
+  { value: 'view-0', label: views[0].name },
+  { value: 'view-1', label: views[1].name },
+  ...(third ? [{ value: 'third', label: third.choice }] : []),
+];
+---
+<div class="stance" data-work={workId} data-question={questionId}>
+  <p class="stand-q">지금 생각은 어느 쪽에 가까운가요</p>
+  <div class="choices" role="group" aria-label="내 생각 고르기">
+    {choices.map((c) => (
+      <button type="button" aria-pressed="false" data-value={c.value}>{c.label}</button>
+    ))}
+  </div>
+  <p class="saved" aria-live="polite"></p>
+</div>
+
+<script>
+  const SAVED = '기록했습니다. 생각이 바뀌면 언제든 다시 고르세요.';
+  const NOT_SAVED = '이 브라우저에는 기록할 수 없어, 이 화면에서만 표시됩니다.';
+
+  document.querySelectorAll<HTMLElement>('.stance').forEach((box) => {
+    const key = `classics:stance:${box.dataset.work}:${box.dataset.question}`;
+    const buttons = Array.from(box.querySelectorAll<HTMLButtonElement>('.choices button'));
+    const saved = box.querySelector<HTMLElement>('.saved');
+
+    const press = (value: string | undefined) =>
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.value === value)));
+
+    try {
+      press(localStorage.getItem(key) ?? undefined);
+    } catch {
+      // 저장소를 못 쓰는 브라우저에서는 복원 없이 넘어간다.
+    }
+
+    buttons.forEach((b) =>
+      b.addEventListener('click', () => {
+        press(b.dataset.value);
+        let ok = true;
+        try {
+          localStorage.setItem(key, b.dataset.value ?? '');
+        } catch {
+          ok = false;
+        }
+        if (saved) saved.textContent = ok ? SAVED : NOT_SAVED;
+      }),
+    );
+  });
+</script>

@@ -1,0 +1,17 @@
+---
+interface Props {
+  questions: { id: string; ask: string; pairing: string }[];
+}
+const { questions } = Astro.props;
+// 스키마가 물음을 3~8개로 제한한다.
+const numerals = ['', '', '', '셋', '넷', '다섯', '여섯', '일곱', '여덟'];
+---
+<section id="asks" aria-labelledby="asks-h" class="tight">
+  <h2 id="asks-h">이 책이 던지는 물음 {numerals[questions.length] ?? `${questions.length}개`}</h2>
+  <p class="lede">어느 것부터 읽어도 됩니다. 물음마다 관련 장면과 맞서는 견해가 있어요.</p>
+  <ul class="asks">
+    {questions.map((q) => (
+      <li><a href={`#q-${q.id}`}><strong>{q.ask}</strong><em>{q.pairing}</em></a></li>
+    ))}
+  </ul>
+</section>

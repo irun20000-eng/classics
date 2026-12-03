@@ -1,0 +1,101 @@
+---
+import { Image } from 'astro:assets';
+import wordmark from '../../assets/aftermath-wordmark.png';
+import Base from '../../layouts/Base.astro';
+import TopBar from '../../components/TopBar.astro';
+import WorkHero from '../../components/WorkHero.astro';
+import Cast from '../../components/Cast.astro';
+import Plot from '../../components/Plot.astro';
+import AskIndex from '../../components/AskIndex.astro';
+import Ask from '../../components/Ask.astro';
+import Prose from '../../components/Prose.astro';
+import { getVisibleWorks } from '../../lib/works';
+import { withBase } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const works = await getVisibleWorks();
+  return works.map((work) => ({ params: { slug: work.id }, props: { work } }));
+}
+
+const { work } = Astro.props;
+const w = work.data;
+const hasContext = w.context.length > 0;
+const nextOf = (i: number) => {
+  const nextQ = w.questions[i + 1];
+  if (nextQ) return { href: `#q-${nextQ.id}`, big: nextQ.ask, small: '다음 물음 읽기' };
+  if (hasContext) return { href: '#context', big: '시대와 작가', small: '이런 물음이 나온 배경 읽기' };
+  return undefined;
+};
+---
+<Base
+  title={`${w.title} | 서재`}
+  bodyStyle={`--wall:${w.color.field};--wall-deep:${w.color.text}`}
+>
+  <TopBar count={w.questions.length} />
+  <WorkHero
+    title={w.title}
+    author={w.author}
+    year={w.year}
+    country={w.country}
+    gist={w.gist}
+    reason={w.color.reason}
+  />
+
+  <main>
+    <div class="wrap">
+      {w.cast && <Cast heading={w.cast.heading} lede={w.cast.lede} groups={w.cast.groups} />}
+      <Plot steps={w.plot} tight={Boolean(w.cast)} />
+      <AskIndex questions={w.questions} />
+    </div>
+
+    {w.questions.map((q, i) => (
+      <Ask workId={work.id} index={i} question={q} next={nextOf(i)} />
+    ))}
+
+    <div class="after">
+      <div class="wrap">
+        {hasContext && (
+          <section id="context" aria-labelledby="context-h">
+            <h2 id="context-h">이런 물음이 나온 시대와 작가</h2>
+            {w.context.map((c) => (
+              <div class="item">
+                <h3>{c.heading}</h3>
+                <Prose text={c.body} />
+              </div>
+            ))}
+          </section>
+        )}
+        {w.takeaways.length > 0 && (
+          <section id="takeaways" aria-labelledby="takeaways-h">
+            <h2 id="takeaways-h">얻어갈 것</h2>
+            {w.takeaways.map((t) => (
+              <div class="item">
+                <h3>{t.title}</h3>
+                <Prose text={t.body} />
+              </div>
+            ))}
+          </section>
+        )}
+        {w.sources.length > 0 && (
+          <section id="sources" aria-labelledby="sources-h">
+            <h2 id="sources-h">이 페이지가 기댄 자료</h2>
+            <ul class="sources">
+              {w.sources.map((s) => (
+                <li>
+                  {s.label}
+                  {s.note && <small>{s.note}</small>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <a href={withBase()}>
+      <Image src={wordmark} alt="Aftermath 서재로" width={89} height={18} densities={[1, 2]} />
+    </a>
+  </footer>
+</Base>

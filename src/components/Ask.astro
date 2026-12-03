@@ -1,0 +1,67 @@
+---
+import Prose from './Prose.astro';
+import Stance from './Stance.astro';
+
+interface Props {
+  workId: string;
+  index: number;
+  question: {
+    id: string;
+    ask: string;
+    setup: string;
+    scenes: { name: string; where: string; text: string }[];
+    views: [
+      { name: string; whose: string; body: string; weakness: string },
+      { name: string; whose: string; body: string; weakness: string },
+    ];
+    third?: { title: string; body: string; choice: string };
+  };
+  next?: { href: string; big: string; small: string };
+}
+const { workId, index, question: q, next } = Astro.props;
+---
+<article class:list={['ask', { alt: index % 2 === 1 }]} id={`q-${q.id}`}>
+  <div class="wrap">
+    <h2>{q.ask}</h2>
+    <div class="setup"><Prose text={q.setup} /></div>
+
+    <ul class="scenes">
+      {q.scenes.map((s) => (
+        <li>
+          <b>{s.name}</b>
+          <small>{s.where}</small>
+          <Prose text={s.text} />
+        </li>
+      ))}
+    </ul>
+
+    <div class="spread">
+      <div class="side light">
+        <h3>{q.views[0].name}</h3>
+        <p class="who">{q.views[0].whose}</p>
+        <Prose text={q.views[0].body} />
+        <p class="weak"><b>이 견해가 답해야 할 것.</b> {q.views[0].weakness}</p>
+      </div>
+      <div class="side dark on-ink">
+        <h3>{q.views[1].name}</h3>
+        <p class="who">{q.views[1].whose}</p>
+        <Prose text={q.views[1].body} />
+        <p class="weak"><b>이 견해가 답해야 할 것.</b> {q.views[1].weakness}</p>
+      </div>
+    </div>
+
+    {q.third && (
+      <div class="third">
+        <h3>{q.third.title}</h3>
+        <Prose text={q.third.body} />
+      </div>
+    )}
+
+    <div class="stand">
+      <Stance workId={workId} questionId={q.id} views={[q.views[0], q.views[1]]} third={q.third} />
+      {next && (
+        <a class="next" href={next.href}>{next.big}<small>{next.small}</small></a>
+      )}
+    </div>
+  </div>
+</article>

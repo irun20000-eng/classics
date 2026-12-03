@@ -1,0 +1,21 @@
+---
+import Prose from './Prose.astro';
+
+interface Props {
+  title: string;
+  author: string;
+  year: number;
+  country: string;
+  gist: string;
+  reason: string;
+}
+const { title, author, year, country, gist, reason } = Astro.props;
+---
+<header class="wall">
+  <div class="wall-in">
+    <h1>{title}</h1>
+    <p class="byline">{author}, {year}년, {country}</p>
+    <p class="gist">{gist}</p>
+    <div class="why-yellow"><Prose text={reason} /></div>
+  </div>
+</header>

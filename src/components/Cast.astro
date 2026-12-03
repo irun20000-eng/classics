@@ -1,0 +1,27 @@
+---
+interface Props {
+  heading: string;
+  lede?: string;
+  groups: { name: string; people: { name: string; note: string }[] }[];
+}
+const { heading, lede, groups } = Astro.props;
+---
+<section aria-labelledby="cast-h">
+  <h2 id="cast-h">{heading}</h2>
+  {lede && <p class="lede">{lede}</p>}
+  <div class="cast">
+    {groups.map((g) => (
+      <div>
+        <h3>{g.name}</h3>
+        <dl>
+          {g.people.map((p) => (
+            <>
+              <dt>{p.name}</dt>
+              <dd>{p.note}</dd>
+            </>
+          ))}
+        </dl>
+      </div>
+    ))}
+  </div>
+</section>

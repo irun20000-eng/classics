@@ -1,1 +1,33 @@
-<html lang="ko"><head><meta charset="utf-8" /><title>고전 해설 서재</title></head><body><p>준비 중입니다.</p></body></html>
+---
+import Base from '../layouts/Base.astro';
+import { getVisibleWorks } from '../lib/works';
+import { withBase } from '../lib/url';
+
+const works = await getVisibleWorks();
+---
+<Base title="서재">
+  <header class="lib-head">
+    <h1>서재</h1>
+    <p>읽지 않고도 이야기할 수 있게, 고전을 물음으로 풉니다.</p>
+  </header>
+  <main>
+    {works.length === 0 ? (
+      <p class="empty">아직 꽂힌 책이 없습니다.</p>
+    ) : (
+      <ul class="shelf">
+        {works.map((work) => (
+          <li>
+            <a href={withBase(`works/${work.id}/`)} style={`background:${work.data.color.field}`}>
+              <div class="shelf-in">
+                <h2 class="shelf-title">{work.data.title}</h2>
+                <p class="shelf-by">{work.data.author}, {work.data.year}년</p>
+                <p class="shelf-gist">{work.data.gist}</p>
+                <p class="shelf-count">물음 {work.data.questions.length}개</p>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </main>
+</Base>

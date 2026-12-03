@@ -1,0 +1,15 @@
+---
+import { Image } from 'astro:assets';
+import wordmark from '../assets/aftermath-wordmark.png';
+import { withBase } from '../lib/url';
+
+interface Props {
+  count: number;
+}
+---
+<nav class="bar" aria-label="서재">
+  <a href={withBase()} class="wordmark">
+    <Image src={wordmark} alt="Aftermath 서재로" width={89} height={18} densities={[1, 2]} />
+  </a>
+  <a href="#asks">물음 {Astro.props.count}개 보기</a>
+</nav>
