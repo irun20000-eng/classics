@@ -1,0 +1,106 @@
+title: 가짜 작품 하나
+author: 가짜 작가
+year: 1900
+country: 가짜 나라
+kind: novel
+gist: 가짜 작품 하나를 설명하는 가짜 한두 문장입니다.
+color:
+  field: "#3A5F8A"
+  text: "#2B4A6E"
+  reason: 가짜 색의 이유입니다.
+status: published
+addedOn: 2026-12-04
+originalTitle: Fake Work One
+cast:
+  heading: 가짜 인물들
+  lede: 가짜 인물 소개입니다.
+  groups:
+    - name: 가짜 무리
+      people:
+        - name: 가짜 인물
+          note: 가짜 설명
+plot:
+  - stage: 가짜 시작
+    text: 가짜 줄거리의 시작입니다.
+context:
+  - heading: 가짜 시대
+    body: 가짜 시대 설명입니다.
+takeaways:
+  - title: 가짜 얻어갈 것
+    body: 가짜 본문입니다.
+sources:
+  - label: 가짜 자료 하나
+    note: 가짜 비고
+questions:
+  - id: fake-1
+    ask: 가짜 물음 1, 가짜 작품의 주인공은 옳았는가
+    pairing: 가짜 짝 1
+    setup: |-
+      이것은 가짜 배경 설명입니다.
+
+      두 번째 문단도 가짜입니다.
+    scenes:
+      - name: 가짜 장면
+        where: 가짜 1장
+        text: 가짜 작품 하나에서 일어난 가짜 사건입니다.
+    views:
+      - name: 가짜 읽기 가
+        whose: 가짜 비평가 가
+        body: 가짜 견해 가의 본문입니다.
+        weakness: 가짜 견해 가의 약점입니다.
+      - name: 가짜 읽기 나
+        whose: 가짜 비평가 나
+        body: 가짜 견해 나의 본문입니다.
+        weakness: 가짜 견해 나의 약점입니다.
+    third:
+      title: 가짜 세 번째 읽기
+      body: 가짜 세 번째 읽기의 본문입니다.
+      choice: 나는 세 번째 읽기에 가깝다
+  - id: fake-2
+    ask: 가짜 물음 2, 가짜 작품의 주인공은 옳았는가
+    pairing: 가짜 짝 2
+    setup: |-
+      이것은 가짜 배경 설명입니다.
+
+      두 번째 문단도 가짜입니다.
+    scenes:
+      - name: 가짜 장면
+        where: 가짜 1장
+        text: 가짜 작품 하나에서 일어난 가짜 사건입니다.
+    views:
+      - name: 가짜 읽기 가
+        whose: 가짜 비평가 가
+        body: 가짜 견해 가의 본문입니다.
+        weakness: 가짜 견해 가의 약점입니다.
+      - name: 가짜 읽기 나
+        whose: 가짜 비평가 나
+        body: 가짜 견해 나의 본문입니다.
+        weakness: 가짜 견해 나의 약점입니다.
+    third:
+      title: 가짜 세 번째 읽기
+      body: 가짜 세 번째 읽기의 본문입니다.
+      choice: 나는 세 번째 읽기에 가깝다
+  - id: fake-3
+    ask: 가짜 물음 3, 가짜 작품의 주인공은 옳았는가
+    pairing: 가짜 짝 3
+    setup: |-
+      이것은 가짜 배경 설명입니다.
+
+      두 번째 문단도 가짜입니다.
+    scenes:
+      - name: 가짜 장면
+        where: 가짜 1장
+        text: 가짜 작품 하나에서 일어난 가짜 사건입니다.
+    views:
+      - name: 가짜 읽기 가
+        whose: 가짜 비평가 가
+        body: 가짜 견해 가의 본문입니다.
+        weakness: 가짜 견해 가의 약점입니다.
+      - name: 가짜 읽기 나
+        whose: 가짜 비평가 나
+        body: 가짜 견해 나의 본문입니다.
+        weakness: 가짜 견해 나의 약점입니다.
+    third:
+      title: 가짜 세 번째 읽기
+      body: 가짜 세 번째 읽기의 본문입니다.
+      choice: 나는 세 번째 읽기에 가깝다
