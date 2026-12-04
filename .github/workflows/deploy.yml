@@ -9,12 +9,11 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
+# 배포는 한 번에 하나씩, 도중에 끊지 않는다. PR 빌드는 새로 올리면 앞의 것을 끊는다.
 concurrency:
-  group: pages-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.ref) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -25,9 +24,13 @@ jobs:
         uses: withastro/action@v6
 
   deploy:
-    if: github.event_name != 'pull_request'
+    # main에서만 배포한다. PR과 다른 가지의 수동 실행은 빌드에서 끝난다.
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
