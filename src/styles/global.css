@@ -99,7 +99,7 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .stand-q{margin:0 0 14px;font-weight:700;font-size:20px}
 .choices{display:flex;flex-wrap:wrap;gap:10px}
 .choices button{font-family:var(--sans);font-size:15px;font-weight:500;background:transparent;border:2px solid var(--ink);border-radius:999px;padding:11px 20px;cursor:pointer;min-height:48px}
-.choices button:hover{background:rgba(200,162,44,.3)}
+.choices button:hover{background:color-mix(in srgb,var(--wall) 30%,transparent)}
 .choices button[aria-pressed="true"]{background:var(--ink);color:#F1F2EE}
 .saved{font-family:var(--sans);font-size:14.5px;color:var(--quiet);margin:14px 0 0;min-height:1.7em}
 .next{display:inline-block;margin-top:26px;background:var(--wall);color:var(--ink);font-weight:700;font-size:19px;text-decoration:none;padding:16px 26px;border:2px solid var(--ink)}
@@ -117,7 +117,7 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .sources small{display:block;font-family:var(--sans);font-size:14px;line-height:1.6;color:var(--quiet)}
 
 .foot{padding:28px clamp(20px,5vw,64px) 36px}
-.foot a{display:inline-block}
+.foot a{display:inline-flex;align-items:center;min-height:48px}
 
 /* 서재 */
 .lib-head{max-width:1208px;margin:0 auto;padding:clamp(36px,7vw,96px) clamp(20px,5vw,64px) 0}
