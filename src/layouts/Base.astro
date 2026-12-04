@@ -1,17 +1,25 @@
 ---
 import '../styles/global.css';
+import { withBase } from '../lib/url';
 
 interface Props {
   title: string;
   bodyStyle?: string;
+  themeColor?: string;
 }
-const { title, bodyStyle } = Astro.props;
+const { title, bodyStyle, themeColor = '#C8A22C' } = Astro.props;
 ---
 <html lang="ko">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    <link rel="manifest" href={withBase('manifest.webmanifest')} />
+    <meta name="theme-color" content={themeColor} />
+    <link rel="icon" href={withBase('icons/icon.svg')} type="image/svg+xml" />
+    <link rel="icon" href={withBase('icons/favicon-48.png')} sizes="48x48" type="image/png" />
+    <link rel="apple-touch-icon" href={withBase('icons/apple-touch-icon.png')} />
+    <meta name="apple-mobile-web-app-title" content="서재" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,5 +29,10 @@ const { title, bodyStyle } = Astro.props;
   </head>
   <body style={bodyStyle}>
     <slot />
+    {import.meta.env.PROD && (
+      <script is:inline define:vars={{ sw: withBase('sw.js') }}>
+        if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register(sw));
+      </script>
+    )}
   </body>
 </html>
