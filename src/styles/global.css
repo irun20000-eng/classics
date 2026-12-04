@@ -71,6 +71,8 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .ask .setup{max-width:33em}
 .ask .setup p{margin:0 0 14px}
 .scenes{margin:36px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+/* 장면이 넷이면 3+1로 남지 않게 2열로 놓는다. 좁은 화면의 1열 규칙을 덮지 않게 넓은 화면에서만. */
+@media (min-width:821px){.scenes:has(> li:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}}
 .scenes li{border-top:1px solid var(--ink);padding-top:14px}
 .scenes b{display:block;font-size:18px;line-height:1.45}
 .scenes small{display:block;font-family:var(--sans);font-size:13px;color:var(--wall-deep);font-weight:600;margin:2px 0 8px}
