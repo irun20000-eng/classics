@@ -32,6 +32,6 @@
 3. 초안: 물음 목록을 정하고(사람과 함께 일하면 사용자에게 먼저 보여 준다), `docs/writing-guide.md`대로 `src/content/works/<slug>.yaml`을 `status: draft`로 쓴다. `npm run build` 통과.
 4. 검수: 쓴 쪽과 다른 에이전트 둘이 `docs/review-checklist.md`로 사실 검수(F)와 균형·읽힘 검수(B, R)를 한다.
 5. 고치기: 막음을 고치고 결함마다 `LESSONS.md`에 기록한다.
-6. 기준을 통과할 때까지 4~5를 되풀이한 뒤 `status: published`로 바꾸고 PR을 올린다. 빌드가 통과해야 합친다. 합친 뒤 이 목록에서 "실린 작품"으로 옮긴다.
+6. 기준을 통과할 때까지 4~5를 되풀이한 뒤 `status: published`로 바꾸고 PR을 올린다. 빌드가 통과해야 합친다. 이 목록에서 "실린 작품"으로 옮기는 것은 `published`로 바꾸는 같은 PR에서 한다.
 
 자동 루틴이 쓴 작품은 PR까지만 올리고, 합치는 것은 사용자가 확인한 뒤입니다.
