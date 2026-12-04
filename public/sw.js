@@ -45,8 +45,12 @@ async function savePages() {
   } catch {}
 }
 
+// 한 번에 하나만 돌린다. 겹쳐 돌면 늦게 끝난 쪽이 새로 받은 파일을 지울 수 있다.
+let running;
+const savePagesOnce = () => (running ??= savePages().finally(() => (running = null)));
+
 self.addEventListener('install', (e) => {
-  e.waitUntil(savePages().then(() => self.skipWaiting()));
+  e.waitUntil(savePagesOnce().then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
@@ -76,7 +80,7 @@ self.addEventListener('fetch', (e) => {
     const stored = () => caches.match(req, { ignoreSearch: true });
     const fresh = fetch(req).then((res) => keep(req, res));
     // 받는 데 성공하면 새 빌드가 있는지도 본다. 늦게 끝나도 저장은 마친다.
-    e.waitUntil(fresh.then(savePages, () => {}));
+    e.waitUntil(fresh.then(savePagesOnce, () => {}));
     const slow = new Promise((done) => setTimeout(done, SLOW_MS)).then(stored);
     e.respondWith(
       Promise.race([fresh, slow.then((hit) => hit || fresh)])
