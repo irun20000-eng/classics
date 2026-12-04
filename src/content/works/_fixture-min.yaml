@@ -5,7 +5,7 @@ country: 가짜 나라
 kind: novel
 gist: 가짜 작품 하나를 설명하는 가짜 한두 문장입니다.
 color:
-  field: "#3A5F8A"
+  field: "#7FA3C8"
   text: "#2B4A6E"
   reason: 가짜 색의 이유입니다.
 status: published

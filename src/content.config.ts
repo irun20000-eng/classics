@@ -4,6 +4,23 @@ import { glob } from 'astro/loaders';
 
 const hex = z.string().regex(/^#[0-9A-Fa-f]{6}$/, '#RRGGBB 형식이어야 합니다');
 
+// 공통 색(global.css). 작품 색은 이 둘과의 대비를 지켜야 읽힌다.
+const INK = '#1B2230';
+const PAPER = '#EEF0EC';
+
+// WCAG 2.x 대비(1~21)
+function contrast(a: string, b: string): number {
+  const lum = (hex: string) => {
+    const [r, g, b] = [1, 3, 5].map((i) => {
+      const c = parseInt(hex.slice(i, i + 2), 16) / 255;
+      return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+    });
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  };
+  const [hi, lo] = [lum(a), lum(b)].sort((x, y) => y - x);
+  return (hi + 0.05) / (lo + 0.05);
+}
+
 const view = z.object({
   name: z.string(),
   whose: z.string(),
@@ -66,6 +83,22 @@ const works = defineCollection({
         }
         seen.add(q.id);
       });
+      const onField = contrast(INK, work.color.field);
+      if (onField < 4.5) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['color', 'field'],
+          message: `면 색 위의 잉크색 글자 대비가 ${onField.toFixed(2)}:1입니다. 4.5:1 이상이 되게 더 밝은 색을 고르세요`,
+        });
+      }
+      const onPaper = contrast(work.color.text, PAPER);
+      if (onPaper < 4.5) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['color', 'text'],
+          message: `종이색 위의 글자 색 대비가 ${onPaper.toFixed(2)}:1입니다. 4.5:1 이상이 되게 더 어두운 색을 고르세요`,
+        });
+      }
       if (work.status === 'published' && work.sources.length < 1) {
         ctx.addIssue({
           code: 'custom',
