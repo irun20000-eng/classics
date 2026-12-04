@@ -30,6 +30,7 @@ const nextOf = (i: number) => {
 <Base
   title={`${w.title} | 서재`}
   bodyStyle={`--wall:${w.color.field};--wall-deep:${w.color.text}`}
+  themeColor={w.color.field}
 >
   <TopBar count={w.questions.length} />
   <WorkHero
