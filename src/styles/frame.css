@@ -102,7 +102,7 @@
   .side h3{font-size:clamp(21px,2.3vw,32px)}
   .side .who{line-height:1.6;margin-bottom:14px;opacity:1}
   .side .weak,.side.flipped .tx{display:none}
-  .side.flipped .weak{display:block;border:0;margin:0;padding:0;font-family:inherit;font-size:inherit;line-height:inherit}
+  .side.flipped:not(.slim) .weak{display:block;border:0;margin:0;padding:0;font-family:inherit;font-size:inherit;line-height:inherit}
   .side.flipped .weak b{display:block}
   .side.flipped .weak,.side:not(.flipped) .tx{animation:turn .42s ease-out}
   .flip{display:block;margin:auto calc(var(--pad)*-1) 0;padding:0 var(--pad);border:solid currentColor;border-width:2px 0 0;text-align:left;text-decoration:underline;text-underline-offset:5px;position:sticky;bottom:0;background:var(--paper)}

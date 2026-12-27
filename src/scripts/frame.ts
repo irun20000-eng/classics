@@ -126,6 +126,7 @@ all('.ask').forEach((ask) => {
   };
   // 무대가 물러나는 동안 자리가 변하므로, 크기가 바뀔 때마다 다시 본다.
   new ResizeObserver(judge).observe(spread);
+  spread.addEventListener('transitionend', (e) => { if (e.target === spread) judge(); });
 
   grip.addEventListener('pointerdown', (e) => {
     dragging = true;
@@ -171,11 +172,15 @@ function fit() {
 }
 // 손가락 화면에서는 주소창이 접히기만 해도 높이가 변한다. 읽는 중에 배치가 바뀌지 않게, 돌렸을 때만 다시 정한다.
 let width = innerWidth;
-tall.addEventListener('change', () => {
-  if (matchMedia('(hover:none)').matches && innerWidth === width) return;
-  width = innerWidth;
-  fit();
-});
+if (matchMedia('(hover:none)').matches) {
+  addEventListener('resize', () => {
+    if (innerWidth === width) return;
+    width = innerWidth;
+    if (tall.matches !== root.classList.contains('framed')) fit();
+  });
+} else {
+  tall.addEventListener('change', fit);
+}
 addEventListener('beforeprint', () => { if (why) why.open = true; });
 addEventListener('afterprint', () => { if (why) why.open = !root.classList.contains('framed'); });
 narrow.addEventListener('change', () => show(false));
