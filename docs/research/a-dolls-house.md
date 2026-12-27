@@ -378,3 +378,50 @@
 - Walter Besant, "The Doll's House—and After"(1890)와 Shaw의 응답 — 서지만 확인, 본문 미독.
 - gutenberg.org 본 사이트(점검 중이어서 미러 사용), Templeton 글의 다른 사본(블로그, 시간 초과).
 - Norske Lov(1687)와 1888년 법의 법전 원문 — 직접 보지 않았다.
+
+---
+
+## 9. 초안 전에 더 읽은 것 (2026-12-27)
+
+초안을 쓰다 노트가 얇은 자리를 원문에서 다시 읽어 더한 것이다. 희곡은 no.wikisource 현대 철자본에서 읽었으므로 아래 희곡 구절의 철자는 1879년 초판이 아니다. 스트린드베리는 runeberg.org 13~20쪽을 전부, 쇼는 "A Doll's House" 절 전부, 브란데스·페테르센·스크람은 0절의 영어 번역을 다시 읽었다.
+
+### 희곡
+
+- [원문 3막, 두 번째 편지 뒤] 「Og jeg?」 바로 다음 토르발의 대답: 「Du også, naturligvis; vi er frelst begge to, både du og jeg.」(당신도, 물론이지. 우리 둘 다 살았어, 당신도 나도.) 「Og jeg?」만 전하고 이 대답을 빼면 토르발에게 불공정하다.
+- [원문 3막, 두 번째 편지 뒤] 토르발: 「Jeg vet jo, at hva du gjorde, det gjorde du av kjærlighet til meg.」(당신이 한 일은 나를 사랑해서 한 일이라는 걸 알아.)
+- [원문 3막, 마지막 대화] 「Således som jeg nu er, kan jeg ingen ting være for dem.」 다음: 토르발 「Men en gang, Nora, - en gang -?」(하지만 언젠가는, 노라, 언젠가는?) 노라 「Hvor kan jeg vite det? Jeg vet jo slett ikke hva der blir ut av meg.」(내가 그걸 어떻게 알겠어요? 내가 무엇이 될지 전혀 모르는걸요.) 돌아와 아이들을 맡겠다는 약속은 없다.
+- [원문 3막, 마지막 대화] 노라 「Jeg kommer visst ofte til å tenke på deg og på børnene og på huset her.」(당신과 아이들과 이 집을 자주 생각하게 될 거예요.)
+- [원문 3막, 마지막 대화] 노라 「Og jeg, - hvorledes er jeg forberedt til å oppdra børnene?」(그런데 나는, 아이들을 키울 준비가 어떻게 되어 있지요?)
+- [원문 2막, 첫 장면] 노라가 아이들과 전처럼 함께 있을 수 없다고 하자 유모: 「Nå, småbørn venner seg til alle ting.」(뭐, 어린애들은 무엇에든 익숙해져요.) 유모의 딸은 어머니를 잊지 않고 견진성사 때와 결혼 때 편지를 보냈다.
+- [원문 1막, 아이들이 들어올 때] 「Nei, for røde kinner I har fått. Som epler og roser.」(볼이 참 빨개졌네. 사과랑 장미 같아.) 「색 후보」의 "붉다가 색 이름으로 나오는 자리는 이 대목(붉은 꽃)"은 틀렸다. 현대 철자본 전문에서 "rød"를 찾으니 두 곳이고 모두 1막이다(아이들의 볼, 나무의 붉은 꽃).
+
+### 스트린드베리, Giftas 서문 (원문 13~18쪽)
+
+- 물음 ⑤: 노라가 순전히 남편을 위해 위조했다고도 믿지 않는다. 「…tror jag icke på, ty hon uttalar själv vilket ofantligt nöje hon haft av att få resa till Italien.」(…나는 믿지 않는다. 이탈리아 여행이 얼마나 큰 즐거움이었는지 스스로 말하기 때문이다.) 「i allra bästa fall en medbrottsling, som njutit med av stöldens frukter」(잘해야 훔친 것의 열매를 함께 즐긴 공범). [13~14쪽] 그의 읽기이지 작품의 사실이 아니다.
+- 물음 ⑤: 남편에게 사정을 털어놓는 일은 「nej, det skulle kosta på högfärden!」(아니, 그러자니 자존심이 상했을 것이다!) [14쪽]
+- 물음 ③: 두 번째 편지 뒤의 기쁨. 「Så får Helmer veta att han, hans hustru och hans barn äro räddade från borgerlig död och ruin! Då blir han glad.」(그때 헬메르는 자기와 아내와 아이들이 사회적 죽음과 파멸에서 구해졌음을 안다. 그래서 기뻐한다.) 모든 가장에게 가슴에 손을 얹고 물어보라고 한다. 사랑하는 아내가 감옥에 끌려가지 않게 되었다는 소식에 기쁘지 않겠느냐고. [15쪽]
+- 물음 ③: 「…han dock alltid behandlat henne med fullt förtroende, under det hon ljög」(…그는 언제나 아내를 온전한 신뢰로 대했고, 그동안 아내는 거짓말을 했다). [16쪽] 헬메르가 "우리는 아이가 태어났을 때도, 내 목숨이 위태로웠을 때도 진지하게 이야기했다"고 답했어야 하는데 입센이 허락하지 않는다는 논지도 16쪽이다(요지).
+- 물음 ①: 「Att hon icke anser sig värdig uppfostra sina barn är lögn i hennes mun」(아이들을 키울 자격이 없다고 여긴다는 말은 그의 입에서 거짓이다). 이어서 "앞뒤가 맞으려면 아이들 곁에 남았어야 한다". 그런 못난 사람에게 어떻게 아이들 교육을 맡기려 하느냐는 것이다. [18쪽]
+
+### 페테르센 (물음 ①, 영역으로 읽음)
+
+- 한 여성이 자기 자신을 돌보는 일을 어머니의 의무 위에 둘 수 있다 해도 "a natural feeling will most decidedly forbid every mother such a thing"(자연스러운 감정이 모든 어머니에게 그런 일을 단호히 금한다). 그리고 "it is only by taking care of her motherly and wifely duties… that she will be able to inform herself in her shipwrecked state and become a human being"(어머니와 아내의 의무를 돌봄으로써만 난파한 처지를 알아 가고 인간이 될 수 있다). [1880년 1월 10일 글]
+- 그는 노라가 쾌락을 고른 것이 아니라, 더 높은 의무를 위해 낮은 의무를 버리는 것처럼 말한다고 인정한다(요지).
+
+### 쇼 (물음 ①, 1891년 초판 78~82쪽)
+
+- 노라는 토르발의 말(나쁜 어머니의 영향)을 듣고, 아이들과 즐겁게 놀고 예쁘게 입히는 것만으로는 "not sufficient to constitute her a fit person to train them"(아이들을 가르칠 만한 사람이 되기에 충분하지 않다)임을 알아차리기 시작한다. [80쪽]
+- 편지 뒤에는 온 가족의 삶이 "a fiction"이었고, 이상적인 남편과 아버지, 아내와 어머니를 연기해 왔음을 본다. [81쪽]
+- 토르발은 자기에게 가장 편한 길, 곧 노라가 집에 남아 추문을 피하는 것을 남편·아이·종교에 대한 의무라고 내세운다. [82쪽]
+- 쇼는 "옳다"는 낱말을 쓰지 않는다. `whose`는 "쇼의 읽기에 기댄 견해"로 쓴다. "맡을 자격이 생길 때까지"는 쇼의 풀이이고 희곡의 노라는 돌아온다고 약속하지 않는다(위 「Hvor kan jeg vite det?」).
+
+### 브란데스 (물음 ②③⑤, 영역으로 읽음)
+
+- 물음 ⑤: 사랑으로 한 행동은 "may be called imprudent, perhaps"(어쩌면 경솔하다고는 할 수 있겠지만) 범죄라 하는 법. 노라를 도덕적으로 탓하려면 "extremely rigorous"(지극히 엄격해야) 한다. **한정어**: 법에 대한 노라의 대사는 "rather too childish"(지나치게 어린애 같다)고도 한다.
+- 물음 ②: "Nothing is as natural to her as lying. Therefore one doesn't quite believe either her imperious speech or her decision."(노라에게 거짓말만큼 자연스러운 것은 없다. 그래서 그 당당한 말도 결심도 완전히 믿기지는 않는다.)
+- 물음 ③: 토르발의 의견은 신문이 아침마다 되살려 주는 상투어다(요지).
+
+### 스크람 (물음 ②③, 영역으로 읽음)
+
+- 물음 ②: 노라의 아양과 거짓말은 그가 받아 온 대우를 되비추는 거울이다(요지, "Nora's whole behaviour is therefore like a mirror"). "all possibilities have lain hidden in there"(모든 가능성이 그 안에 숨어 있었다).
+- 물음 ③: 크로그스타를 내보내는 마지막 이유가 무능이나 불신이 아니라 말을 놓는 옛 친구라는 점이라는 것, 그의 인생관이 "utter pettiness"(순전한 쩨쩨함)에 기댄다는 것(요지).
