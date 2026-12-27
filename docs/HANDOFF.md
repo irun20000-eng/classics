@@ -1,6 +1,6 @@
 # 이어서 작업하기
 
-마지막 갱신: 2026-12-27 (둘째 작품 『인형의 집』 검수 통과, PR 단계. 다음 작품 10편 선정)
+마지막 갱신: 2026-12-27 (갤러리 개편 공개. 셋째 작품 『1984』 조사 시작)
 
 ## 이 프로젝트가 무엇인지
 
@@ -33,8 +33,8 @@
 
 다음 일:
 1. 『인형의 집』은 PR #3으로 합쳐져 공개되었다(2026-12-27).
-2. 갤러리 개편: 설계 `docs/superpowers/specs/2026-12-27-gallery-design.md`. 가지 `feat/gallery`에 구현. 독립 검수를 통과하면 PR, 합치기는 사용자가 확인한 뒤.
-3. 그 뒤 셋째 작품은 `docs/queue.md` 대기의 맨 위(『1984』). 조사부터 하고, 초안 전에 물음 목록을 사용자에게 보여 준다.
+2. 갤러리 개편은 PR #4로 합쳐져 공개되었다(2026-12-27). 설계 `docs/superpowers/specs/2026-12-27-gallery-design.md`. 독립 검수 3회. 확인하지 못한 것: 실제 휴대폰, Safari, Firefox, 실제 스크린리더.
+3. 셋째 작품 『1984』: 가지 `work/nineteen-eighty-four`, 작품 id `nineteen-eighty-four`. 조사 노트부터 쓰고, 초안 전에 물음 목록을 사용자에게 보여 준다.
 
 그 밖에 한 일과 남은 것:
 - **PWA와 앱 아이콘**을 넣어 배포했다(`public/manifest.webmanifest`, `public/sw.js`, `src/pages/pages.json.ts`, `public/icons/`). 독립 검토 2회 통과, 라이브에서 오프라인 열람 확인. 실제 iOS·Android 기기 설치는 확인하지 못했다. 앱 이름은 일단 "서재".
