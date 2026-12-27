@@ -11,6 +11,7 @@ import Ask from '../../components/Ask.astro';
 import Prose from '../../components/Prose.astro';
 import { getVisibleWorks } from '../../lib/works';
 import { withBase } from '../../lib/url';
+import '../../styles/frame.css';
 
 export async function getStaticPaths() {
   const works = await getVisibleWorks();
@@ -20,6 +21,13 @@ export async function getStaticPaths() {
 const { work } = Astro.props;
 const w = work.data;
 const hasContext = w.context.length > 0;
+const menu = [
+  ...(w.cast ? [['cast', '인물']] : []),
+  ['plot', '줄거리'],
+  ['asks', '물음'],
+  ...(hasContext ? [['context', '배경']] : []),
+  ...(w.takeaways.length > 0 ? [['takeaways', '얻어갈 것']] : []),
+];
 const nextOf = (i: number) => {
   const nextQ = w.questions[i + 1];
   if (nextQ) return { href: `#q-${nextQ.id}`, big: nextQ.ask, small: '다음 물음 읽기' };
@@ -31,9 +39,21 @@ const nextOf = (i: number) => {
   title={`${w.title} | 서재`}
   bodyStyle={`--wall:${w.color.field};--wall-deep:${w.color.text}`}
   themeColor={w.color.field}
+  bodyClass="work"
 >
-  <TopBar count={w.questions.length} />
+  <script slot="head" is:inline>
+    // 첫 그림 전에 틀을 씌운다. 틀을 움직이는 스크립트가 끝내 돌지 않으면 세로로 이어진 배치로 되돌린다.
+    if (matchMedia('(min-height:600px)').matches) {
+      document.documentElement.classList.add('framed');
+      addEventListener('load', () => {
+        if (!window.frameReady) document.documentElement.classList.remove('framed');
+      });
+    }
+  </script>
+  <TopBar count={w.questions.length} title={w.title} />
   <WorkHero
+    slug={work.id}
+    field={w.color.field}
     title={w.title}
     author={w.author}
     year={w.year}
@@ -56,29 +76,34 @@ const nextOf = (i: number) => {
     <div class="after">
       <div class="wrap">
         {hasContext && (
-          <section id="context" aria-labelledby="context-h">
+          <section id="context" data-sec="context" aria-labelledby="context-h">
             <h2 id="context-h">이런 물음이 나온 시대와 작가</h2>
-            {w.context.map((c) => (
-              <div class="item">
-                <h3>{c.heading}</h3>
-                <Prose text={c.body} />
-              </div>
-            ))}
+            <div class="reel">
+              {w.context.map((c) => (
+                <div class="item">
+                  <h3>{c.heading}</h3>
+                  <Prose text={c.body} />
+                </div>
+              ))}
+            </div>
           </section>
         )}
         {w.takeaways.length > 0 && (
-          <section id="takeaways" aria-labelledby="takeaways-h">
+          <section id="takeaways" data-sec="takeaways" aria-labelledby="takeaways-h">
             <h2 id="takeaways-h">얻어갈 것</h2>
-            {w.takeaways.map((t) => (
-              <div class="item">
-                <h3>{t.title}</h3>
-                <Prose text={t.body} />
-              </div>
-            ))}
+            <div class="reel">
+              {w.takeaways.map((t) => (
+                <div class="item">
+                  <h3>{t.title}</h3>
+                  <Prose text={t.body} />
+                </div>
+              ))}
+            </div>
+            {w.sources.length > 0 && <a class="to-sources" href="#sources">기댄 자료 보기</a>}
           </section>
         )}
         {w.sources.length > 0 && (
-          <section id="sources" aria-labelledby="sources-h">
+          <section id="sources" data-sec="sources" aria-labelledby="sources-h">
             <h2 id="sources-h">이 페이지가 기댄 자료</h2>
             <ul class="sources">
               {w.sources.map((s) => (
@@ -94,9 +119,17 @@ const nextOf = (i: number) => {
     </div>
   </main>
 
+  <nav class="menu" aria-label="작품 둘러보기">
+    {menu.map(([id, name]) => <a href={`#${id}`}>{name}</a>)}
+  </nav>
+
   <footer class="foot">
     <a href={withBase()}>
       <Image src={wordmark} alt="Aftermath 서재로" width={89} height={18} densities={[1, 2]} />
     </a>
   </footer>
 </Base>
+
+<script>
+  import '../../scripts/frame';
+</script>

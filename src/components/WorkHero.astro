@@ -1,7 +1,10 @@
 ---
 import Prose from './Prose.astro';
+import Scene from './Scene.astro';
 
 interface Props {
+  slug: string;
+  field: string;
   title: string;
   author: string;
   year: number;
@@ -9,13 +12,17 @@ interface Props {
   gist: string;
   reason: string;
 }
-const { title, author, year, country, gist, reason } = Astro.props;
+const { slug, field, title, author, year, country, gist, reason } = Astro.props;
 ---
-<header class="wall">
+<div class="stage" style={`view-transition-name:stage-${slug}`}><Scene slug={slug} title={title} field={field} /></div>
+<header class="wall" data-sec="top">
   <div class="wall-in">
     <h1>{title}</h1>
     <p class="byline">{author}, {year}년, {country}</p>
     <p class="gist">{gist}</p>
-    <div class="why-yellow"><Prose text={reason} /></div>
+    <details class="why-yellow" open>
+      <summary>이 색인 이유</summary>
+      <Prose text={reason} />
+    </details>
   </div>
 </header>

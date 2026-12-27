@@ -33,7 +33,7 @@
 
 다음 일:
 1. 『인형의 집』은 PR #3으로 합쳐져 공개되었다(2026-12-27).
-2. 갤러리 개편: 설계 `docs/superpowers/specs/2026-12-27-gallery-design.md`. 사용자 승인 뒤 계획과 구현.
+2. 갤러리 개편: 설계 `docs/superpowers/specs/2026-12-27-gallery-design.md`. 가지 `feat/gallery`에 구현. 독립 검수를 통과하면 PR, 합치기는 사용자가 확인한 뒤.
 3. 그 뒤 셋째 작품은 `docs/queue.md` 대기의 맨 위(『1984』). 조사부터 하고, 초안 전에 물음 목록을 사용자에게 보여 준다.
 
 그 밖에 한 일과 남은 것:

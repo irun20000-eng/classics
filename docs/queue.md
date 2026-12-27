@@ -57,8 +57,9 @@
 1. `LESSONS.md`의 예방 규칙을 읽는다.
 2. 조사: 원작의 구성, 주요 비평과 맞서는 읽기, 작가·시대를 조사해 `docs/research/<slug>.md`에 출처와 함께 적는다(`docs/writing-guide.md` 3절).
 3. 초안: 물음 목록을 정하고(사람과 함께 일하면 사용자에게 먼저 보여 준다), `docs/writing-guide.md`대로 `src/content/works/<slug>.yaml`을 `status: draft`로 쓴다. `npm run build` 통과.
+   무대 그림도 이때 그린다: `src/art/<slug>.astro`(`docs/writing-guide.md`의 "무대 그림"). 없으면 기본 상자가 나온다.
 4. 검수: 쓴 쪽과 다른 에이전트 둘이 `docs/review-checklist.md`로 사실 검수(F)와 균형·읽힘 검수(B, R)를 한다.
 5. 고치기: 막음을 고치고 결함마다 `LESSONS.md`에 기록한다.
-6. 기준을 통과할 때까지 4~5를 되풀이한 뒤 `status: published`로 바꾸고 PR을 올린다. 빌드가 통과해야 합친다. 이 목록에서 "실린 작품"으로 옮기는 것은 `published`로 바꾸는 같은 PR에서 한다.
+6. 기준을 통과할 때까지 4~5를 되풀이한 뒤 `status: published`로 바꾸고 PR을 올린다. 빌드가 통과해야 합친다. 이 목록에서 "실린 작품"으로 옮기는 것은 `published`로 바꾸는 같은 PR에서 한다. 같은 PR에서 `src/data/upcoming.ts`(준비 중 상자)의 그 작품도 뺀다. 대기의 순서를 바꾸면 그 파일의 순서도 맞춘다.
 
 자동 루틴이 쓴 작품은 PR까지만 올리고, 합치는 것은 사용자가 확인한 뒤입니다.
