@@ -4,16 +4,18 @@ interface Props {
   questionId: string;
   views: [{ name: string }, { name: string }];
   third?: { choice: string };
+  answers: { id: string; name: string }[];
 }
-const { workId, questionId, views, third } = Astro.props;
+const { workId, questionId, views, third, answers } = Astro.props;
 const choices = [
   { value: 'view-0', label: views[0].name },
   { value: 'view-1', label: views[1].name },
   ...(third ? [{ value: 'third', label: third.choice }] : []),
+  ...answers.map((a) => ({ value: `answer-${a.id}`, label: a.name })),
 ];
 ---
 <div class="stance" data-work={workId} data-question={questionId}>
-  <p class="stand-q">지금 생각은 어느 쪽에 가까운가요</p>
+  <p class="stand-q">지금 생각은 어느 답에 가까운가요</p>
   <div class="choices" role="group" aria-label="내 생각 고르기">
     {choices.map((c) => (
       <button type="button" aria-pressed="false" data-value={c.value}>{c.label}</button>

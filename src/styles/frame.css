@@ -50,6 +50,8 @@
   /* 옆으로 넘기는 카드 */
   .reel{flex:1;min-height:0;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0;padding:4px 4px 12px;border:0;max-width:none;position:relative}
   .reel > *{flex:0 0 min(440px,84%);max-width:none;margin:0;scroll-snap-align:start;align-self:flex-start;max-height:100%;overflow:auto;background:var(--paper);border:2px solid var(--ink) !important;padding:clamp(18px,2.4vw,30px) !important;display:block}
+  .commentary .reel > *{flex-basis:min(620px,88%)}
+  .answers.reel > *{flex-basis:min(500px,86%)}
   .cast h3{font-size:16px}
   .cast dd{font-size:15px}
   .plot li b{display:block;font-family:var(--serif);font-size:clamp(20px,2vw,26px);font-weight:800;color:var(--ink);line-height:1.35;padding:0 0 6px}
@@ -79,17 +81,18 @@
   .asks a strong{font-size:clamp(20px,1.9vw,27px);font-weight:800;line-height:1.35}
   .asks a em{text-align:left;color:var(--ink)}
 
-  /* 물음 하나의 네 단계 */
+  /* 물음 하나의 단계 */
   .steps{display:flex;gap:8px;margin-bottom:16px;flex:none}
   .steps button[aria-current]{background:var(--ink);color:#fff}
-  .ask .setup,.ask .scenes,.ask .scenes + .ctl,.ask .spread,.ask .third,.ask .stand{display:none}
+  .ask .setup,.ask .scenes,.ask .scenes + .ctl,.ask .spread,.ask .answers,.ask .answers + .ctl,.ask .stand{display:none}
   .ask[data-step="0"] .setup{display:block;overflow:auto;font-size:clamp(18px,1.6vw,21px);max-width:34em}
   .ask[data-step="1"] .scenes{display:flex}
   .ask[data-step="1"] .scenes + .ctl:not(.fits){display:flex}
   .ask[data-step="2"] .spread{display:grid}
-  .ask[data-step="3"] :is(.third,.stand){display:block}
-  .ask[data-step="3"] .wrap{overflow:auto}
-  .ask[data-step="3"] .third{order:2;margin:28px 0 0}
+  .ask[data-step="3"] .answers{display:flex}
+  .ask[data-step="3"] .answers + .ctl:not(.fits){display:flex}
+  .ask[data-step="4"] .stand{display:block}
+  .ask[data-step="4"] .wrap{overflow:auto}
   .ask .stand{border:0;margin:0;padding:0}
   .choices{flex-direction:column;align-items:flex-start}
   .choices button{font-family:var(--serif);font-size:18px;min-height:56px;border-radius:0;text-align:left}

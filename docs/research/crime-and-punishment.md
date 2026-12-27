@@ -253,3 +253,48 @@
 
 - 구멍의 자리(2부 1장): 구석 맨 아래, 벽에서 떨어져 찢어진 벽지 뒤. 훔친 것 전부와 지갑을 밀어 넣는다.
 - 물건(2부 2장): 꺼내 보니 여덟 점. 귀고리 같은 것이 든 작은 상자 둘, 작은 염소 가죽 갑 넷, 신문지에 싼 사슬 하나, 신문지에 싼 훈장 같은 것 하나. 낱개 반지는 없고 사슬도 드러나 있지 않다.
+
+## 해설과 다른 답의 근거 (2026-12-27)
+
+`commentary`와 `questions[].answers`에 쓴 것이다. 러시아어 구절은 ilibrary.ru, 라브의 글은 보스턴 대학 공개본, 가드너의 글은 UCL 공개 원고에서 **웹 읽기 도구로 해당 쪽의 구절만 뽑아 확인했다**(전문을 통독하지 않았다).
+
+### 원문
+
+- [원문 3.3] 어머니: «Какая у тебя дурная квартира, Родя, точно гроб»(방이 꼭 관 같구나).
+- [원문 3.3] 병든 약혼녀: «Она больная такая девочка была», «Будь она еще хромая аль горбатая»(그가 절름발이거나 곱사등이였다면 더 사랑했을 것이라는 말). 왜 끌렸는지는 모르겠다, 늘 아팠기 때문인 것 같다고 한다(요지).
+- [원문 4.4] «Тебе, одной тебе! Я тебя выбрал.», «Я тебя давно выбрал... еще тогда, когда отец про тебя говорил и когда Лизавета была жива.»(오래전에 너를 골랐다. 네 아버지가 네 이야기를 하고 리자베타가 살아 있던 그때.)
+- [원문 5.4] 소냐: «От бога вы отошли, и вас бог поразил, дьяволу предал!..» / 그가 소냐를 부른 까닭: «за одним и звал, за одним приходил: не оставить меня»(하나 때문에 불렀고 하나 때문에 왔다, 나를 버리지 말아 달라고).
+- [원문 6.2] 포르피리: «Теорию выдумал, да и стыдно стало, что сорвалось», «а вы ведь вашей теории уж больше не верите», «Нет, не убежите», «Без нас вам нельзя обойтись»(원문에서 기울임꼴. 직역: 당신은 우리 없이는 지낼 수 없습니다), «взять вас так прямо под арест мне невыгодно»(당장 체포하는 것은 내게 이롭지 않다), «дело фантастическое, мрачное, дело современное».
+- [원문 E.1] «некоторые (особенно из психологов)»(몇몇, 특히 심리학자들)이 «временное умопомешательство»(일시적 정신 착란), «болезненная мономания убийства и грабежа»(살인과 강도의 병적 편집광)로 보았다. 지갑을 열어 보지 않은 것을 믿기 어려워한 데서 나온 결론이다. 법정에서 그 자신은 가난과 무력함이 원인이라고 답했다(요지). 법정이 판결로 내린 결론이 아니므로 "일부 사람들"이라고 쓴다.
+- [원문 3.5] 포르피리가 전하는 논문의 주장: «акт исполнения преступления сопровождается всегда болезнию»(범죄의 실행에는 늘 병이 따른다).
+- [원문 2.7] 끝에서 어머니와 누이를 만났을 때 안으려 해도 팔이 올라가지 않는다.
+
+### 필립 라브, "Dostoevsky in Crime and Punishment", Partisan Review 27.3(1960), 393~425쪽
+
+위 4절에는 2차 인용으로 적었으나 이제 해당 쪽을 읽었다. 주소: https://www.bu.edu/partisanreview/books/PR1960V27N3/HTML/files/assets/basic-html/page1.html (사이트 쪽 = 인쇄 쪽 − 382)
+
+- 396쪽: 말은 희생자 모두를 대신하지만 「the mare stands above all for Raskolnikov himself」. 노파를 죽이면 「he would be killing himself too」라는 경고.
+- 397쪽: 병든 약혼녀에 대한 말은 「a meaningful admission」인데 비평가들이 소냐를 감싸고 싶은 듯(「wanted to spare Sonia」) 지나쳤다. 소냐도 「in her own way」 병들었고 외모 묘사에 「much in common」이 있다.
+- 398~399쪽: 의식이 「consumes motives as fast as it produces them」. 「this idea of him as the criminal in search of his own motive is precisely what is so new and original」.
+- 401쪽: 포르피리는 그를 「a modern case」로 본다. 현대성은 「spiritual and mental self-division and self-contradiction」. **체포를 미룬 까닭과 잇는 말은 라브에게 없다**(페이지에 밝힘).
+- 402쪽: 「he nevertheless remains essentially unrepentant to the end」. 자수는 「because of confusion and despair」. 그의 생각은 「as given on the level of thought」 받아들여야 한다.
+- 404쪽: 일인칭으로 쓴 앞선 원고는 「the cramping effects of the method of narration in the first person」 때문에 버렸고, 스비드리가일로프와 포르피리가 「viewpoints or perspectives」로 들어왔다.
+- 407쪽: 「the guilt he refuses to acknowledge and strains every nerve to repress」, 「the feeling of absolute aloneness」.
+- 408쪽: 스비드리가일로프를 「merely Raskolnikov's double」로 보아서는 안 된다. 독립된 존재다.
+
+### 그 밖
+
+- Sebastian Gardner, "Metaphysical Motivation: Crime and Punishment in the Light of Schelling", Robert Guay 편, *Dostoevsky's Crime and Punishment: Philosophical Perspectives*(Oxford UP, 2019). https://discovery.ucl.ac.uk/10057046/3/Gardner_4DOSTOYEVSKY%20C%26P%20deposited%20UCL.pdf : 「Raskolnikov seeks proof of the reality of human freedom」. 그 행동의 의미는 「never lay on the ethical plane」. 각주 25: 에필로그에 「to assent to it in all of its unconvincingness」 하라고 독자에게 청한다. 받아들이지 않는 독자는 자기 답을 내야 한다(요지).
+- 바흐친의 문턱: Andrei Kofman, Bakhtiniana 16.2(2021), https://scielo.br/j/bak/a/7mKTjm9r5GcwgWBnV9BvjQF/?lang=en 가 인용한 말. 「Up, down, the stairway, the threshold, the foyer, the landing」이 위기의 지점이라는 뜻을 얻는다. **2차 인용(Kofman 경유).**
+- Steven Cassedy, "The Formal Problem of the Epilogue in Crime and Punishment", *Dostoevsky Studies* 3(1982): 4절 ⑥의 내용. **2차 인용(McReynolds 경유).**
+
+### 1회차 검수 뒤 고친 근거
+
+- 라브 402쪽의 견줌: 자수는 「more because of confusion and despair than because of any real change of heart」. 생각은 동기로만이 아니라 「from also accepting them as given on the level of thought」. 갱생은 「only in the epilogue」에서 듣는다.
+- [원문 4.5] 포르피리가 일찍 잡지 않는 까닭: «я ему, так сказать, определенное положение дам»(확실한 처지를 주는 셈), «вот он и уйдет от меня в свою скорлупу»(제 껍데기 속으로 가 버린다), «пусть его погуляет пока»(당분간 돌아다니게 두라).
+- [원문 E.2] «Их воскресила любовь», «Вместо диалектики наступила жизнь». 서술자는 침묵하지 않는다. 과정을 설명하지 않을 뿐이다.
+- 라브의 '인정하지 않는 죄책감'(407쪽)과 '현대적 사례'(401쪽)는 물음의 답으로 쓰지 않는다. 앞의 것은 '양심이 벌했다'와 같은 답이고, 뒤의 것은 체포를 미룬 까닭을 말하지 않는다.
+- [원문 5.4] 소냐의 물음은 «Куда звал?»(어디로 불렀느냐)이다. 같은 장면에서 그는 «потому и пришел, что зол»(악해서 왔다)라고도 한다.
+- [원문 6.2] 체포하지 않는 까닭으로 대는 말은 «невыгодно»(이롭지 않다)이고, 이론을 믿지 않는다는 것은 달아나지 않을 까닭으로 댄 말이다. 둘을 잇는 것은 노트 작성자다.
+- [원문 4.5] 포르피리는 증거가 있더라도 일찍 잡지 않겠다고 말한다.
+- 주인공의 방에서도 큰일이 벌어진다: 3부 6장(스비드리가일로프), 6부 2장(포르피리).

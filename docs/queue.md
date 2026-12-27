@@ -51,12 +51,14 @@
 
 ## 다음 작품을 쓰는 순서
 
+이미 실린 작품을 고칠 때는 `published`를 그대로 두고 가지에서 고친다. 바뀐 부분을 3단계 뒤와 똑같이 독립 검수에 맡기고, 통과한 뒤에 합친다.
+
 쓰기와 검수는 서로 다른 독립된 에이전트가 합니다. **쓴 쪽이 스스로 통과시키지 않습니다.**
 
 0. 대기 맨 위의 작품을 "작업 중"으로 옮기고 slug(영문 소문자와 하이픈)를 정한다. 가지 `work/<slug>`를 만든다.
 1. `LESSONS.md`의 예방 규칙을 읽는다.
-2. 조사: 원작의 구성, 주요 비평과 맞서는 읽기, 작가·시대를 조사해 `docs/research/<slug>.md`에 출처와 함께 적는다(`docs/writing-guide.md` 3절).
-3. 초안: 물음 목록을 정하고(사람과 함께 일하면 사용자에게 먼저 보여 준다), `docs/writing-guide.md`대로 `src/content/works/<slug>.yaml`을 `status: draft`로 쓴다. `npm run build` 통과.
+2. 조사: 원작의 구성, 주요 비평과 맞서는 읽기, 물음마다 두 견해 밖의 답, 해설 거리, 작가·시대를 조사해 `docs/research/<slug>.md`에 출처와 함께 적는다(`docs/writing-guide.md` 3절).
+3. 초안: 물음 목록을 정하고(사람과 함께 일하면 사용자에게 먼저 보여 준다), `docs/writing-guide.md`대로 `src/content/works/<slug>.yaml`을 `status: draft`로 쓴다. 해설(`commentary`)과 다른 답(`answers`)까지 채운다. `npm run build` 통과.
    무대 그림도 이때 그린다: `src/art/<slug>.astro`(`docs/writing-guide.md`의 "무대 그림"). 없으면 기본 상자가 나온다.
 4. 검수: 쓴 쪽과 다른 에이전트 둘이 `docs/review-checklist.md`로 사실 검수(F)와 균형·읽힘 검수(B, R)를 한다.
 5. 고치기: 막음을 고치고 결함마다 `LESSONS.md`에 기록한다.

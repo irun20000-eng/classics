@@ -412,3 +412,26 @@
 - 부록 과거 시제는 관습일 뿐이라는 Medium 글. 검색 요약만 보았으므로 근거로 쓰지 않았다.
 - 한국저작권위원회 상담 글 본문, GitHub Pages의 실제 서버 위치.
 - 읽은 전자 텍스트와 전집판의 낱말 차이.
+
+## 해설과 다른 답의 근거 (2026-12-27)
+
+`commentary`와 `questions[].answers`에 쓴 것 가운데 위 절들에 없던 것만 적는다. 새 글은 모두 요지이고, 원문 직접 인용을 늘리지 않았다.
+
+- **Ben Pimlott, 1989년 해설**(오웰 재단 사이트, 읽음)
+  - 줄리아의 규칙은 「much more dangerous than Winston's intellectual doubts」. 성의 행복이 체제에 가장 큰 위협이기 때문이다. 4절 ①의 "어느 한쪽에 세우지 않는다"는 그대로이고, 그래서 두 견해 밖의 답으로 실었다.
+  - 「unceasing war on memory」는 소설의 「most ingenious and terrifying devices」 가운데 하나. **2+2를 두고 한 말은 아니다**(페이지에 밝힘).
+  - 오브라이언은 「an intellectual construct: not a flesh-and-blood human being at all」, 「ultimate, black image of totalitarianism」.
+  - 「a book about the continuing present: an update on the human condition」. 겉의 메시지는 희망이 없다는 것처럼 보이지만 「far from a despairing book」.
+  - 「the mournful image of Winston's long-disappeared mother」가 어른거린다.
+- **Irving Howe, 1950**(읽음): 스미스와 오브라이언과 줄리아는 「not credible human beings. But that does not really matter, since there is no reason to read 1984 as a novel」.
+- **Isaac Deutscher, 1955**(읽음): 이유를 모른다는 말이 「the refrain of 1984」, 책은 「a cry from the abyss of despair」.
+- **Paul O'Flinn, 1984**(읽음): 줄리아는 「not sufficiently focussed to be given a surname」, 「all her rebellion brings is the downfall of the male protagonist」. "반역자인지 가릴 재료가 모자란다"는 연결은 노트 작성자의 것이다(페이지에 밝힘).
+- **Philip Rahv, 1949**: 4절 ④의 "사이에 있는 사람"을 두 견해 밖의 답으로 실었다.
+- **1949년 성명**: 5절 표의 주의(워버그의 메모)를 `whose`에 함께 적었다.
+- 윈스턴의 눈이 자주 틀린다는 것, 어머니가 세 번 돌아온다는 것, 유리가 지켜 주면서 들여다보이게도 한다는 것은 **노트 작성자의 읽기**다.
+
+### 1회차 검수 뒤 고친 근거
+
+- 라브 1949, 748쪽(검수자가 확인): 당 엘리트가 이 진실을 「for very long」 안고 살 수 있으리라고 생각하기 어렵다. 권력이 다른 목적의 수단이라는 허구를 「to believe」해야 한다. 설득력이 있다는 평에는 「in social and political terms」라는 한정이 붙는다. '입 밖에 낼 수 있느냐'의 문제가 아니다.
+- 핌롯의 「a book about the continuing present」, 「far from a despairing book」은 '당은 끝내 이겼는가'의 답으로 쓰지 않는다. 이겼는지를 말하지 않는다. 그 자리에는 [3.4]의 다짐(머리는 졌지만 마음 깊은 곳은 지킨다, 미워하며 죽는 것이 자유)을 잣대로 삼은 견해를 실었다.
+- 텔레스크린이 언제 달렸는지는 확인하지 못했으므로 "처음부터 들여다보였다"고 쓰지 않는다.

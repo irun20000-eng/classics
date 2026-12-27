@@ -28,6 +28,11 @@ const view = z.object({
   weakness: z.string(),
 });
 
+// 두 견해 밖의 가능한 답. id는 방문자의 선택(answer-<id>)으로 저장되므로 공개한 뒤 바꾸지 않는다.
+const answer = view.extend({
+  id: z.string().regex(/^[a-z0-9-]+$/, '영문 소문자·숫자·하이픈만 쓸 수 있습니다'),
+});
+
 const question = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/, '영문 소문자·숫자·하이픈만 쓸 수 있습니다'),
   ask: z.string(),
@@ -36,6 +41,7 @@ const question = z.object({
   scenes: z.array(z.object({ name: z.string(), where: z.string(), text: z.string() })).min(1).max(4),
   views: z.tuple([view, view]),
   third: z.object({ title: z.string(), body: z.string(), choice: z.string() }).optional(),
+  answers: z.array(answer).max(4).default([]),
 });
 
 const works = defineCollection({
@@ -66,6 +72,12 @@ const works = defineCollection({
         })
         .optional(),
       plot: z.array(z.object({ stage: z.string(), text: z.string() })).min(1),
+      commentary: z
+        .object({
+          basis: z.string(),
+          parts: z.array(z.object({ heading: z.string(), where: z.string(), body: z.string() })).min(3).max(7),
+        })
+        .optional(),
       questions: z.array(question).min(3).max(8),
       context: z.array(z.object({ heading: z.string(), body: z.string() })),
       takeaways: z.array(z.object({ title: z.string(), body: z.string() })),
@@ -82,6 +94,27 @@ const works = defineCollection({
           });
         }
         seen.add(q.id);
+        if (new Set(q.answers.map((a) => a.id)).size < q.answers.length) {
+          ctx.addIssue({
+            code: 'custom',
+            path: ['questions', i, 'answers'],
+            message: `물음 "${q.id}" 안에서 답 id가 겹칩니다`,
+          });
+        }
+        if (work.status === 'published' && q.answers.length + (q.third ? 1 : 0) < 2) {
+          ctx.addIssue({
+            code: 'custom',
+            path: ['questions', i, 'answers'],
+            message: `공개(published) 작품은 물음마다 두 견해 밖의 답이 2개 이상 있어야 합니다(third도 하나로 셉니다). 물음 "${q.id}"`,
+          });
+        }
+        if (q.answers.length + (q.third ? 1 : 0) > 4) {
+          ctx.addIssue({
+            code: 'custom',
+            path: ['questions', i, 'answers'],
+            message: `두 견해 밖의 답은 third까지 합쳐 4개까지입니다. 물음 "${q.id}"`,
+          });
+        }
       });
       const onField = contrast(INK, work.color.field);
       if (onField < 4.5) {
@@ -97,6 +130,13 @@ const works = defineCollection({
           code: 'custom',
           path: ['color', 'text'],
           message: `종이색 위의 글자 색 대비가 ${onPaper.toFixed(2)}:1입니다. 4.5:1 이상이 되게 더 어두운 색을 고르세요`,
+        });
+      }
+      if (work.status === 'published' && !work.commentary) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['commentary'],
+          message: '공개(published) 작품은 해설(commentary)이 있어야 합니다',
         });
       }
       if (work.status === 'published' && work.sources.length < 1) {
