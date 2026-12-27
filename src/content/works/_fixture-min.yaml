@@ -13,6 +13,27 @@ addedOn: 2026-12-04
 plot:
   - stage: 가짜 시작
     text: 가짜 줄거리의 시작입니다.
+commentary:
+  basis: 가짜 비평가의 글에 기댄 가짜 해설입니다.
+  parts:
+    - heading: 가짜 해설 1
+      where: 가짜 1장
+      body: |-
+        가짜 해설의 첫 문단입니다.
+
+        가짜 해설의 둘째 문단입니다.
+    - heading: 가짜 해설 2
+      where: 가짜 2장
+      body: |-
+        가짜 해설의 첫 문단입니다.
+
+        가짜 해설의 둘째 문단입니다.
+    - heading: 가짜 해설 3
+      where: 가짜 3장
+      body: |-
+        가짜 해설의 첫 문단입니다.
+
+        가짜 해설의 둘째 문단입니다.
 context:
   - heading: 가짜 시대
     body: 가짜 시대 설명입니다.
@@ -43,6 +64,17 @@ questions:
         whose: 가짜 비평가 나
         body: 가짜 견해 나의 본문입니다.
         weakness: 가짜 견해 나의 약점입니다.
+    answers:
+      - id: fake-answer-1
+        name: 가짜 다른 답 1
+        whose: 가짜 인물의 대답
+        body: 가짜 다른 답의 본문입니다.
+        weakness: 가짜 다른 답의 약점입니다.
+      - id: fake-answer-2
+        name: 가짜 다른 답 2
+        whose: 가짜 인물의 대답
+        body: 가짜 다른 답의 본문입니다.
+        weakness: 가짜 다른 답의 약점입니다.
   - id: fake-2
     ask: 가짜 물음 2, 가짜 작품의 주인공은 옳았는가
     pairing: 가짜 짝 2
@@ -63,6 +95,17 @@ questions:
         whose: 가짜 비평가 나
         body: 가짜 견해 나의 본문입니다.
         weakness: 가짜 견해 나의 약점입니다.
+    answers:
+      - id: fake-answer-1
+        name: 가짜 다른 답 1
+        whose: 가짜 인물의 대답
+        body: 가짜 다른 답의 본문입니다.
+        weakness: 가짜 다른 답의 약점입니다.
+      - id: fake-answer-2
+        name: 가짜 다른 답 2
+        whose: 가짜 인물의 대답
+        body: 가짜 다른 답의 본문입니다.
+        weakness: 가짜 다른 답의 약점입니다.
   - id: fake-3
     ask: 가짜 물음 3, 가짜 작품의 주인공은 옳았는가
     pairing: 가짜 짝 3
@@ -83,3 +126,14 @@ questions:
         whose: 가짜 비평가 나
         body: 가짜 견해 나의 본문입니다.
         weakness: 가짜 견해 나의 약점입니다.
+    answers:
+      - id: fake-answer-1
+        name: 가짜 다른 답 1
+        whose: 가짜 인물의 대답
+        body: 가짜 다른 답의 본문입니다.
+        weakness: 가짜 다른 답의 약점입니다.
+      - id: fake-answer-2
+        name: 가짜 다른 답 2
+        whose: 가짜 인물의 대답
+        body: 가짜 다른 답의 본문입니다.
+        weakness: 가짜 다른 답의 약점입니다.

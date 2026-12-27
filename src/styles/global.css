@@ -64,6 +64,12 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .asks a em{font-style:normal;font-family:var(--sans);font-size:14px;color:var(--quiet);text-align:right}
 .asks a:hover strong{text-decoration:underline;text-decoration-color:var(--wall);text-decoration-thickness:4px;text-underline-offset:6px}
 
+/* 해설 */
+.commentary .item{max-width:38em;margin:0 0 32px}
+.commentary h3{font-size:clamp(21px,2.1vw,26px);font-weight:800;line-height:1.35;letter-spacing:-.02em;margin:0 0 4px}
+.commentary small{display:block;font-family:var(--sans);font-size:13.5px;font-weight:600;color:var(--wall-deep);margin:0 0 14px}
+.commentary .item p{margin:0 0 14px}
+
 /* 물음 하나 */
 .ask{background:var(--sheet);padding:clamp(36px,6vw,80px) 0}
 .ask.alt{background:var(--paper)}
@@ -92,9 +98,12 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .dark{background:var(--ink);color:#F1F2EE;border:2px solid var(--ink)}
 .dark .who{color:var(--wall);opacity:1}
 
-.third{max-width:33em;margin:clamp(28px,4vw,44px) 0 0}
-.third h3{font-size:21px;font-weight:700;margin:0 0 8px}
-.third p{margin:0 0 14px}
+.answers{list-style:none;max-width:38em;margin:clamp(28px,4vw,44px) 0 0;padding:0}
+.answers li{border-top:1px solid var(--ink);padding:18px 0 10px}
+.answers h3{font-size:clamp(20px,2vw,24px);font-weight:800;line-height:1.35;letter-spacing:-.02em;margin:0 0 6px}
+.answers p{margin:0 0 14px}
+.answers .who{font-family:var(--sans);font-size:14px;color:var(--quiet)}
+.answers .weak{font-family:var(--sans);font-size:14.5px;line-height:1.7;margin-top:18px;padding-top:12px;border-top:1px solid var(--rule)}
 
 /* 내 자리 정하기 */
 .stand{margin-top:clamp(32px,5vw,56px);padding-top:22px;border-top:2px solid var(--ink)}

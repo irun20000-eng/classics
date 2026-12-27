@@ -51,30 +51,73 @@ all('.reel').forEach((reel) => {
   const count = ctl.querySelector('span')!;
   reel.after(ctl);
   const pitch = () => (cards[1] ? cards[1].offsetLeft - cards[0].offsetLeft : reel.clientWidth);
+  const left = (card: HTMLElement) => Math.min(card.offsetLeft - cards[0].offsetLeft, reel.scrollWidth - reel.clientWidth);
+  // goal은 단추가 향하는 자리, seen은 읽던 카드다. 화면을 돌려 배치가 바뀌면 seen으로 되돌린다.
+  let goal = 0;
+  let seen = 0;
+  let settle = 0;
   const update = () => {
     if (!reel.clientWidth) return;
     const fits = reel.scrollWidth <= reel.clientWidth + 4;
     const end = reel.scrollLeft + reel.clientWidth >= reel.scrollWidth - 4;
     const at = end ? cards.length : Math.round(reel.scrollLeft / pitch()) + 1;
     ctl.classList.toggle('fits', fits);
+    // 꺼지는 단추에 초점이 있으면 초점이 문서 밖으로 떨어진다. 옆 단추로 옮기면 엔터를 이어 누를 때 되돌아가므로 카드 묶음으로 옮긴다.
+    const held = document.activeElement;
     prev.disabled = reel.scrollLeft < 4;
     next.disabled = end;
     count.textContent = `${cards.length}장 가운데 ${at}번째`;
     if (fits) reel.removeAttribute('tabindex');
     else reel.tabIndex = 0;
+    if (!fits && ((held === prev && prev.disabled) || (held === next && next.disabled))) reel.focus({ preventScroll: true });
   };
-  const move = (d: number) => reel.scrollBy({ left: d * pitch(), behavior: calm ? 'auto' : 'smooth' });
+  const move = (d: number) => {
+    const stops = cards.map(left);
+    goal = d > 0 ? stops.find((x) => x > goal + 4) ?? goal : stops.findLast((x) => x < goal - 4) ?? 0;
+    reel.scrollTo({ left: goal, behavior: calm ? 'auto' : 'smooth' });
+  };
+  const rest = () => {
+    if (!reel.clientWidth || reel.scrollWidth <= reel.clientWidth + 4) return;
+    goal = reel.scrollLeft;
+    // 넓은 화면에서는 끝의 여러 카드가 같은 자리에 멈춘다. 읽던 카드의 자리 그대로면 다시 세지 않는다.
+    if (Math.abs(goal - left(cards[seen])) < 4) return;
+    const end = goal + reel.clientWidth >= reel.scrollWidth - 4;
+    seen = end ? cards.length - 1 : Math.round(goal / pitch());
+  };
+  // 카드 간격이 달라졌거나 세로 배치에서 돌아왔으면 읽던 카드로 되돌린다.
+  let laid = 0;
+  const layout = () => {
+    const gap = !reel.clientWidth || reel.scrollWidth <= reel.clientWidth + 4 ? 0 : pitch();
+    if (gap && gap !== laid) {
+      goal = left(cards[seen]);
+      reel.scrollTo({ left: goal, behavior: 'instant' });
+    }
+    laid = gap;
+    update();
+  };
+  new ResizeObserver(layout).observe(reel);
   prev.addEventListener('click', () => move(-1));
   next.addEventListener('click', () => move(1));
-  reel.addEventListener('scroll', update, { passive: true });
-  measures.set(reel, update);
+  reel.addEventListener('scroll', () => {
+    update();
+    clearTimeout(settle);
+    settle = window.setTimeout(rest, 150);
+  }, { passive: true });
+  // 글이 긴 카드는 키보드 초점을 받는다. 화면 밖에 있던 카드면 끌어온다.
+  reel.addEventListener('focusin', (e) => {
+    const card = cards.find((c) => c.contains(e.target as Node));
+    if (!card || reel.scrollWidth <= reel.clientWidth + 4) return;
+    goal = left(card);
+    reel.scrollTo({ left: goal, behavior: calm ? 'auto' : 'smooth' });
+  });
+  measures.set(reel, layout);
 });
 
-// 물음의 네 단계
+// 물음의 단계
 function step(ask: HTMLElement, n: number, focus = true) {
   ask.dataset.step = String(n);
-  all<HTMLButtonElement>('.steps button', ask).forEach((b, i) => {
-    if (i === n) b.setAttribute('aria-current', 'step');
+  all<HTMLButtonElement>('.steps button', ask).forEach((b) => {
+    if (b.dataset.to === String(n)) b.setAttribute('aria-current', 'step');
     else b.removeAttribute('aria-current');
   });
   if (n === 2) resets.get(ask)?.();
@@ -84,7 +127,7 @@ function step(ask: HTMLElement, n: number, focus = true) {
 const resets = new Map<Element, () => void>();
 
 all('.ask').forEach((ask) => {
-  all<HTMLButtonElement>('.steps button', ask).forEach((b, i) => b.addEventListener('click', () => step(ask, i)));
+  all<HTMLButtonElement>('.steps button', ask).forEach((b) => b.addEventListener('click', () => step(ask, Number(b.dataset.to))));
 
   // 두 견해: 손잡이를 밀어 한쪽을 넓힌다. 처음은 언제나 반반이다.
   const spread = ask.querySelector<HTMLElement>('.spread')!;

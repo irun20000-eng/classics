@@ -151,7 +151,7 @@
 
 **(10) "스트린드베리의 『결혼』(Giftas, 1884)"** → **맞음. 1부 서문(Företal) 가운데 『인형의 집』을 다루는 대목(13~19쪽)을 스웨덴어로 읽음.** 같은 책에 실린 단편 「Ett dockhem」은 읽지 않았다. 출간 연도 1884년은 검색 결과(위키백과 요약)로만 확인했다 — **2차 인용(위키백과 경유)**, 내가 읽은 판은 1913년 전집 14권이다.
 
-**(11) "Toril Moi"** → **실패.** "First and Foremost a Human Being"(Modern Drama 49권 3호, 2006; 저서 *Henrik Ibsen and the Birth of Modernism* 7장)의 서지는 검색으로 보았으나 본문은 열람 제한이라 읽지 못했다. **모이의 이름으로 어떤 견해도 쓰지 말 것.**
+**(11) "Toril Moi"** → **실패.** "First and Foremost a Human Being"(Modern Drama 49권 3호, 2006; 저서 *Henrik Ibsen and the Birth of Modernism* 7장)의 서지는 검색으로 보았으나 본문은 열람 제한이라 읽지 못했다. (2026-12-27 뒤에 공개된 앞부분을 읽었다. 맨 아래 "해설과 다른 답의 근거" 참조.)
 
 **(12) "초연 당시의 반응"** → **맞음.** 아래 4절에 서평별로 정리.
 
@@ -442,3 +442,29 @@
 
 - 나무(1막 끝): 「Her skal lys - og her skal blomster.」(여기에는 초를, 여기에는 꽃을.) 꼭대기 별은 희곡에 없어 그리지 않는다.
 - 문(1막 첫 무대 지시): 뒤쪽 오른편 문은 현관(forstuen)으로 이어진다. 3막에서 노라가 이 문으로 나간다. 문 너머를 바깥으로 그리지 않는다.
+
+## 해설과 다른 답의 근거 (2026-12-27)
+
+`commentary`와 `questions[].answers`에 쓴 것 가운데 위 절들에 없던 것만 적는다.
+
+- **Toril Moi, "First and Foremost a Human Being", Modern Drama 49.3(2006)**. 3절 (11)에서 읽지 못했다고 적었으나 Project MUSE가 공개한 앞부분을 읽었다(https://muse.jhu.edu/journals/modern_drama/v049/49.3moi.pdf). **공개된 앞부분만 읽었으므로 이 범위를 넘겨 쓰지 않는다.**
+  - 헬메르: 「a card-carrying idealist aesthete if ever there was one」.
+  - 두 사람: 「taking themselves to be starring in various idealist scenarios of female sacrifice and male rescue」.
+  - 희곡: 「a fierce analysis of everyday theatricality」, 「a devastating critique of idealism entwined with a turn to the everyday」.
+  - 「But Nora claims her humanity only after explicitly rejecting two other identities: namely, "doll" and "wife and mother."」
+  - 노라의 싸움은 「rightly considered an exemplary case of women's struggle for political and social rights」. 요구하는 것은 법과 제도만이 아니라(「not just, or not even primarily」) 사람과 사랑의 생각이 바뀌는 것이다.
+  - "3막의 노라는 배역을 내려놓은 것"이라는 말은 읽은 범위에 없다. 페이지에 "그 읽기에서 나아간 것"이라고 밝혔다.
+- **James Huneker, *Iconoclasts: A Book of Dramatists*(Scribner, 1905)**, Project Gutenberg #47546. 끝은 「an unresolved cadence」, 노라는 「suffer and grow—and be herself」. 저작권이 끝난 책.
+- **결산과 앉음**: 1절 3막 10번. 「opgør」의 두 뜻은 7절 번역 메모.
+- **다른 결말의 노라**: 3절 (5)의 독일어 원고. **유모**: 9절의 2막 대목. **크로그스타**: 1절 1막 8번. **템플턴의 안티고네와 '나 자신에 대한 의무'**: 4절 ⑤와 ①. **쇼의 환상이 깨지는 순서**: 4절 ②.
+- 린데와 크로그스타의 장면을 부부의 마지막 장면과 견주는 것, 부르는 말의 변화를 따라가는 것은 **노트 작성자의 읽기**다. 학자의 이름을 붙이지 않는다.
+
+### 1회차 검수 뒤 고친 근거
+
+- 템플턴 33쪽(검수자가 확인): 「conflict between law and love」, 「stalwart defiance of the world」. '더 앞선 의무'라는 말은 없다.
+- 타란텔라 대목에서 토르발은 곧바로 「this is sheer madness. Stop」이라고 한다(영어 번역). 농담으로 듣지 않는다.
+- 첫 편지가 열릴 때 노라는 죽으려고 현관으로 달려 나가려던 참이다(3막).
+- 브란데스가 초연을 직접 보았다는 구절은 확인하지 못했다. 해설에서는 "1880년에 평을 쓴"이라고만 쓴다.
+- 3막의 순서: 「You have never loved me」가 먼저이고, 남편이 늘 다정했다는 말은 그 뒤다.
+- 2막의 유모: 아이들은 익숙해진다는 말은 노라가 전처럼 자주 함께 있지 못한다는 말에 한 대답이다. 아주 가 버리면 아이들이 잊겠느냐고 묻자 「Good heavens!—went away altogether?」라고 놀란다.
+- 브란데스의 평은 1880년. 초연은 1879년 12월 21일이다.

@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 고전·명작을 읽지 않은 사람이 그 작품을 이야기할 수 있게 해 주는 한국어 정적 사이트입니다.
-작품 한 편이 한 페이지이고, 줄거리보다 그 작품이 던지는 물음과 맞서는 견해가 본문입니다.
+작품 한 편이 한 페이지이고, 줄거리보다 해설(`commentary`)과, 그 작품이 던지는 물음에 대한 맞서는 두 견해와 그 밖의 가능한 답(`answers`)이 본문입니다.
 Astro로 빌드해 GitHub Pages(https://irun20000-eng.github.io/classics/)에 올립니다. 설계: `docs/superpowers/specs/2026-12-04-classics-design.md`.
 
 ## 명령어

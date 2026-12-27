@@ -15,17 +15,27 @@ interface Props {
       { name: string; whose: string; body: string; weakness: string },
     ];
     third?: { title: string; body: string; choice: string };
+    answers: { id: string; name: string; whose: string; body: string; weakness: string }[];
   };
   next?: { href: string; big: string; small: string };
 }
 const { workId, index, question: q, next } = Astro.props;
+const hasMore = Boolean(q.third) || q.answers.length > 0;
+// data-to 값은 frame.css와 frame.ts의 단계 번호와 짝이다. 다른 답이 없는 초안은 3을 건너뛴다.
+const steps = [
+  { to: 0, name: '물음' },
+  { to: 1, name: '장면' },
+  { to: 2, name: '두 견해' },
+  ...(hasMore ? [{ to: 3, name: '다른 답' }] : []),
+  { to: 4, name: '내 생각' },
+];
 ---
 <article class:list={['ask', { alt: index % 2 === 1 }]} id={`q-${q.id}`} data-sec={`q-${q.id}`} data-step="0">
   <div class="wrap">
     <h2>{q.ask}</h2>
-    <div class="steps" role="group" aria-label="이 물음의 네 단계">
-      {['물음', '장면', '두 견해', '내 생각'].map((s, i) => (
-        <button type="button" data-to={i} aria-current={i === 0 ? 'step' : undefined}>{s}</button>
+    <div class="steps" role="group" aria-label="이 물음의 단계">
+      {steps.map((s) => (
+        <button type="button" data-to={s.to} aria-current={s.to === 0 ? 'step' : undefined}>{s.name}</button>
       ))}
     </div>
     <div class="setup"><Prose text={q.setup} /></div>
@@ -60,15 +70,28 @@ const { workId, index, question: q, next } = Astro.props;
       </div>
     </div>
 
-    {q.third && (
-      <div class="third">
-        <h3>{q.third.title}</h3>
-        <Prose text={q.third.body} />
-      </div>
+    {hasMore && (
+      <ul class="answers reel" aria-label="두 견해 밖의 답">
+        {q.third && (
+          <li>
+            <h3>{q.third.choice}</h3>
+            <p class="who">{q.third.title}</p>
+            <Prose text={q.third.body} />
+          </li>
+        )}
+        {q.answers.map((a) => (
+          <li>
+            <h3>{a.name}</h3>
+            <p class="who">{a.whose}</p>
+            <Prose text={a.body} />
+            <p class="weak"><b>이 답이 답해야 할 것.</b> {a.weakness}</p>
+          </li>
+        ))}
+      </ul>
     )}
 
     <div class="stand">
-      <Stance workId={workId} questionId={q.id} views={[q.views[0], q.views[1]]} third={q.third} />
+      <Stance workId={workId} questionId={q.id} views={[q.views[0], q.views[1]]} third={q.third} answers={q.answers} />
       {next && (
         <a class="next" href={next.href}>{next.big}<small>{next.small}</small></a>
       )}
