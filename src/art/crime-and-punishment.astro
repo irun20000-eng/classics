@@ -1,0 +1,35 @@
+---
+// 라스콜니코프의 다락방. 누런 벽지와 그 뒤의 구멍: 훔친 물건을 숨긴 곳(2부 1장).
+import Layer from '../components/Layer.astro';
+const n = (k: number) => Array.from({ length: k }, (_, i) => i);
+---
+<Layer z={-3}>
+  <rect width="400" height="500" fill="#C8A22C" />
+  {n(14).map((i) => <path d={`M${i * 30} 0V500`} stroke="#B18D1F" stroke-width="9" />)}
+  {n(42).map((i) => <path d={`M${15 + (i % 7) * 60} ${30 + Math.floor(i / 7) * 66}l7 11-7 11-7-11z`} fill="#8F7014" />)}
+</Layer>
+<Layer z={3}>
+  <path d="M-30-30H430V40L250 96-30 20z" fill="#6E5812" />
+  <path d="M-30 20L250 96 430 40" stroke="#3E3209" stroke-width="5" fill="none" />
+  <rect x="52" y="128" width="104" height="136" fill="#2B3448" stroke="#4A3B0B" stroke-width="10" />
+  <path d="M57 226l22-22 18 14 14-30 14 26 26 6v39H57z" fill="#151B28" />
+  <path d="M104 128V264M52 190H156" stroke="#4A3B0B" stroke-width="6" />
+</Layer>
+<Layer z={5}>
+  <path d="M262 296h104v106H262z" fill="#17130A" />
+  <path d="M276 392q4-30 30-28t26 28z" fill="#5E4A3A" />
+  <circle cx="330" cy="382" r="11" fill="none" stroke="#E9D48A" stroke-width="4" />
+  <path d="M286 366q14 20 30 6" stroke="#E9D48A" stroke-width="3" fill="none" />
+  <rect x="344" y="372" width="16" height="22" fill="#8E3B2E" />
+  <g class="act flap">
+    <path d="M256 290H372V408L330 404 300 410 256 402z" fill="#C8A22C" />
+    {n(4).map((i) => <path d={`M${270 + i * 30} 290V404`} stroke="#B18D1F" stroke-width="9" />)}
+    <path d="M256 402l44 8 30-6 42 4" stroke="#7B6110" stroke-width="3" fill="none" />
+  </g>
+</Layer>
+<Layer z={11}>
+  <path d="M-30 438H430V540H-30z" fill="#4A3B0B" />
+  <path d="M-20 372q0-16 18-16h30v52h176q18 0 18 18v48H-20z" fill="#1B2230" />
+  <path d="M28 408h176" stroke="#39435A" stroke-width="5" />
+  <path d="M60 404q50-26 128 2l22 58q-60 14-150 6z" fill="#39435A" />
+</Layer>

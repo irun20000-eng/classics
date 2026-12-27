@@ -125,17 +125,6 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .lib-head{max-width:1208px;margin:0 auto;padding:clamp(36px,7vw,96px) clamp(20px,5vw,64px) 0}
 .lib-head h1{font-size:clamp(56px,11vw,132px)}
 .lib-head p{font-family:var(--sans);font-size:17px;line-height:1.75;color:var(--quiet);margin:20px 0 0;max-width:30em}
-.shelf{list-style:none;margin:clamp(32px,6vw,72px) 0 0;padding:0}
-.shelf a{display:block;color:var(--ink);text-decoration:none;padding:clamp(24px,4vw,48px) clamp(20px,5vw,64px)}
-.shelf a:focus-visible{outline-offset:-8px}
-.shelf-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr auto;gap:8px clamp(16px,4vw,48px);align-items:end}
-.shelf-title{grid-column:1/-1;font-size:clamp(34px,6vw,72px);font-weight:800;line-height:1.1;letter-spacing:-.04em;margin:0}
-.shelf a:hover .shelf-title{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
-.shelf-by{font-family:var(--sans);font-size:15px;font-weight:500;margin:0;grid-column:1/-1}
-.shelf-gist{font-size:clamp(17px,2vw,21px);line-height:1.6;margin:8px 0 0;max-width:30em}
-.shelf-count{font-family:var(--sans);font-size:14px;font-weight:600;margin:0;white-space:nowrap}
-.empty{max-width:1080px;margin:clamp(32px,6vw,72px) auto 0;padding:0 clamp(20px,5vw,64px) 96px;font-size:20px;font-weight:500}
-
 @media (max-width:820px){
   body{font-size:16.5px}
   .cast{grid-template-columns:1fr 1fr}
@@ -145,7 +134,27 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
   .light{border-right:2px solid var(--ink);border-bottom:0}
   .asks a{grid-template-columns:1fr}
   .asks a em{text-align:left}
-  .shelf-in{grid-template-columns:1fr}
 }
 @media (max-width:480px){ .cast{grid-template-columns:1fr} }
-@media (prefers-reduced-motion:reduce){ *{transition:none !important;animation:none !important;scroll-behavior:auto !important} }
+
+/* 무대 그림: 겹이 --x, --y를 따라 어긋난다. .play를 붙이면 작품 고유의 동작을 한다. */
+.scene{position:absolute;inset:0;overflow:hidden}
+.scene > svg{position:absolute;left:-7%;top:-7%;width:114%;height:114%;transform:translate(calc(var(--x,0)*var(--z)*1px),calc(var(--y,0)*var(--z)*.6px));transition:transform .25s ease-out}
+.scene-title{position:absolute;inset:12% 8% auto;margin:0;font-size:clamp(24px,3vw,44px);font-weight:800;line-height:1.2;color:var(--ink)}
+.act{transform-box:fill-box}
+.flap{transform-origin:100% 0;transition:transform .8s cubic-bezier(.4,0,.2,1)}
+.play .flap{transform:rotate(-34deg) skewX(-10deg) scale(.86)}
+.door{transform-origin:left center;transition:transform .9s cubic-bezier(.5,.05,.2,1)}
+.play .door{transform:perspective(500px) rotateY(-68deg)}
+.shade{opacity:0;transition:opacity .9s}
+.play .shade{opacity:.45}
+
+/* 서재와 작품 사이: 같은 이름(stage-<slug>)의 상자와 무대가 이어진다 */
+@view-transition{navigation:auto}
+::view-transition-group(*){animation-duration:.7s;animation-timing-function:cubic-bezier(.6,0,.1,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.4s}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+  @view-transition{navigation:none}
+}

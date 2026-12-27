@@ -1,0 +1,36 @@
+---
+import Layer from './Layer.astro';
+
+interface Props { slug: string; title: string; field: string }
+const { slug, title, field } = Astro.props;
+const arts = import.meta.glob<{ default: any }>('../art/*.astro', { eager: true });
+const Art = arts[`../art/${slug}.astro`]?.default;
+---
+<div class="scene">
+  {Art ? <Art /> : (
+    <Fragment>
+      <Layer z={-3}>
+        <rect width="400" height="500" fill={field} />
+        {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <path d={`M${i * 54} 0V500`} stroke="#1B2230" stroke-opacity=".14" stroke-width="20" />)}
+      </Layer>
+      <Layer z={6}><path d="M-30 440H430V540H-30z" fill="#1B2230" /></Layer>
+      <p class="scene-title" aria-hidden="true">{title}</p>
+    </Fragment>
+  )}
+</div>
+
+<script>
+  // 손길에 따라 겹이 어긋난다. 손가락 화면에서는 스크롤을 따른다.
+  if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
+    const root = document.documentElement;
+    const tilt = (x: number, y: number) => {
+      root.style.setProperty('--x', x.toFixed(3));
+      root.style.setProperty('--y', y.toFixed(3));
+    };
+    if (matchMedia('(hover:hover)').matches) {
+      addEventListener('pointermove', (e) => tilt(1 - (e.clientX / innerWidth) * 2, 1 - (e.clientY / innerHeight) * 2), { passive: true });
+    } else {
+      addEventListener('scroll', () => tilt(Math.sin(scrollY / 160), 0), { passive: true });
+    }
+  }
+</script>
