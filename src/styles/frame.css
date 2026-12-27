@@ -1,7 +1,7 @@
 /* 작품 페이지의 틀. .framed가 없으면(스크립트 없음, 낮은 화면, 인쇄) global.css의 세로 배치 그대로다. */
 .stage{display:none;position:relative;overflow:hidden;background:var(--wall)}
 .why-yellow summary{cursor:pointer;font-weight:600;display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;text-underline-offset:5px}
-.steps,.grip,.flip,.menu,.bar .to-top,.to-lib,.to-sources,.ctl{display:none}
+.steps,.grip,.flip,.menu,.bar .to-top,.to-lib,.to-sources,.ctl,.plot-title{display:none}
 
 @media screen{
 .framed{
@@ -66,8 +66,9 @@
   /* 줄거리: 접는 틀을 없애고 카드로 */
   details.plot{flex:1;min-height:0;display:flex;flex-direction:column;border:0}
   details.plot::details-content{flex:1;min-height:0;display:flex;flex-direction:column}
-  details.plot summary{font-size:clamp(25px,3vw,42px);font-weight:800;line-height:1.25;letter-spacing:-.035em;padding:0 0 clamp(10px,2vh,22px);pointer-events:none}
-  details.plot summary span{display:none !important}
+  details.plot summary{display:none}
+  .plot-title{display:block}
+  @supports not selector(::details-content){details.plot{display:block;overflow:auto}}
 
   /* 물음 목록 */
   .asks{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));grid-auto-rows:minmax(130px,1fr);gap:14px;border:0;padding:4px}
@@ -135,7 +136,6 @@
     .ask[data-step="2"] h2{font-size:18px;margin-bottom:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:none}
     .spread{grid-template:calc(var(--s)*1%) minmax(0,1fr) / minmax(0,1fr);transition:grid-template-rows .45s cubic-bezier(.5,0,.1,1)}
     .side{--pad:15px}
-    .side.slim{overflow:hidden}
     .side.slim::after{content:none !important}
     .side h3{padding-right:64px}
     .grip{inset:calc(var(--s)*1%) 8px auto auto;width:60px;height:48px;margin:-24px 0 0;cursor:ns-resize;transition:top .45s cubic-bezier(.5,0,.1,1)}

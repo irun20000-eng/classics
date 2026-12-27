@@ -15,19 +15,22 @@ const current = () => {
   return secs.find((s) => s.dataset.sec === id) ?? secs[0];
 };
 
+let shown = '';
 function show(focus: boolean) {
   if (!root.classList.contains('framed')) return;
   const sec = current();
   const id = sec.dataset.sec ?? '';
   secs.forEach((s) => s.classList.toggle('on', s === sec));
   root.classList.toggle('inside', id !== 'top');
-  const tab = id.startsWith('q-') ? 'asks' : id === 'sources' ? 'takeaways' : id;
+  const tab = id.startsWith('q-') ? 'asks' : id === 'sources' && document.getElementById('takeaways') ? 'takeaways' : id;
   all<HTMLAnchorElement>('.menu a').forEach((a) => {
     if (a.hash === `#${tab}`) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   });
   window.scrollTo(0, 0);
-  if (sec.classList.contains('ask')) step(sec, 0, false);
+  // 화면을 돌린 것뿐이면 보던 단계에 그대로 둔다.
+  if (sec.classList.contains('ask') && id !== shown) step(sec, 0, false);
+  shown = id;
   measure(sec);
   if (focus) {
     const h = sec.querySelector<HTMLElement>('h1,h2');
@@ -101,7 +104,6 @@ all('.ask').forEach((ask) => {
   const flip = (side: HTMLElement, on: boolean) => {
     side.classList.toggle('flipped', on);
     const b = side.querySelector<HTMLButtonElement>('.flip')!;
-    b.setAttribute('aria-pressed', String(on));
     b.textContent = on ? '견해로 돌아가기' : '이 견해가 답해야 할 것';
   };
   resets.set(ask, () => {
@@ -110,13 +112,15 @@ all('.ask').forEach((ask) => {
     judge();
   });
   const judge = () => {
-    if (share !== 50 || dragging || !spread.offsetHeight) return;
+    if (share !== 50 || dragging || !spread.offsetHeight || spread.querySelector('.flipped')) return;
     // 반반일 때 본문이 네 줄도 안 보이면, 두 이름만 같은 크기로 보여 주고 고르게 한다.
     spread.classList.remove('peek');
     const cramped = sides.some((s) => {
       const tx = s.querySelector<HTMLElement>('.tx')!;
       const line = parseFloat(getComputedStyle(tx).lineHeight);
-      return s.getBoundingClientRect().bottom - tx.getBoundingClientRect().top < line * 4;
+      // 뒤집히는 움직임의 영향을 받지 않는 offset 값으로 잰다.
+      const foot = s.querySelector<HTMLElement>('.flip')!.offsetHeight;
+      return s.offsetTop + s.offsetHeight - foot - tx.offsetTop < line * 4;
     });
     spread.classList.toggle('peek', cramped);
   };
@@ -165,7 +169,15 @@ function fit() {
   if (on) show(false);
   else if (location.hash) current().scrollIntoView();
 }
-tall.addEventListener('change', fit);
+// 손가락 화면에서는 주소창이 접히기만 해도 높이가 변한다. 읽는 중에 배치가 바뀌지 않게, 돌렸을 때만 다시 정한다.
+let width = innerWidth;
+tall.addEventListener('change', () => {
+  if (matchMedia('(hover:none)').matches && innerWidth === width) return;
+  width = innerWidth;
+  fit();
+});
+addEventListener('beforeprint', () => { if (why) why.open = true; });
+addEventListener('afterprint', () => { if (why) why.open = !root.classList.contains('framed'); });
 narrow.addEventListener('change', () => show(false));
 addEventListener('resize', () => measure(document.body));
 addEventListener('hashchange', () => show(true));

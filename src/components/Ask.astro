@@ -46,14 +46,14 @@ const { workId, index, question: q, next } = Astro.props;
         <p class="who">{q.views[0].whose}</p>
         <div class="tx"><Prose text={q.views[0].body} /></div>
         <p class="weak"><b>이 견해가 답해야 할 것.</b> {q.views[0].weakness}</p>
-        <button type="button" class="flip" aria-pressed="false">이 견해가 답해야 할 것</button>
+        <button type="button" class="flip">이 견해가 답해야 할 것</button>
       </div>
       <div class="side dark on-ink" data-side="1">
         <h3>{q.views[1].name}</h3>
         <p class="who">{q.views[1].whose}</p>
         <div class="tx"><Prose text={q.views[1].body} /></div>
         <p class="weak"><b>이 견해가 답해야 할 것.</b> {q.views[1].weakness}</p>
-        <button type="button" class="flip" aria-pressed="false">이 견해가 답해야 할 것</button>
+        <button type="button" class="flip">이 견해가 답해야 할 것</button>
       </div>
       <div class="grip" role="slider" tabindex="0" aria-label="두 견해의 넓이" aria-valuemin="18" aria-valuemax="82" aria-valuenow="50" aria-valuetext="반반">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l-6 7 6 7M15 5l6 7-6 7" /></svg>

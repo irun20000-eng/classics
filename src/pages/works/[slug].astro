@@ -26,7 +26,7 @@ const menu = [
   ['plot', '줄거리'],
   ['asks', '물음'],
   ...(hasContext ? [['context', '배경']] : []),
-  ...(w.takeaways.length > 0 ? [['takeaways', '얻어갈 것']] : []),
+  ...(w.takeaways.length > 0 ? [['takeaways', '얻어갈 것']] : w.sources.length > 0 ? [['sources', '자료']] : []),
 ];
 const nextOf = (i: number) => {
   const nextQ = w.questions[i + 1];

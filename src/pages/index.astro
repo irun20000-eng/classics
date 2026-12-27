@@ -13,6 +13,13 @@ const works = await getVisibleWorks();
 const gap = Math.min(0.35, 0.9 / Math.max(works.length, 1));
 ---
 <Base title="서재" themeColor="#262E3E" bodyClass="gallery">
+  <script slot="head" is:inline>
+    // 불이 켜지는 것은 처음 열 때 한 번뿐이다. 작품에서 돌아왔을 때는 켜진 채로 둔다.
+    try {
+      if (sessionStorage.getItem('classics:lamp')) document.documentElement.classList.add('lamped');
+      else sessionStorage.setItem('classics:lamp', '1');
+    } catch {}
+  </script>
   <header class="lib-head">
     <h1>서재</h1>
     <p>읽지 않고도 이야기할 수 있게, 고전을 물음으로 풉니다.</p>

@@ -143,7 +143,7 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .scene-title{position:absolute;inset:12% 8% auto;margin:0;font-size:clamp(24px,3vw,44px);font-weight:800;line-height:1.2;color:var(--ink)}
 .act{transform-box:fill-box}
 .flap{transform-origin:100% 0;transition:transform .8s cubic-bezier(.4,0,.2,1)}
-.play .flap{transform:rotate(-34deg) skewX(-10deg) scale(.86)}
+.play .flap{transform:rotate(-64deg) skewX(-12deg) scale(.74)}
 .door{transform-origin:left center;transition:transform .9s cubic-bezier(.5,.05,.2,1)}
 .play .door{transform:perspective(500px) rotateY(-68deg)}
 .shade{opacity:0;transition:opacity .9s}

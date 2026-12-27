@@ -435,3 +435,10 @@
 - 템플턴(31~32쪽): "let us give Nora Helmer the same rights as Torvald Helmer, and let him consider her his equal… if we emancipate Nora… there is no play; or, rather, there is the resolution of the play"(노라에게 토르발과 같은 권리를 주고 그가 노라를 동등하게 여기게 해 보라… 노라를 해방하면 연극이 없다. 아니, 연극의 해결만 남는다).
 - 브란데스의 "sharpest drawn"은 노라와 헬메르 둘을 견준 말이다. 쇼의 "모범적인 남편"은 "irreproachable from the standpoint of the ordinary idealist morality"(흔한 이상주의 도덕의 자리에서 보면 흠잡을 데 없는)라는 한정 아래 있다.
 - 스크람: "His whole life has, first and foremost, been about protecting his own hide"(그의 한평생은 무엇보다 제 몸을 지키는 일이었다).
+
+## 무대 그림의 근거 (2026-12-27)
+
+`src/art/a-dolls-house.astro`.
+
+- 나무(1막 끝): 「Her skal lys - og her skal blomster.」(여기에는 초를, 여기에는 꽃을.) 꼭대기 별은 희곡에 없어 그리지 않는다.
+- 문(1막 첫 무대 지시): 뒤쪽 오른편 문은 현관(forstuen)으로 이어진다. 3막에서 노라가 이 문으로 나간다. 문 너머를 바깥으로 그리지 않는다.
