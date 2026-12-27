@@ -159,9 +159,13 @@
   - 바로 이 물음에 답한다. 줄리아가 윈스턴을 넘는 정치적 관심을 보인다고 하고, 성을 정치적 행위로 보며, 형제단 이야기를 당이 지어낸 것으로 알아본 점을 든다(요지).
   - 답해야 할 것: 줄리아는 다음 세대에 관심이 없다고 말하고, 적국이 바뀐 것을 대수롭지 않게 여기며, 〈그 책〉을 듣다 잠든다. 남을 모아 무언가를 바꾸려는 장면이 없다.
 - **읽기 B — 줄리아가 지키는 것은 자기 삶의 즐거움이지 정치가 아니다.**
+  - **보완(초안 단계)**: Patai 866쪽의 말을 Calum Mechie의 박사 논문(옥스퍼드, 공개본)이 그대로 옮긴다. 「Her rebellion against the Party has no ideological or theoretical foundation; rather, it is grounded in her desire for pleasure」(당에 대한 그의 반항에는 이념이나 이론의 바탕이 없고, 즐거움을 바라는 마음에 뿌리를 둔다). 이 물음에 곧바로 답한다. 원문은 여전히 **2차 인용**(Mechie와 Preece, 서로 다른 두 글 경유).
+  - 섞어 쓰지 말 것: Ben Pimlott(역사가)의 1989년 펭귄 해설(**읽음**)은 「politics bores Julia stiff」(정치는 줄리아를 몹시 지루하게 한다)고 하면서도 줄리아의 방식이 윈스턴의 지적인 의심보다 훨씬 위험하다고 쓴다. 어느 한쪽에 세우지 않는다. Mechie 자신은 줄리아에게서 뚜렷한 반항의 정체성을 읽는다(A 쪽, 일부 읽음).
   - John Newsinger(오웰의 정치를 다룬 책을 쓴 역사가). 『Orwell's Politics』(1999) 132쪽, **2차 인용(Preece 경유).** 〈그 책〉을 듣다 잠드는 줄리아를 두고, 어리석거나 얕아서가 아니라 정치에 관심이 없다는 취지. **"어리석어서가 아니다"라는 한정어를 반드시 함께 옮길 것.**
   - Daphne Patai, PMLA 97.5(1982). 초록은 읽음, 줄리아의 목표가 억압적인 세계에서 즐거움을 얻는 것이라는 대목은 **2차 인용(Preece 경유)**.
   - 답해야 할 것: 이 세계에서는 즐거움이 이미 당에 맞서는 일이라고 작품이 직접 말한다 [2.2]. 줄리아는 당이 성을 억누르는 까닭과 가짜 전쟁을 윈스턴보다 먼저 짚는다.
+- Preece의 말(원문 확인): 「Julia's sense of politics comes from freedom」, 「a profound and sustained interest in politics that surpasses Smith's own degree of political development」, 「her strategy for survival is better and more effective than his」. 2.2의 "당에 날린 일격"은 서술의 말인데 Preece는 줄리아가 안다고 읽는다.
+- B 쪽 작품 사실: 삶은 간단하다, 즐겁게 지내고 싶고 저들은 막으려 하니 힘닿는 데까지 규칙을 어긴다. 당 전체를 비판하지는 않는다. 조직된 반란은 어리석고 어기면서 살아남는 쪽이 영리하다 [2.3]. 당은 언제까지나 그대로일 것이라 믿는다. 자기 삶에 닿을 때만 당의 가르침을 의심하고, 참과 거짓의 차이를 중요하게 여기지 않을 때가 많다 [2.5].
 - **A만의 장면**: 성 억압의 까닭을 설명하는 줄리아 [2.3], 로켓탄을 정부가 쏜다는 의심 [2.5], 헤어지지 않겠다고 먼저 말하는 줄리아 [2.8].
 - **B만의 장면**: 다음 세대에 관심이 없다는 말과 윈스턴의 허리 아래 농담 [2.5], 책을 듣다 잠드는 줄리아 [2.9].
 - **양쪽이 다투는 장면**: 「It was a political act.」 [2.2]. 이 문장은 줄리아의 말이 아니라 윈스턴의 눈을 따르는 서술이다.
@@ -173,10 +177,12 @@
 - **읽기 A — 있다. 프롤은 사람으로 남았고 그것이 작품의 희망이다.**
   - Bernard Crick(오웰 전기 작가), "The Reception of Nineteen Eighty-Four", 미국 의회도서관 1984년 학술회의 논문집(1985) 97~103쪽. **읽음.** 프롤이 사람으로 남았다는 말보다 더한 찬사가 있겠느냐고 묻는다(요지).
   - Peter Davison(오웰 전집 편집자), 같은 책 12쪽. **읽음.** 희망이 있다면 윈스턴 같은 지식인 지망자가 아니라 프롤에게 있었다고 쓴다(요지).
+  - Crick의 한정(102~103쪽): 많은 독자가 이런 대목을 놓치는 듯하다. 충분히 힘주어 쓰지 않아 진지하게 받아들이기 어렵다는 말은 「with more sense」(그보다는 일리 있게) 하는 말이라고 인정한다. Davison의 한정: 「Such hope as there was」(그나마 있었던 희망은).
   - 답해야 할 것: 작품 안에서 프롤은 한 번도 당에 맞서 움직이지 않는다. 희망을 말하는 사람은 프롤이 아니라 프롤을 바라보는 윈스턴이다.
 - **읽기 B — 작품이 말로는 희망을 주고 그림으로는 거둔다.**
   - Paul O'Flinn, "Rereading Nineteen Eighty-Four in 1984", International Socialism 2:23(1984). **읽음.** 프롤에게 희망이 있다는 되풀이를 두고 서사가 받쳐 주지 못하는 스러지는 믿음의 몸짓이라고 본다(요지). 프롤이 짐승에 빗대어 그려진다는 점을 든다.
   - Raymond Williams(영국 문화 비평가)도 같은 취지. **2차 인용(O'Flinn 경유).**
+  - O'Flinn의 논거(원문 확인): 파리를 터는 말, 개미, 새에 빗댄다. 「had no mind」(정신은 없고 팔과 가슴과 배가 있을 뿐)라는 2.10의 서술. 윈스턴만의 생각이라는 변호는 본문이 그 그림을 지울 까닭을 내놓지 않으므로 통하지 않는다.
   - 답해야 할 것: 짐승이라는 말은 당의 구호이고, 작품은 2부로 갈수록 윈스턴의 눈이 바뀌는 과정을 보여 준다. 처음의 묘사를 작품의 최종 판단으로 볼 수 있는가.
 - **A만의 장면**: 아이를 감싸는 팔과 "프롤은 사람이야" [2.7], 노래하는 여자를 보고 달라지는 윈스턴의 눈 [2.10].
 - **B만의 장면**: 냄비를 두고 다투다 끝나는 소동 [1.7], 복권에 매달리는 사람들과 노인의 조각난 기억 [1.8], 프롤은 결코 일어나지 않는다는 오브라이언의 단언 [3.3].
@@ -186,10 +192,12 @@
 ### ③ 둘 더하기 둘 — 빼앗긴 것은 진실인가, 사람의 마음인가 — **유지 권장** (근거의 세기: 강함, 단 Rorty는 2차)
 
 - **읽기 A — 핵심은 진실이다. 참과 거짓을 가르는 힘이 무너지면 자유도 무너진다.**
-  - James Conant(철학자, 시카고 대학), "Freedom, Cruelty, and Truth: Rorty versus Orwell", Brandom 편, Rorty and His Critics(2000) 268~342쪽. **268~270, 288~294쪽 읽음.** 꺾는 것만이 목적이라면 오브라이언이 거짓을 정말로 믿게 하려고 그토록 애쓸 까닭이 없다고 묻는다(요지).
+  - James Conant(철학자, 시카고 대학), "Freedom, Cruelty, and Truth: Rorty versus Orwell", Brandom 편, Rorty and His Critics(2000) 268~342쪽. **268~270, 288~294, 299~301쪽 읽음.** 꺾는 것만이 목적이라면 오브라이언이 거짓을 정말로 믿게 하려고 그토록 애쓸 까닭이 없다고 묻는다(요지).
+  - 299~300쪽(이번에 읽음): 당이 이 말을 부정해야 하는 것은 윈스턴이 마침 믿고 아끼기 때문이 아니라 참이고 누구나 쉽게 참인 줄 알 말이기 때문이다. 조직된 거짓말은 사람들이 스스로 판단할 힘을 빼앗아야만 이어진다. 그런 말은 때로 반드시 당의 이야기와 어긋난다(요지).
   - 답해야 할 것: 끝에서 윈스턴을 무너뜨린 것은 셈이 아니라 쥐다. 다섯이라고 쓴 뒤에도 그는 줄리아를 불렀다.
 - **읽기 B — 핵심은 잔혹이다. 둘 더하기 둘은 사람을 부수는 도구다.**
   - Richard Rorty(미국 철학자), Contingency, Irony, and Solidarity(1989) 8장. **2차 인용(Conant가 길게 인용한 대목 경유).** 둘 더하기 둘이 넷이라는 말이 참인지보다 그 말을 하고도 다치지 않는지가 중요하며, 다섯을 믿게 하는 까닭은 오직 그를 부수려는 것이라고 본다(요지).
+  - 176쪽의 같은 문장을 Conant와 Mechie가 따로 옮긴다. 「The only point in making Winston believe that two and two equals five is to break him」(다섯을 믿게 하는 단 하나의 목적은 그를 부수는 것이다). 까닭 없이 믿음을 부정하게 된 사람은 믿음과 바람을 앞뒤가 맞게 엮지 못해 자기를 자기에게 설명하지 못한다(요지, Conant 경유).
   - 답해야 할 것: 당은 한 사람을 부수는 데 그치지 않고 신문과 사전과 과거 전체를 고친다. 윈스턴이 지키려고 처음 적은 것도 이 셈이다.
 - **A만의 장면**: 일기의 자유 문장 [1.7], 사진을 태우고 기억하지 않는다고 말하는 오브라이언 [3.2], 기록국의 일 [1.4].
 - **B만의 장면**: 101호실 [3.5], 배신한 뒤 상대에게 같은 마음이 들지 않는다는 두 사람의 대화 [3.6].
@@ -200,11 +208,14 @@
 
 - **읽기 A — 믿을 만하다. 실제 권력자들의 생각을 드러낸 설계도다.**
   - Alfred Kazin(미국 비평가), 의회도서관 논문집(1985) 74~75쪽과 토론 117~118쪽. **읽음.** 크릭의 풍자설에 직접 반대하며 「a blueprint of what people really think in many governments today」(오늘날 많은 정부에서 사람들이 실제로 생각하는 것의 설계도)라고 말한다.
+  - 토론은 요약 기록이다(116~118쪽). 케이진은 크릭과 달리 오브라이언을 소설에서 가장 진지한 부분의 하나로 보고, 많은 정부가 사람들을 통제하는 힘만으로 둘 더하기 둘은 다섯이라고 말하게 할 수 있다고 실제로 믿는다고 말한다. 74쪽: 오브라이언의 연설은 오웰에게 이 세기 정치의 끔찍함의 본질을 나타낸다, 무서운 것은 냉소가 아니라 생각하는 방식이다, 정치 지식인의 권력은 언제나 옳아야 한다는 데 있다(요지).
   - 답해야 할 것: 자기 목적을 이렇게 숨김없이 말하고도 유지되는 지배층의 예를 들어야 한다. 이중사고를 하는 당원이 어떻게 자기 동기만은 똑바로 보는가.
 - **읽기 B — 믿으라고 쓴 답이 아니다. 권력만 좇는 생각이 얼마나 미친 것인지 보여 주는 풍자다.**
   - Bernard Crick, 같은 책 97~103쪽과 같은 토론. **읽음.** 권력을 그 자체로 쥘 수 있다는 제임스 버넘의 생각을 비웃는 패러디라고 본다(요지).
+  - 토론(116~118쪽): 「not a blueprint but plainly a complex parody」. 특히 당이 지질학과 자연의 법칙을 바꿀 수 있다고 말할 때 패러디다. 거짓을 버릇처럼 말하면 제 거짓말을 믿게 된다는 데에는 케이진과 완전히 뜻이 같다고도 했다(요지). 100쪽: 오웰은 스위프트처럼 거칠고 사나운 과장으로 일한다.
   - 답해야 할 것: 고문실에서 이 말은 우습지 않고 실제로 윈스턴을 이긴다. 풍자라면 독자가 어디에서 거리를 둘 수 있는가.
 - **제3의 읽기 후보 — 답이 아니라 설명의 포기다.** Isaac Deutscher(역사가), "1984 – The Mysticism of Cruelty"(1955). **읽음.** 가학적 권력욕을 가장 흔하고 추상적인 일반화라고 비판한다(요지). B와 달리 풍자로 구해 주지 않고 작품의 약점으로 본다. **B의 지지자로 세우지 말 것.**
+  - Irving Howe(미국 비평가), New International(1950-11), 읽음: 지배층은 자기 권력을 정당하게 여길 이념이 필요하며, 내부당처럼 드러내 놓고 선언하는 현대의 지배층이 살아남으리라고는 믿을 수 없다(요지). Deutscher와 함께 `third`에 쓴다.
 - **사이에 있는 사람**: Philip Rahv, Partisan Review(1949). 읽음. 정치적으로는 설득력이 있다고 보면서도 어떤 지배층도 이런 벌거벗은 진실과 함께 살 수는 없다고 본다(요지). 어느 한쪽에 놓지 않는다.
 - **오웰 자신의 말(하나의 읽기로만)**: 1946년 버넘론에서 버넘이 「never stops to ask why people want power」(사람들이 왜 권력을 원하는지 묻지 않는다)고 비판했고, 노예제 위의 제국은 오래가지 못한다고 썼다(재단 사이트에서 핵심 대목 읽음). B에 힘을 싣지만 소설보다 앞선 글이고 오브라이언을 두고 한 말이 아니다.
 - **A만의 장면**: 〈그 책〉이 묘사로는 맞다고 인정하는 오브라이언 [3.3], 순교자를 만들지 않으려고 과거의 실패를 분석하는 치밀함 [3.2].
@@ -215,17 +226,18 @@
 
 - **읽기 A — 부록은 당이 사라진 뒤에 쓰인 글이다.**
   - Margaret Atwood(소설가), "Orwell and Me", The Guardian 2003-06-16. **읽음.** 부록이 표준 영어, 3인칭, 과거 시제로 쓰였으니 체제가 무너지고 언어와 개인이 살아남았다는 뜻일 수밖에 없다고 본다(요지).
-  - Thomas Pynchon(소설가), 2003년 판 서문. **2차 인용(Schliesser가 길게 옮긴 대목 경유).** 과거 시제가 1984년 이후의 어떤 역사를 암시한다고 본다. 회복되었을 **지도 모른다**는 한정어가 있으니 단정으로 옮기지 말 것.
+  - Thomas Pynchon(소설가), 2003년 판 서문. **전체 읽음(초안 단계).** 펭귄 전자책의 공식 견본(출판사가 OverDrive로 공개한 발췌본)에서 읽었다. 답은 「simple grammar」(단순한 문법)에 있을지 모른다고 한다. 결말 자체는 더없이 어둡다고도 썼다. 과거 시제가 1984년 이후의 어떤 역사를 암시한다고 본다. 회복되었을 **지도 모른다**는 한정어가 있으니 단정으로 옮기지 말 것.
   - Julian Sanchez의 글(2025, 읽음)도 같은 쪽이지만 개인 뉴스레터다.
   - 답해야 할 것: 소설의 지난 일을 과거형으로 설명하는 것은 흔한 글쓰기다. 그렇게 큰 사건을 왜 한마디도 직접 알리지 않는가.
 - **읽기 B — 부록은 몰락의 증거가 아니며 윈스턴의 패배는 그대로다.**
   - Eric Schliesser(철학자), 블로그 글(2021). **읽음.** 과거 시제는 당이 신어 계획을 접었다는 뜻일 수 있고 오세아니아가 살아남은 것과도 맞는다고 본다(요지). 독립선언을 그대로 옮긴 대목이 핀천 쪽의 가장 좋은 증거라고 스스로 인정한다.
   - Philip Rahv, Partisan Review(1949). **읽음.** 윈스턴은 저들 가운데 하나가 되어서만 살아갈 수 있는 폐인이라고 쓰고, 부록은 언어 분석으로만 언급한다(요지). **부록 몰락설을 반박한 글은 아니다.** 또 작품이 운명론은 아니라고도 했으니 함께 옮긴다.
+  - Schliesser의 논거(원문 확인): 『1984』의 세계에서는 거의 모든 글이 어떤 식으로든 위조인데 부록만 드러난 대로 믿을 까닭이 있는가. 사상죄가 불가능해지면 당은 스스로를 다잡는 수단을 잃으므로 계획을 접었을 수 있다(요지).
   - 답해야 할 것: 신어가 완성되었다면 이 글은 쓰일 수 없다. 독립선언을 인용하고 구어로 자유롭게 논하는 글쓴이는 어떤 세상에 사는가.
 - **A만의 장면**: 부록의 「as we should call it」, 「in which Winston Smith worked」. 없는 사람이 되었어야 할 윈스턴의 이름이 남아 있다(이 마지막 연결은 노트 작성자의 추론).
 - **B만의 장면**: 마지막 문장 [3.6], 후세는 네 이름을 듣지 못할 것이라는 오브라이언의 말 [3.2], 어머니의 기억을 거짓으로 밀어내는 윈스턴 [3.6].
 - **양쪽이 다투는 장면**: 2050년까지 대신할 것으로 「was expected」(기대되었다)는 부록 첫머리.
-- **함께 쓸 사실**: 책 추천 단체 '이달의 책 클럽'이 부록과 〈그 책〉을 빼자고 했을 때 오웰은 거절하며 책은 균형 잡힌 구조물이라고 답했다(핀천 서문과 Sanchez 경유, 2차). 부록이 작품의 일부임을 보여 줄 뿐, **몰락을 뜻했다는 증거는 아니다.** 오웰이 부록의 과거 시제를 설명한 글은 찾지 못했다.
+- **함께 쓸 사실**: 책 추천 단체 '이달의 책 클럽'이 부록과 〈그 책〉을 빼자고 했을 때 오웰은 거절하며 책은 균형 잡힌 구조물이라고 답했다. 몇 주 뒤 클럽이 물러섰다(핀천 서문을 읽음, 오웰의 편지는 그 글과 Sanchez 경유 2차). 부록이 작품의 일부임을 보여 줄 뿐, **몰락을 뜻했다는 증거는 아니다.** 오웰이 부록의 과거 시제를 설명한 글은 찾지 못했다.
 - **주의**: 두 질문이 섞여 있다. "윈스턴이 졌는가"는 양쪽이 거의 같은 답(졌다)을 한다. Atwood도 윈스턴이 빅 브라더를 정말 사랑하게 되었다고 본다. 갈리는 것은 "당도 끝까지 이겼는가"다. `ask`는 이쪽으로 좁히기를 권한다. 예: "당은 끝내 이겼는가".
 
 ### ⑥ 사회주의를 고발한 책인가, 권력 일반을 경고한 책인가 — **예비(여섯째)**
@@ -245,7 +257,7 @@
 ## 5. 시대와 작가 (작품과 직접 닿는 것만)
 
 - **생애**: 본명 에릭 아서 블레어. 1903-06-25 영국령 인도 모티하리 출생, 1950-01-21 런던에서 결핵으로 사망, 46세. 『1984』가 나온 지 일곱 달 뒤다(위키백과, Irwin Mitchell).
-- **스페인**: 내전에서 POUM 민병대로 싸우다 목에 총상을 입었다. 「Looking Back on the Spanish War」에서 일어난 대로가 아니라 당의 노선에 맞게 쓰인 역사를 보았다고 적었고, 지도자가 둘 더하기 둘은 다섯이라고 하면 다섯이 되는 세계를 걱정했다(Tyrrell, Conant 경유 2차). **소설의 기록국과 셈으로 바로 이어지는 배경이다.**
+- **스페인**: 내전에서 POUM 민병대로 싸우다 목에 총상을 입었다. 싸우다 다쳤다는 것은 Pimlott 해설에서도 확인했다. 「Looking Back on the Spanish War」에서 일어난 대로가 아니라 당의 노선에 맞게 쓰인 역사를 보았다고 적었고, 지도자가 둘 더하기 둘은 다섯이라고 하면 다섯이 되는 세계를 걱정했다(Tyrrell, Conant 경유 2차). **소설의 기록국과 셈으로 바로 이어지는 배경이다.**
 - **BBC**: 1941년 8월부터 1943년까지 동양 방송 부서에서 일했다(위키백과, IEP). 진리부의 착상 가운데 하나로 꼽힌다(IEP, Deutscher). 유일한 모델이라고 쓰지 말 것.
 - **집필**: 1946년 5월부터 스코틀랜드 주라섬 반힐에서 지냈고 1947년 결핵 진단을 받았으며 1948년 11월 둘째 원고를 마쳤다(위키백과, 펭귄 출판사 글).
 - **출간**: 1949-06-08 런던 Secker & Warburg, 06-13 뉴욕 Harcourt Brace(위키백과, O'Flinn).
@@ -328,6 +340,8 @@
 
 - 텔레스크린은 액자 뒤에 숨어 있었다 [2.10]. **그림에 드러내면 결말을 미리 알리고 사실과도 어긋난다.** 액자만 그린다.
 - 시계가 가리킬 시각: 2.4에서 처음 만나는 저녁의 바늘은 17:20을 가리키는데 실제는 19:20이다. 그대로 쓰면 좋은 세부다.
+- 더한 물건: 창의 얇은 모슬린 커튼(「muslin curtain」) [2.4], 창밖의 굴뚝들(「forest of chimney-pots」) [1.8], 마호가니 침대(「mahogany bed」) [2.4].
+- **그린 것**: `src/art/nineteen-eighty-four.astro`. 침대와 담요와 긴 베개, 창과 커튼과 굴뚝, 벽난로와 시계(17:20), 석유 버너와 냄비, 접이식 탁자와 문진. 액자, 안락의자, 양탄자, 잔은 넣지 않았다. 침대 기둥, 커튼 봉, 냄비 모양은 그림의 꾸밈이다. 동작은 커튼이 걷히며 볕이 드는 것 하나다. 근거: 창에서 드는 바람 [2.9], 침대와 난로를 비추는 저녁 해 [2.4].
 - 문진은 실제로 작지만 그림에서는 앞으로 당겨 크게 둘 수 있다. 탁자 위에 놓인다는 점은 지킨다.
 
 ### 안 나 — 밤나무 카페의 구석 자리
@@ -366,7 +380,7 @@
 - Philip Rahv, "The Unfuture of Utopia", Partisan Review 16.7(1949) 743~749쪽 — 보스턴 대학 공개본, 전체 읽음
 - Isaac Deutscher, "1984 – The Mysticism of Cruelty"(1955), https://www.marxists.org/archive/deutscher/1955/1984.htm
 - Irving Howe, "1984 – Utopia Reversed", New International(1950-11), https://www.marxists.org/history/etol/writers/howe/1950/11/1984.htm — 대부분 읽음
-- James Conant, "Freedom, Cruelty, and Truth: Rorty versus Orwell"(2000), 시카고 대학 저자 페이지 PDF — **일부 읽음**: 268~270, 288~294쪽
+- James Conant, "Freedom, Cruelty, and Truth: Rorty versus Orwell"(2000), 시카고 대학 저자 페이지 PDF — **일부 읽음**: 268~270, 288~294, 299~301쪽
 - Eric Schliesser, 핀천 서문에 관한 글(2021-11-25), https://www.goodreads.com/author_blog_posts/21962029-on-pynchon-on-1984
 - Julian Sanchez, "Orwell's Happy Ending"(2025-06-27), https://juliansanchez.substack.com/p/orwells-happy-ending
 - Martin Tyrrell, "The Glimmer", Dublin Review of Books(2019-09-05), https://drb.ie/articles/the-glimmer/
@@ -376,12 +390,15 @@
 - 생애와 출간: 위키백과(Nineteen Eighty-Four, George Orwell, Julia), IEP https://iep.utm.edu/george-orwell/, 펭귄 https://www.penguin.co.uk/discover/articles/nineteen-eighty-four-george-orwell-jura
 - 저작권: https://guides.library.cornell.edu/copyright/publicdomain · https://www.legislation.gov.uk/ukpga/1988/48/section/12 · https://irwinmitchell.com/news-and-insights/newsandmedia/2021/january/copyright-public-domain-and-george-orwell · https://ko.wikisource.org/wiki/저작권법_(대한민국,_제7233호) · https://www.easylaw.go.kr/CSA/template/hwp/csm/695/3-2-1-11/parsed/content.view.html · https://www.seoul.co.kr/news/1997/07/03/19970703010003 · https://www.mcst.go.kr/site/s_policy/copyright/knowledge/know17.jsp · 위키문헌(영어) 오웰 저자 페이지
 
+- Thomas Pynchon, 2003년 판 서문 — 펭귄 전자책 공식 견본, https://excerpts.cdn.overdrive.com/FormatType-410/0290-1/8B9/161/53/NineteenEightyFour9780141919959.epub — 서문 전체 읽음
+- Ben Pimlott, 1989년 펭귄판 해설, https://www.orwellfoundation.com/the-orwell-foundation/orwell/articles/ben-pimlott-introduction-to-nineteen-eighty-four/ — 읽음
+- Calum Mechie, "Re-conditioning England: George Orwell and the Social-Problem Novel", 옥스퍼드 박사 논문, https://ora.ox.ac.uk/objects/uuid:f142be00-7044-401d-8bd4-5b400944cb35 — 줄리아를 다룬 부분만 읽음
+
 ### 다. 2차 인용 (원문을 직접 읽지 못함)
 
-- Thomas Pynchon, 2003년 판 서문 — Schliesser 경유
-- Richard Rorty, Contingency, Irony, and Solidarity(1989) — Conant 경유
+- Richard Rorty, Contingency, Irony, and Solidarity(1989) — Conant와 Mechie 경유
 - John Newsinger, 줄리아에 관한 말 — Preece 경유
-- Daphne Patai, 줄리아의 목표에 관한 말 — Preece 경유
+- Daphne Patai, 줄리아에 관한 말 — Preece와 Mechie 경유
 - Raymond Williams — O'Flinn 경유
 - Conor Cruise O'Brien — Crick 경유
 - 워버그 내부 보고서, 헨슨 편지, 1949년 성명 — O'Flinn과 drb 경유(원출처는 Crick의 전기로 표시됨)
@@ -389,9 +406,9 @@
 
 ### 라. 열지 못했거나 확인하지 못한 것
 
-- Richard K. Sanderson, 부록의 서술자를 다룬 논문, Modern Fiction Studies 34.4(1988) 587~595쪽. **⑤에 가장 필요한 학술 논문이다.**
+- Richard K. Sanderson, 부록의 서술자를 다룬 논문, Modern Fiction Studies 34.4(1988) 587~595쪽. **⑤에 가장 필요한 학술 논문이다.** 초안 단계에서 다시 찾았으나 검색 발췌만 보았고 결론을 알 수 없어 페이지에 쓰지 않았다.
 - Patai 논문 본문과 Melvin Storm의 반론(PMLA). ①과 ⑦에 필요하다.
-- Newsinger의 책, Rorty의 원문, Pynchon 서문 전체, Crick의 전기.
+- Newsinger의 책, Rorty의 원문, Williams의 책, Crick의 전기. 합법적인 공개본을 찾지 못했거나 열리지 않았다.
 - 부록 과거 시제는 관습일 뿐이라는 Medium 글. 검색 요약만 보았으므로 근거로 쓰지 않았다.
 - 한국저작권위원회 상담 글 본문, GitHub Pages의 실제 서버 위치.
 - 읽은 전자 텍스트와 전집판의 낱말 차이.
