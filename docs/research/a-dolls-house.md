@@ -33,7 +33,7 @@
 4. 린데 부인(크리스티네)이 찾아온다. 3년 전 남편을 잃었고 아이가 없다. 병든 어머니와 두 남동생 때문에 사랑 없이 결혼했었다. 일자리를 구한다.
 5. 노라의 비밀: 결혼 첫해 토르발이 죽을병에 걸렸고, 의사들은 **노라에게만** 남쪽으로 가야 산다고 말했다. 이탈리아에서 보낸 1년의 비용은 「Tolv hundrede specier. Fire tusend otte hundrede kroner.」(1200스페시에. 4800크로네.) 모두가 그 돈이 노라 아버지에게서 나왔다고 믿지만 노라가 구했다.
    - 린데: 「Nej, en kone kan jo ikke låne uden sin mands samtykke.」(아니, 아내는 남편 동의 없이 돈을 빌릴 수 없잖아.) [원문 1막, 린데와의 대화]
-   - 노라는 살림돈·옷값을 아끼고, 지난겨울에는 밤마다 필사 일을 해서 갚아 왔다. 「Det var næsten, som om jeg var en mand.」(거의 내가 남자가 된 것 같았어.)
+   - 노라는 옷값으로 받은 돈을 절반 넘게 쓰지 않으며 아끼고(살림돈에서는 떼어 둘 것이 없었다고 말한다), 지난겨울에는 저녁마다 밤늦도록 필사 일을 해서 갚아 왔다. 「Det var næsten, som om jeg var en mand.」(거의 내가 남자가 된 것 같았어.)
    - 토르발에게는 "여러 해 뒤, 내가 지금처럼 예쁘지 않게 되면" 말할지도 모른다고 한다(요지).
 6. 크로그스타(변호사, 은행의 하급 직원, 아이 딸린 홀아비)가 토르발을 찾아온다. 랑크 박사는 그를 「bedærvet i karakter-rødderne」(성격의 뿌리까지 썩은), 「et sligt moralsk hospitalslem」(그런 도덕의 병원 입원자)이라고 부른다.
 7. 토르발이 린데에게 은행 자리를 약속한다. 노라가 아이들과 숨바꼭질을 한다. 아이들을 「dukkebørn」, 막내를 「Mit søde lille dukkebarn!」(내 예쁜 인형 아기!)라고 부른다.
@@ -132,7 +132,7 @@
 - **지우면 안 되는 한정어**: "bevidst"(의식적으로), "ikke hele Hensigten"(전부는 아니었다). 그리고 이 연설은 **『인형의 집』을 가리켜 한 말이 아니다**(자기 작품 전체에 대한 말이고, 희곡이 나온 지 19년 뒤다). 같은 연설의 뒷부분에서 그는 「Det er Kvinderne, som skal løse Menneskespørgsmaalet. Som Mødre skal de det.」(인간의 문제를 풀 사람은 여성들입니다. 어머니로서 그 일을 해야 합니다.)라고도 말한다.
 
 **(5) "독일 공연용 다른 결말, 입센은 그것을 '야만적 폭력'이라 불렀다"** → **맞음.** 함부르크 탈리아 극장장 Chéri Maurice와 배우 Hedwig Niemann-Raabe의 요구가 발단이다 [Ystad, "Tilblivelse"]. 니만라베의 말 "나는 내 아이들을 결코 떠나지 않을 것"은 **2차 인용(Ystad 경유, 출처는 1900년의 익명 기사, HIS의 노르웨이어 번역)** 이다.
-- 입센이 Nationaltidende에 보낸 공개 편지(1880년 2월 17일) [Ystad가 전문 단락을 인용한 것을 읽음]: 「…et udkast til en ændring, ifølge hvilken Nora ikke kommer ud af huset men af Helmer tvinges hen i døren til børnenes sovekammer; her veksles et par replikker, Nora synker sammen ved døren og tæppet falder. Denne forandring har jeg til min oversætter selv betegnet som «en barbarisk voldshandling» imod stykket. Det er altså aldeles imod mit ønske, når der gøres brug af den…」(…고친 초안. 거기서 노라는 집을 나가지 않고 헬메르에게 떠밀려 아이들 침실 문 앞으로 간다. 대사 몇 마디가 오가고 노라는 문가에 주저앉고 막이 내린다. 이 변경을 나는 번역자에게 직접 작품에 대한 「야만적 폭력 행위」라고 불렀다. 그러니 그것을 쓰는 것은 전적으로 내 뜻에 어긋난다…)
+- 입센이 Nationaltidende에 보낸 공개 편지(1880년 2월 17일) [Ystad가 전문 단락을 인용한 것을 읽음]: 「…et udkast til en ændring, ifølge hvilken Nora ikke kommer ud af huset men af Helmer tvinges hen i døren til børnenes sovekammer; her veksles et par replikker, Nora synker sammen ved døren og tæppet falder. Denne forandring har jeg til min oversætter selv betegnet som «en barbarisk voldshandling» imod stykket. Det er altså aldeles imod mit ønske, når der gøres brug af den…」(…고친 초안. 거기서 노라는 집을 나가지 않고 헬메르에게 억지로 이끌려 아이들 침실 문 앞으로 간다(독일어 원고: 「zieht sie gegen die Thüre」, 문 쪽으로 끌고 간다). 대사 몇 마디가 오가고 노라는 문가에 주저앉고 막이 내린다. 이 변경을 나는 번역자에게 직접 작품에 대한 「야만적 폭력 행위」라고 불렀다. 그러니 그것을 쓰는 것은 전적으로 내 뜻에 어긋난다…)
 - 그가 직접 쓴 까닭: 독일과 북유럽 사이에 저작권 협약이 없어 남이 멋대로 고칠 판이었으므로 「…foretrækker jeg… at øve voldshandlingen selv」(…차라리 그 폭력을 내 손으로 행하겠다)는 것 [같은 편지].
 - 독일어 원고 [HIS, NBO Brevs. 39, 직접 읽음]. 노라: 「O, ich versündige mich gegen mich selbst; aber ich kann sie nicht verlassen. (sinkt halb nieder vor die Thüre.)」(아, 나는 나 자신에게 죄를 짓는다. 그래도 저 아이들을 떠날 수는 없다. (문 앞에 반쯤 주저앉는다.))
 - 바뀐 결말의 첫 공연은 플렌스부르크 1880년 2월 6일 [Ystad].
@@ -425,3 +425,13 @@
 
 - 물음 ②: 노라의 아양과 거짓말은 그가 받아 온 대우를 되비추는 거울이다(요지, "Nora's whole behaviour is therefore like a mirror"). "all possibilities have lain hidden in there"(모든 가능성이 그 안에 숨어 있었다).
 - 물음 ③: 크로그스타를 내보내는 마지막 이유가 무능이나 불신이 아니라 말을 놓는 옛 친구라는 점이라는 것, 그의 인생관이 "utter pettiness"(순전한 쩨쩨함)에 기댄다는 것(요지).
+
+### 검수 1회차 뒤에 더한 것 (2026-12-27)
+
+- [원문 1막, 린데와의 대화] 노라는 토르발에게 남들처럼 외국에 가고 싶다고 조르고 돈을 빌리자고 떠보았는데 「Men da ble han nesten vred, Kristine.」(그랬더니 거의 화를 냈어, 크리스티네.) 그가 얼마나 위독한지는 그에게 알려서는 안 되었다. 스트린드베리의 "털어놓지 않았다"에 답이 되는 대목이다.
+- [원문 1막, 린데와의 대화] 「Å, det var en vidunderlig reise. Og den frelste Torvalds liv.」(아, 놀랍도록 좋은 여행이었어. 그리고 그 여행이 토르발의 목숨을 구했고.) 스트린드베리가 기대는 대목.
+- [원문 2막] 해고의 이유로 토르발이 드는 것: 「vi er dus. Og dette taktløse menneske legger slett ikke skjul på det når andre er til stede.」(우리는 말을 놓는 사이야. 그런데 그 눈치 없는 자는 남들이 있을 때도 그걸 조금도 감추지 않아.)
+- 마이어(템플턴 28쪽의 제사, 2차 인용). 『인형의 집』은 "no more about women's rights than Shakespeare's Richard [II 또는 III] is about the divine right of kings". 사본이 깨져 몇 세인지 모르므로 페이지에서는 "셰익스피어의 사극"이라고만 쓴다.
+- 템플턴(31~32쪽): "let us give Nora Helmer the same rights as Torvald Helmer, and let him consider her his equal… if we emancipate Nora… there is no play; or, rather, there is the resolution of the play"(노라에게 토르발과 같은 권리를 주고 그가 노라를 동등하게 여기게 해 보라… 노라를 해방하면 연극이 없다. 아니, 연극의 해결만 남는다).
+- 브란데스의 "sharpest drawn"은 노라와 헬메르 둘을 견준 말이다. 쇼의 "모범적인 남편"은 "irreproachable from the standpoint of the ordinary idealist morality"(흔한 이상주의 도덕의 자리에서 보면 흠잡을 데 없는)라는 한정 아래 있다.
+- 스크람: "His whole life has, first and foremost, been about protecting his own hide"(그의 한평생은 무엇보다 제 몸을 지키는 일이었다).
