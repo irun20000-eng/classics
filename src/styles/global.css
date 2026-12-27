@@ -148,6 +148,8 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .play .door{transform:perspective(500px) rotateY(-68deg)}
 .shade{opacity:0;transition:opacity .9s}
 .play .shade{opacity:.45}
+.curtain{transform-origin:0 0;transition:transform .9s cubic-bezier(.4,0,.2,1)}
+.play .curtain{transform:skewX(9deg) scaleX(.34)}
 
 /* 서재와 작품 사이: 같은 이름(stage-<slug>)의 상자와 무대가 이어진다 */
 @view-transition{navigation:auto}
