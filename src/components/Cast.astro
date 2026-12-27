@@ -6,10 +6,10 @@ interface Props {
 }
 const { heading, lede, groups } = Astro.props;
 ---
-<section aria-labelledby="cast-h">
+<section id="cast" data-sec="cast" aria-labelledby="cast-h">
   <h2 id="cast-h">{heading}</h2>
   {lede && <p class="lede">{lede}</p>}
-  <div class="cast">
+  <div class="cast reel">
     {groups.map((g) => (
       <div>
         <h3>{g.name}</h3>

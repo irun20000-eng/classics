@@ -6,8 +6,9 @@ interface Props {
   title: string;
   bodyStyle?: string;
   themeColor?: string;
+  bodyClass?: string;
 }
-const { title, bodyStyle, themeColor = '#C8A22C' } = Astro.props;
+const { title, bodyStyle, bodyClass, themeColor = '#C8A22C' } = Astro.props;
 ---
 <html lang="ko">
   <head>
@@ -26,8 +27,9 @@ const { title, bodyStyle, themeColor = '#C8A22C' } = Astro.props;
       href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;700;800&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
+    <slot name="head" />
   </head>
-  <body style={bodyStyle}>
+  <body style={bodyStyle} class={bodyClass}>
     <slot />
     {import.meta.env.PROD && (
       <script is:inline define:vars={{ sw: withBase('sw.js') }}>

@@ -1,33 +1,77 @@
 ---
+import { Image } from 'astro:assets';
+import wordmark from '../assets/aftermath-wordmark.png';
 import Base from '../layouts/Base.astro';
+import Scene from '../components/Scene.astro';
+import { upcoming } from '../data/upcoming';
 import { getVisibleWorks } from '../lib/works';
 import { withBase } from '../lib/url';
+import '../styles/gallery.css';
 
 const works = await getVisibleWorks();
+// 불이 모두 켜지는 데 2초를 넘지 않게 간격을 줄인다.
+const gap = Math.min(0.35, 0.9 / Math.max(works.length, 1));
 ---
-<Base title="서재">
+<Base title="서재" themeColor="#262E3E" bodyClass="gallery">
+  <script slot="head" is:inline>
+    // 불이 켜지는 것은 처음 열 때 한 번뿐이다. 작품에서 돌아왔을 때는 켜진 채로 둔다.
+    try {
+      if (sessionStorage.getItem('classics:lamp')) document.documentElement.classList.add('lamped');
+      else sessionStorage.setItem('classics:lamp', '1');
+    } catch {}
+  </script>
   <header class="lib-head">
     <h1>서재</h1>
     <p>읽지 않고도 이야기할 수 있게, 고전을 물음으로 풉니다.</p>
   </header>
   <main>
-    {works.length === 0 ? (
-      <p class="empty">아직 꽂힌 책이 없습니다.</p>
-    ) : (
-      <ul class="shelf">
-        {works.map((work) => (
-          <li>
-            <a href={withBase(`works/${work.id}/`)} style={`background:${work.data.color.field}`}>
-              <div class="shelf-in">
-                <h2 class="shelf-title">{work.data.title}</h2>
-                <p class="shelf-by">{work.data.author}, {work.data.year}년</p>
-                <p class="shelf-gist">{work.data.gist}</p>
-                <p class="shelf-count">물음 {work.data.questions.length}개</p>
-              </div>
-            </a>
-          </li>
-        ))}
-      </ul>
-    )}
+    <ul class="case">
+      {works.map((work, i) => (
+        <li class="lit">
+          <a href={withBase(`works/${work.id}/`)} style={`--d:${(0.1 + i * gap).toFixed(2)}s`}>
+            <div class="box" style={`view-transition-name:stage-${work.id}`}>
+              <Scene slug={work.id} title={work.data.title} field={work.data.color.field} />
+            </div>
+            <h2>{work.data.title}</h2>
+            <p>{work.data.author}, {work.data.year}년</p>
+            <p>물음 {work.data.questions.length}개</p>
+          </a>
+        </li>
+      ))}
+      {upcoming.map((w) => (
+        <li class="unlit">
+          <div class="box"><svg viewBox="0 0 400 500" fill="#39435A" aria-hidden="true" set:html={w.shape} /></div>
+          <h2>{w.title}</h2>
+          <p>{w.author}</p>
+          <p>준비 중</p>
+        </li>
+      ))}
+    </ul>
   </main>
+  <footer class="foot">
+    <Image src={wordmark} alt="Aftermath" width={89} height={18} densities={[1, 2]} />
+  </footer>
+  <script type="speculationrules" is:inline set:html={JSON.stringify({ prefetch: [{ where: { selector_matches: '.lit a' }, eagerness: 'moderate' }] })} />
 </Base>
+
+<script>
+  const links = document.querySelectorAll<HTMLElement>('.lit a');
+  const play = (a: HTMLElement, on: boolean) => a.querySelector('.scene')?.classList.toggle('play', on);
+  links.forEach((a) => {
+    a.addEventListener('focus', () => play(a, true));
+    a.addEventListener('blur', () => play(a, false));
+  });
+  if (matchMedia('(hover:hover)').matches) {
+    links.forEach((a) => {
+      a.addEventListener('pointerenter', () => play(a, true));
+      a.addEventListener('pointerleave', () => play(a, false));
+    });
+  } else {
+    // 손가락 화면: 상자가 화면 가운데에 오면 움직인다.
+    const seen = new IntersectionObserver(
+      (es) => es.forEach((e) => play(e.target as HTMLElement, e.isIntersecting)),
+      { rootMargin: '-35% 0px -35% 0px' },
+    );
+    links.forEach((a) => seen.observe(a));
+  }
+</script>

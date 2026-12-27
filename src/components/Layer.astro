@@ -1,0 +1,6 @@
+---
+// 무대 그림의 한 겹. z가 클수록 앞에 있고 손길에 더 많이 움직인다.
+interface Props { z: number }
+const { z } = Astro.props;
+---
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" style={`--z:${z}`} aria-hidden="true"><slot /></svg>

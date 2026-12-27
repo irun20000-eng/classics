@@ -1,0 +1,44 @@
+---
+// 헬메르 집의 거실. 노라가 초와 붉은 꽃을 다는 성탄 나무(1막)와 현관으로 나가는 문(1막 무대 지시, 3막 노라의 퇴장).
+// 문 너머는 바깥이 아니라 어두운 현관이다. 마지막에 닫히는 소리가 나는 것은 아래의 대문이다.
+import Layer from '../components/Layer.astro';
+const n = (k: number) => Array.from({ length: k }, (_, i) => i);
+const flowers = [[120, 190], [98, 232], [146, 250], [84, 306], [128, 300], [166, 312], [60, 392], [104, 372], [150, 384], [186, 404]];
+const candles = [[120, 142], [80, 238], [162, 238], [62, 320], [180, 320], [44, 422], [198, 422]];
+---
+<Layer z={-3}>
+  <rect width="400" height="500" fill="#D17B6E" />
+  {n(10).map((i) => <path d={`M${i * 44} 0V360`} stroke="#C36A5D" stroke-width="16" />)}
+  <path d="M-30 330H430V350H-30z" fill="#F1E4DA" />
+  <path d="M-30 350H430V540H-30z" fill="#7E3329" />
+  <path d="M200 350L-30 520M200 350L90 540M200 350L310 540M200 350L430 520" stroke="#6B281F" stroke-width="4" />
+</Layer>
+<Layer z={2}>
+  <rect x="226" y="112" width="124" height="240" fill="#F1E4DA" />
+  <rect x="238" y="124" width="100" height="228" fill="#141A26" />
+  <path d="M238 352L268 318H308L338 352z" fill="#2A2430" />
+  <path d="M268 124V318M308 124V318M268 318H308" stroke="#2D3649" stroke-width="3" fill="none" />
+  <path d="M276 210h24v108h-24z" fill="#232B3B" stroke="#39435A" stroke-width="3" />
+  <path class="act shade" d="M238 352H338L390 540H120z" fill="#141A26" />
+  <g class="act door">
+    <rect x="238" y="124" width="100" height="228" fill="#A24A3D" />
+    <path d="M252 140h72v84h-72zM252 242h72v94h-72z" fill="none" stroke="#7E3329" stroke-width="5" />
+    <circle cx="326" cy="242" r="6" fill="#F1E4DA" />
+  </g>
+</Layer>
+<Layer z={11}>
+  <path d="M112 420h16v44h-16z" fill="#4B2A1E" />
+  <path d="M86 464h68v22H86z" fill="#F1E4DA" />
+  <path d="M120 140l52 96h-26l44 82h-32l50 104H32l50-104H50l44-82H68z" fill="#254438" />
+  {flowers.map(([x, y]) => (
+    <g transform={`translate(${x} ${y})`} fill="#C93F35">
+      <circle r="6" cx="-5" /><circle r="6" cx="5" /><circle r="6" cy="-6" /><circle r="6" cy="5" />
+      <circle r="3.4" fill="#FFE2A0" />
+    </g>
+  ))}
+  {candles.map(([x, y]) => (
+    <g transform={`translate(${x} ${y})`}>
+      <path d="M-3-14h6V0h-6z" fill="#F1E4DA" /><path d="M0-27q6 7 0 12-6-5 0-12z" fill="#FFD98A" />
+    </g>
+  ))}
+</Layer>

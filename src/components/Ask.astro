@@ -20,12 +20,17 @@ interface Props {
 }
 const { workId, index, question: q, next } = Astro.props;
 ---
-<article class:list={['ask', { alt: index % 2 === 1 }]} id={`q-${q.id}`}>
+<article class:list={['ask', { alt: index % 2 === 1 }]} id={`q-${q.id}`} data-sec={`q-${q.id}`} data-step="0">
   <div class="wrap">
     <h2>{q.ask}</h2>
+    <div class="steps" role="group" aria-label="이 물음의 네 단계">
+      {['물음', '장면', '두 견해', '내 생각'].map((s, i) => (
+        <button type="button" data-to={i} aria-current={i === 0 ? 'step' : undefined}>{s}</button>
+      ))}
+    </div>
     <div class="setup"><Prose text={q.setup} /></div>
 
-    <ul class="scenes">
+    <ul class="scenes reel">
       {q.scenes.map((s) => (
         <li>
           <b>{s.name}</b>
@@ -36,17 +41,22 @@ const { workId, index, question: q, next } = Astro.props;
     </ul>
 
     <div class="spread">
-      <div class="side light">
+      <div class="side light" data-side="0">
         <h3>{q.views[0].name}</h3>
         <p class="who">{q.views[0].whose}</p>
-        <Prose text={q.views[0].body} />
+        <div class="tx"><Prose text={q.views[0].body} /></div>
         <p class="weak"><b>이 견해가 답해야 할 것.</b> {q.views[0].weakness}</p>
+        <button type="button" class="flip">이 견해가 답해야 할 것</button>
       </div>
-      <div class="side dark on-ink">
+      <div class="side dark on-ink" data-side="1">
         <h3>{q.views[1].name}</h3>
         <p class="who">{q.views[1].whose}</p>
-        <Prose text={q.views[1].body} />
+        <div class="tx"><Prose text={q.views[1].body} /></div>
         <p class="weak"><b>이 견해가 답해야 할 것.</b> {q.views[1].weakness}</p>
+        <button type="button" class="flip">이 견해가 답해야 할 것</button>
+      </div>
+      <div class="grip" role="slider" tabindex="0" aria-label="두 견해의 넓이" aria-valuemin="18" aria-valuemax="82" aria-valuenow="50" aria-valuetext="반반">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l-6 7 6 7M15 5l6 7-6 7" /></svg>
       </div>
     </div>
 

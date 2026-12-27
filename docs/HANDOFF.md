@@ -32,8 +32,9 @@
 둘째 작품 『인형의 집』(가지 `work/a-dolls-house`): 사실 검수 3회, 균형·읽힘 검수 2회로 통과. 검수 보고는 `.superpowers/sdd/a-dolls-house/`(git에는 없음). 확인하지 못한 것: 마이어 전기 원본(템플턴을 거친 2차 인용으로 밝힘), 템플턴 논문의 정식 판본(온라인 사본으로 읽음), 1880년 서평의 원문(영어 번역으로 읽음).
 
 다음 일:
-1. 『인형의 집』 PR이 합쳐졌는지 본다. 합치는 것은 사용자가 확인한 뒤.
-2. 셋째 작품은 `docs/queue.md` 대기의 맨 위(『어둠의 심연』). `main`에서 가지 `work/heart-of-darkness`를 만들고 조사부터 한다. 초안 전에 물음 목록을 사용자에게 보여 준다.
+1. 『인형의 집』은 PR #3으로 합쳐져 공개되었다(2026-12-27).
+2. 갤러리 개편: 설계 `docs/superpowers/specs/2026-12-27-gallery-design.md`. 가지 `feat/gallery`에 구현. 독립 검수를 통과하면 PR, 합치기는 사용자가 확인한 뒤.
+3. 그 뒤 셋째 작품은 `docs/queue.md` 대기의 맨 위(『1984』). 조사부터 하고, 초안 전에 물음 목록을 사용자에게 보여 준다.
 
 그 밖에 한 일과 남은 것:
 - **PWA와 앱 아이콘**을 넣어 배포했다(`public/manifest.webmanifest`, `public/sw.js`, `src/pages/pages.json.ts`, `public/icons/`). 독립 검토 2회 통과, 라이브에서 오프라인 열람 확인. 실제 iOS·Android 기기 설치는 확인하지 못했다. 앱 이름은 일단 "서재".
