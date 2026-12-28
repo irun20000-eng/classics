@@ -132,6 +132,7 @@
 - 직업: 노동자 재해보험공사(1908~1922, 모건 도서관 전시 자료, 더트링어). 공장을 찾아가 사고를 막는 일(로버트슨 1쪽).
 - 집필: 1912년 11월 17일부터 12월 초(클링겐슈타인, encyclopedia.com: 12월 6일까지. 다른 자료는 7일). 모건 도서관: 1912년 11~12월 원고. 페이지에는 "1912년 11월과 12월"로만 쓴다. 일기에 따르면 출장이 글쓰기를 끊었다.
 - 발표: 1915년 10월 잡지 『디 바이센 블레터』, 같은 해 쿠르트 볼프 출판사 단행본(위키백과 영어판, encyclopedia.com).
+- 작품 속 문장: 누이가 첫 두 주 동안 부모 대신 드나들었다("In den ersten vierzehn Tagen konnten es die Eltern nicht über sich bringen, zu ihm hereinzukommen", [2]). 하숙인을 내쫓던 아침 셋은 조금 운 얼굴이다("Alle waren ein wenig verweint", [3]). 아버지는 편지 쓰던 두 사람에게 "Laßt schon endlich die alten Sachen"(지난 일은 이제 그만 놓아둬요)이라고 한다 [3].
 - 삽화 편지(1915-10-25, 출판사에): 벌레 자체는 그릴 수 없고 멀리서도 보여 주면 안 된다. 대신 닫힌 문 앞의 부모와 지배인, 또는 불 켜진 방의 부모와 누이와 어두운 옆방으로 열린 문을 권했다. 바이켄(「Transformation of Criticism」, 1987)이 앞 문장을 인용("The insect itself cannot be depicted. It cannot even be shown from a distance."), 로버트슨 33쪽도 확인. `2차 인용`
 - 「아버지에게 드리는 편지」(1919-11): 아버지가 유대인 배우 뢰비를 "in einer schrecklichen Weise … mit Ungeziefer"(끔찍하게도 해충에) 견주었다. 편지 끝에서는 아버지의 입을 빌려, 자기를 벌레의 싸움("Kampf des Ungeziefers", 찌르고 피까지 빠는)으로 비난하게 한다. `일부 읽음`. **이 편지는 소설보다 7년 뒤에 썼다.** 배우 이야기는 소설 앞의 일이지만(뢰비와 가까이 지낸 것은 1911~12년, `미확인`), 소설이 거기서 나왔다고 쓰지 않는다.
 
@@ -161,6 +162,7 @@
 | 천장에서 내려오는 가스등 | [2] "Im Wohnzimmer war … das Gas angezündet"(거실에 가스등이 켜져 있었다). 등의 모양은 원문에 없다 |
 | 흰 문 | [1] "an der weißen Tür blieben häßliche Flecke"(흰 문에 흉한 얼룩이 남았다). 그 얼룩도 그린다 |
 | 꽃무늬 벽지 | [2] "auf der geblümten Tapete" |
+| 흰 머리에 금단추 달린 파란 제복의 아버지, 어머니, 누이 | [2] 끝의 제복과 흰 머리("das … weiße Haar"), [3] 집에서도 제복을 벗지 않는다. 다른 두 사람의 옷과 머리 색은 원문에 없다 |
 | 금빛 액자 속 털모자, 털목도리, 털토시의 여자 | [1] |
 | 바닥을 구르는 작고 붉은 사과 | [2] "Diese kleinen roten Äpfel rollten wie elektrisiert" |
 
