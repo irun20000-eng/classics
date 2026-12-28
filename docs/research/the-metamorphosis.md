@@ -30,7 +30,7 @@
 7. 그레고르의 긴 변명을 밖에서는 알아듣지 못한다. 지배인: "Das war eine Tierstimme"(그것은 짐승의 목소리였다).
 8. 문을 열기 전 그의 생각: "Würden sie erschrecken, dann hatte Gregor keine Verantwortung mehr und konnte ruhig sein."(그들이 놀란다면 그레고르에게는 더 이상 책임이 없고 마음을 놓아도 된다.) 반대로 태연히 받아들인다면 서둘러 여덟 시 기차를 타면 된다.
 9. 턱으로 열쇠를 돌려 문을 연다. 갈색 물이 흐른다. 어머니는 주저앉고, 아버지는 주먹을 쥐었다가 눈을 가리고 운다. 벽에는 소위 시절 그레고르의 사진이 있다. 그는 곧 옷을 입고 떠나겠다며 지배인에게 편들어 달라고 한다. 지배인은 달아난다.
-10. 바닥에 발이 닿자 그날 아침 처음으로 몸이 편하다. 아버지가 지배인이 두고 간 지팡이와 신문을 휘두르며 쉭쉭 소리를 내 그를 방으로 몬다. 문에 낀 그를 아버지가 뒤에서 세게 밀어 넣는다("einen jetzt wahrhaftig erlösenden starken Stoß", 이제는 참으로 구원 같은 센 떠밂). 피를 흘린다. 문은 지팡이로 닫힌다.
+10. 바닥에 발이 닿자 그날 아침 처음으로 몸이 편하다. 아버지가 오른손에 지배인이 두고 간 지팡이를, 왼손에 탁자에 있던 신문을 들고("holte mit der Linken eine große Zeitung vom Tisch") 휘두르며 쉭쉭 소리를 내 그를 방으로 몬다. 문에 낀 그를 아버지가 뒤에서 세게 밀어 넣는다("einen jetzt wahrhaftig erlösenden starken Stoß", 이제는 참으로 구원 같은 센 떠밂). 피를 흘린다. 문은 지팡이로 닫힌다.
 
 ### 2장
 
@@ -93,12 +93,12 @@
 
 - **A 이미 자기를 잃은 삶이 드러났다**: 발터 조켈(Walter H. Sokel, 독문학자). 변신은 자기소외를 글자 그대로 보여 준다("presents self-alienation in a literal way", 486). 변신 전부터 있던 자기소외를 눈에 보이게 한다("makes drastically visible the self-estrangement that existed even before his metamorphosis", 486–7). 직장을 떠나는 것보다 더 간절히 바란 것이 없었다(486). `일부 읽음`
 - **B 달아날 길이었다**: 철학자 질 들뢰즈와 정신분석가 펠릭스 과타리, 『카프카: 소수 문학을 위하여』(1975, 영역 1986). "Gregor becomes a cockroach not to flee his father but rather to find an escape where his father didn't know to find one, in order to flee the director, the business, and the bureaucrats". 다만 그 탈출은 실패하고 다시 가족 안에 붙들린다(re-Oedipalization). "Metamorphosis is the contrary of metaphor." `일부 읽음`
-- 답: **몸에 대한 거북함**: 리치 로버트슨(옥스퍼드 VSI, 2004/2005) 변신은 카프카의 자기 몸에 대한 양가감정을 극적으로 드러낸다("drastically expresses Kafka's ambivalence towards his body", 50). `일부 읽음` / **욕이 글자 그대로 이루어졌다**: 귄터 안더스(코른골드가 전함, `2차 인용`): 카프카는 비유를 말 그대로 받아들인다("takes metaphors at their word"). 코른골드는 여기에 덧붙여, 비유가 온전히 옮겨지지 않아 괴물이 된다고 본다.
+- 답: **몸에 대한 거북함**: 리치 로버트슨(옥스퍼드 VSI, 2004/2005) 변신은 카프카의 자기 몸에 대한 양가감정을 극적으로 드러낸다("drastically expresses Kafka's ambivalence towards his body", 50). `일부 읽음` / **욕이 글자 그대로 이루어졌다**: 귄터 안더스(코른골드가 전함, `2차 인용`): 카프카는 비유를 말 그대로 받아들인다("takes metaphors at their word"). **코른골드는 안더스를 반박한다**("Anders is not correct to suggest that … literalization of the metaphor is actually accomplished"). 온전히 이루어졌다면 그저 벌레("simply a bug")가 되었을 것이고, 그레고르는 거기까지 가지 못한 괴물이다.
 - 작품 속 사실: 첫 푸념, 지배인과 여덟 시 기차, 천장.
 
 ### 4.2 아버지가 벌하는 이야기인가 (`father`)
 
-- **A 아버지의 벌이다**: 헬무트 카이저, 「Franz Kafkas Inferno」, 『이마고』 17(1931), 정신분석 비평. `2차 인용`: 스트라우스가 전함: 벌레가 된 아들에 대한 아버지 잠자의 무자비한 공격("the merciless attack of the elder Samsa upon his insect son")이 불구, 굶주림, 죽음으로 이어진다. 바이켄은 카이저가 오이디푸스 갈등을 성적 경쟁으로 줄였다고 비판한다.
+- **A 아버지의 벌이다**: 헬무트 카이저, 「Franz Kafkas Inferno」, 『이마고』 17(1931), 정신분석 비평. `2차 인용`: 스트라우스가 전함: 아버지와 아들의 갈등 곧 오이디푸스 콤플렉스("a father-son conflict or Oedipus complex"). 벌레가 된 아들에 대한 아버지 잠자의 무자비한 공격("the merciless attack of the elder Samsa upon his insect son")이 불구, 굶주림, 죽음으로 이어진다. 바이켄은 카이저가 오이디푸스 갈등을 성적 경쟁으로 줄였다고 비판한다.
 - **B 온 식구가 그에게 기생한다**: 블라디미르 나보코프, 『문학 강의』(1980). 죄책감과 아버지로 푸는 프로이트식 전기 읽기를 헛소리("nonsense")라며 물리친다. 범인을 찾으면 처음에는 아버지일 것 같지만 "But he is not the worst"(그가 가장 나쁘지는 않다). "Gregor's family are his parasites, exploiting him, eating him out from the inside". `일부 읽음`. **나보코프도 아버지가 처음부터 아들을 다치게 하려 했다고 말한다**(2장 요약). 한정으로 적어 둔다.
 - 답: **벌하는 아버지가 바로 기생하는 아버지다**: 발터 벤야민, 「프란츠 카프카」(1934). "liegt wie ein ungeheurer Parasit auf ihm"(거대한 기생충처럼 아들 위에 얹혀 있다). "Der Vater, der der Strafende ist, ist zugleich auch der Ankläger."(벌하는 아버지는 고발하는 사람이기도 하다.) `일부 읽음` / **아버지 뒤에 상관들이 있다**: 들뢰즈와 과타리: 지배인, 상관의 부름만 기다리는 제복의 아버지, 하숙인 셋이 차례로 가족 안으로 들어온다. `일부 읽음`
 
@@ -110,9 +110,11 @@
 
 ### 4.4 그레테는 배신했나 (`grete`)
 
+물음은 3장의 "없어져야 해요"라는 결정 하나로 모은다: 배신인가 독립인가.
+
 - **A 배신했다**: 나보코프: 가장 사랑하는 누이가 가구 장면부터 그를 배신한다("betrays him beginning with the furniture scene in the middle of the story"), 3장에서는 분명한 악역("clearly the villain of the piece"), 배신은 "absolute and fatal to Gregor". `일부 읽음`
-- **B 그레테의 변신이다**: 니나 펠리칸 스트라우스, 「Transforming Franz Kafka's Metamorphosis」, 『사인스』 14권 3호(1989): "Grete's role as a woman unfolds as Gregor's life as a man collapses into itself". 청소부와 간호사 노릇에 지친다. "must go" 결정은 독립이지만 "dehumanizes her ethically as it inspires the bloom of her body and confidence". `일부 읽음`. **스트라우스도 윤리의 대가를 말한다**: 한정을 뗄 수 없다.
-- 답: **돌보다 지쳤다**: 코트니 스프래그(보건 연구자, 매사추세츠대 보스턴), 『의료인문학 저널』 43권(2022): 사랑으로 돌보던 그레테가 환자에게서 멀어지는 것을 간병인의 소진으로 읽는다. `일부 읽음` / **그레고르도 같은 뜻이었다**: 작품 속 그레고르 [3].
+- **B 독립으로 가는 문턱이다**: 니나 펠리칸 스트라우스, 「Transforming Franz Kafka's Metamorphosis」, 『사인스』 14권 3호(1989): "Grete's role as a woman unfolds as Gregor's life as a man collapses into itself". 청소부와 간호사 노릇에 지친다. 모질지만 독립된 여자의 영역("an independent, if harsh, sphere of womanhood")으로 들어선다. "must go" 결정은 독립이지만 "dehumanizes her ethically as it inspires the bloom of her body and confidence". `일부 읽음`. **스트라우스도 윤리의 대가를 말한다**: 한정을 뗄 수 없다.
+- 답: **돌보다 지쳤다**: 코트니 스프래그(보건 연구자, 매사추세츠대 보스턴), 『의료인문학 저널』 43권(2022): 사랑으로 돌보던 그레테가, 돌봄이 고되고 고맙다는 말도 없는 일("labor-intensive and thankless")이 되면서 환자에게서 멀어진다("eventual detachment from her patient"). **피로와 소진("caregiver fatigue and burnout")은 바로 다음 문장에서 코로나19 의료진을 두고 한 말이다.** 그레테가 지쳤다고 읽는 것은 거기서 나아간 것이다. `일부 읽음` / **그레고르도 같은 뜻이었다**: 작품 속 그레고르 [3].
 
 ### 4.5 물러난 죽음인가 밀려난 죽음인가 (`death`)
 
@@ -123,7 +125,7 @@
 ### 4.6 마지막 나들이 (`outing`)
 
 - **A 새 삶의 시작이다**: 조켈: 그의 희생이 공동체가 새 삶에 들어서고 '새로운 꿈'을 품게 한다("allows the community to enter upon a new life and entertain 'new dreams'", 494). 식구들은 빚이자 죄(Schuld)에서 벗어나 산다. **한정**: 식구들은 여전히 죄가 있고("remain guilty") 다만 책임을 추궁받지 않는다(496). 비극의 화해다("that of tragedy").
-- **B 산 쪽의 힘이 이겼을 뿐이다**: 로버트슨 58~59쪽. 니체의 "life itself is the will to power"를 끌어와, 식구들도 이익이 위협받으면 폭력을 쓰고 강요할 수 있다("Gregor's family too can be violent and coercive when their interests are threatened"). 그레고르의 존재에서 풀려난 것을 축하하러 나간다("To celebrate their liberation from Gregor's presence"). 카프카는 금욕하는 쪽 편에 선다("Kafka, however, takes the side of the ascetic"). `일부 읽음`
+- **B 산 쪽의 힘이 이겼을 뿐이다**: 로버트슨 58~59쪽. 니체의 "life itself is the will to power"를 끌어와, 식구들도 이익이 위협받으면 폭력을 쓰고 강요할 수 있다("Gregor's family too can be violent and coercive when their interests are threatened"). 그레고르의 존재에서 풀려난 것을 축하하러 나간다("To celebrate their liberation from Gregor's presence"). 카프카는 금욕하는 쪽 편에 선다("Kafka, however, takes the side of the ascetic"). **이 문장은 이 작품만이 아니라 카프카의 여러 작품을 두고 한 일반론이다**(뒤에 굶는 개 이야기가 온다). `일부 읽음`
 - 답: **잘못 쓴 끝이다**: 카프카 일기 1914-01-19: "Großer Widerwillen vor ›Verwandlung‹. Unlesbares Ende. Unvollkommen fast bis in den Grund."(「변신」이 몹시 싫다. 읽을 수 없는 결말. 거의 바탕까지 불완전하다.) 출장으로 방해받지 않았다면 훨씬 나았을 것이라고 이어 쓴다. / **이제 그레테 차례다**: 스트라우스: "It is Grete who will now sell and be sold".
 
 ## 5. 시대와 작가
@@ -133,7 +135,7 @@
 - 집필: 1912년 11월 17일부터 12월 초(클링겐슈타인, encyclopedia.com: 12월 6일까지. 다른 자료는 7일). 모건 도서관: 1912년 11~12월 원고. 페이지에는 "1912년 11월과 12월"로만 쓴다. 일기에 따르면 출장이 글쓰기를 끊었다.
 - 발표: 1915년 10월 잡지 『디 바이센 블레터』, 같은 해 쿠르트 볼프 출판사 단행본(위키백과 영어판, encyclopedia.com).
 - 작품 속 문장: 누이가 첫 두 주 동안 부모 대신 드나들었다("In den ersten vierzehn Tagen konnten es die Eltern nicht über sich bringen, zu ihm hereinzukommen", [2]). 하숙인을 내쫓던 아침 셋은 조금 운 얼굴이다("Alle waren ein wenig verweint", [3]). 아버지는 편지 쓰던 두 사람에게 "Laßt schon endlich die alten Sachen"(지난 일은 이제 그만 놓아둬요)이라고 한다 [3].
-- 삽화 편지(1915-10-25, 출판사에): 벌레 자체는 그릴 수 없고 멀리서도 보여 주면 안 된다. 대신 닫힌 문 앞의 부모와 지배인, 또는 불 켜진 방의 부모와 누이와 어두운 옆방으로 열린 문을 권했다. 바이켄(「Transformation of Criticism」, 1987)이 앞 문장을 인용("The insect itself cannot be depicted. It cannot even be shown from a distance."), 로버트슨 33쪽도 확인. `2차 인용`
+- 삽화 편지(1915-10-25, 출판사에): 벌레 자체는 그릴 수 없고 멀리서도 보여 주면 안 된다. 대신 닫힌 문 앞의 부모와 지배인, 또는 불 켜진 방의 부모와 누이와 어두운 옆방으로 열린 문을 권했다. 바이켄(「Transformation of Criticism」, 1987)이 앞 문장을 인용("The insect itself cannot be depicted. It cannot even be shown from a distance."), 로버트슨 33쪽도 그릴 수 없다는 말을 전한다. 날짜와 대신 권한 두 장면은 카롤리나 빅의 석사 논문(빅토리아대, 2023)이 인용한다: "the parents and the sister in the lighted room, with the door open upon the adjoining room that lies in darkness". `2차 인용`
 - 「아버지에게 드리는 편지」(1919-11): 아버지가 유대인 배우 뢰비를 "in einer schrecklichen Weise … mit Ungeziefer"(끔찍하게도 해충에) 견주었다. 편지 끝에서는 아버지의 입을 빌려, 자기를 벌레의 싸움("Kampf des Ungeziefers", 찌르고 피까지 빠는)으로 비난하게 한다. `일부 읽음`. **이 편지는 소설보다 7년 뒤에 썼다.** 배우 이야기는 소설 앞의 일이지만(뢰비와 가까이 지낸 것은 1911~12년, `미확인`), 소설이 거기서 나왔다고 쓰지 않는다.
 
 ## 6. 얻어갈 것 후보
@@ -164,7 +166,7 @@
 | 꽃무늬 벽지 | [2] "auf der geblümten Tapete" |
 | 흰 머리에 금단추 달린 파란 제복의 아버지, 어머니, 누이 | [2] 끝의 제복과 흰 머리("das … weiße Haar"), [3] 집에서도 제복을 벗지 않는다. 다른 두 사람의 옷과 머리 색은 원문에 없다 |
 | 금빛 액자 속 털모자, 털목도리, 털토시의 여자 | [1] |
-| 바닥을 구르는 작고 붉은 사과 | [2] "Diese kleinen roten Äpfel rollten wie elektrisiert" |
+| 거실 바닥을 구르는 작고 붉은 사과 | [2] 아버지는 거실에서 던졌고 그레고르의 방문은 그 뒤에 열렸다. 그래서 문 안쪽 거실 바닥에 그린다. "Diese kleinen roten Äpfel rollten wie elektrisiert" |
 
 동작: 사과가 바닥을 굴러간다. 사과(2장)와 저녁마다 열린 문(3장)은 같은 때가 아니다. 한 화면에 겹쳐 놓은 것임을 그림 파일에 적는다.
 
@@ -173,7 +175,7 @@
 | 자료 | 상태 |
 |---|---|
 | Franz Kafka, *Die Verwandlung*, Kurt Wolff 1917, Project Gutenberg eBook 22367 (https://www.gutenberg.org/ebooks/22367) | 전체 읽음 |
-| Walter H. Sokel, "From Marx to Myth: The Structure and Function of Self-Alienation in Kafka's *Metamorphosis*," *The Literary Review* (1983), pp. 485–496, 온라인 스캔 | 일부 읽음 |
+| Walter H. Sokel, "From Marx to Myth: The Structure and Function of Self-Alienation in Kafka's *Metamorphosis*," *The Literary Review* (1983), pp. 485–496, 온라인 스캔 (https://padletuploads.blob.core.windows.net/aws/143240394/89c251b2fd84ee0dc7e06d88ed8b9c90/Sokel_Kafak.pdf) | 일부 읽음 |
 | Vladimir Nabokov, *Lectures on Literature* (1980), 카프카 강의 (https://www.litandwriting.umb.edu/engl200/spg09/documents/nabokovonkafka.pdf) | 일부 읽음 |
 | Nina Pelikan Straus, "Transforming Franz Kafka's *Metamorphosis*," *Signs* 14.3 (1989), 651–67, eNotes 재수록 | 일부 읽음 |
 | Kevin W. Sweeney, "Competing Theories of Identity in Kafka's *The Metamorphosis*," *Mosaic* (1990), eNotes 재수록 | 일부 읽음 |
@@ -183,6 +185,7 @@
 | Walter Benjamin, "Franz Kafka" (1934), 독일어 온라인 사본 | 일부 읽음 |
 | Peter Beicken, "Transformation of Criticism" (1987), eNotes 재수록 | 일부 읽음 |
 | Hellmuth Kaiser, "Franz Kafkas Inferno," *Imago* 17 (1931) | 스트라우스와 바이켄이 전한 것 |
+| Carolina Vik, *Creators and Creatures: Visualizing Franz Kafka*, 석사 논문, University of Victoria, 2023 (https://dspace.library.uvic.ca/server/api/core/bitstreams/aec75186-1eab-445d-8e75-dbed597121bf/content) | 일부 읽음 |
 | Courtenay Sprague, "What Matters Most? The Power of Kafka's *Metamorphosis* …," *Journal of Medical Humanities* 43 (2022), 561–584 (https://pmc.ncbi.nlm.nih.gov/articles/PMC8858723/, https://link.springer.com/article/10.1007/s10912-022-09729-2) | 일부 읽음 |
 | 김혜진, 「카프카의 『변신』: 어느 세일즈맨의 기묘한 죽음」 (earticle A296217) | 초록만 읽음. 학술지와 연도 미확인 |
 | Franz Kafka, *Tagebücher*, 1914-01-19 (projekt-gutenberg.org) | 그날 일기 읽음 |

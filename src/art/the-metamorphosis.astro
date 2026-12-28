@@ -1,7 +1,7 @@
 ---
 // 어두운 그레고르의 방에서 열린 문 너머로 본 거실. 저녁마다 문이 열려, 그는 어둠 속에 누워 불 켜진 탁자의 식구들을 본다(3장).
 // 거실의 가스등(2장), 금단추 달린 파란 제복의 아버지(3장에서도 집에서 벗지 않는다), 흰 문과 거기 남은 얼룩(1장 끝), 꽃무늬 벽지(2장, 그레고르의 방), 금빛 액자 속 털모자와 털목도리와 털토시의 여자(1장),
-// 바닥을 구르는 작고 붉은 사과(2장 끝). 사과와 저녁의 문은 때가 다르며, 한 화면에 겹쳐 놓았다. 등과 탁자의 모양은 원문에 없다.
+// 거실 바닥을 구르는 작고 붉은 사과(2장 끝, 거실). 사과와 저녁의 문은 때가 다르며, 한 화면에 겹쳐 놓았다. 등과 탁자의 모양은 원문에 없다.
 // 카프카가 1915년 출판사에 벌레를 그리지 말라고 했으므로 벌레는 그리지 않는다. 동작: 사과가 굴러간다.
 import Layer from '../components/Layer.astro';
 const flowers = Array.from({ length: 9 }, (_, r) => Array.from({ length: 8 }, (_, c) => [-10 + c * 58 + (r % 2) * 29, -6 + r * 46])).flat();
@@ -17,17 +17,22 @@ const flowers = Array.from({ length: 9 }, (_, r) => Array.from({ length: 8 }, (_
 <Layer z={1}>
   <rect x="172" y="126" width="164" height="284" fill="#EADFD2" />
   <rect x="184" y="138" width="140" height="272" fill="#F3D9A0" />
-  <path d="M184 352H324V410H184z" fill="#A9764C" />
+  <path d="M184 344H324V410H184z" fill="#A9764C" />
   <path d="M254 138V188" stroke="#4B3426" stroke-width="4" />
   <path d="M230 206q4-20 24-20t24 20z" fill="#4B3426" />
   <circle cx="254" cy="210" r="9" fill="#FFF6DC" />
   <path d="M236 214h36l34 66h-104z" fill="#FFF1C9" opacity=".75" />
-  <g transform="translate(0 24)">
+  <g transform="translate(0 4)">
     <path d="M206 300q0-22 14-22t14 22v26h-28z" fill="#3F6384" /><path d="M220 292v28" stroke="#E0B84C" stroke-width="3" stroke-dasharray="3 5" /><circle cx="220" cy="268" r="10" fill="#E8D5C2" /><path d="M210 266q2-12 10-12t10 12q-10-6-20 0z" fill="#EEF0EC" />
     <path d="M244 304q0-20 12-20t12 20v22h-24z" fill="#5C4A58" /><circle cx="256" cy="275" r="9" fill="#E8D5C2" /><path d="M247 274q0-12 9-12t9 12q-9-5-18 0z" fill="#8C8178" />
     <path d="M278 306q0-20 12-20t12 20v20h-24z" fill="#8A4B3A" /><circle cx="290" cy="277" r="9" fill="#E8D5C2" /><path d="M280 282q-2-16 10-16t10 16q-4-10-10-10t-10 10z" fill="#4B2A1E" />
     <path d="M194 318H314V328H194z" fill="#6B3F2B" />
     <path d="M202 328h8v42h-8zM298 328h8v42h-8z" fill="#6B3F2B" />
+  </g>
+  <circle cx="306" cy="394" r="9" fill="#A83A2C" /><path d="M306 386q1-4 5-6" stroke="#2B1F1A" stroke-width="2" fill="none" stroke-linecap="round" /><path d="M300 392q1-4 4-4" stroke="#E08A74" stroke-width="2" fill="none" stroke-linecap="round" />
+  <circle cx="240" cy="386" r="8" fill="#A83A2C" /><path d="M240 379q-1-4-4-5" stroke="#2B1F1A" stroke-width="2" fill="none" stroke-linecap="round" />
+  <g class="act roll">
+    <circle cx="200" cy="398" r="9" fill="#B5402F" /><path d="M200 390q1-4 5-6" stroke="#2B1F1A" stroke-width="2" fill="none" stroke-linecap="round" /><path d="M194 396q1-4 4-4" stroke="#E08A74" stroke-width="2" fill="none" stroke-linecap="round" />
   </g>
 </Layer>
 <Layer z={3}>
@@ -46,11 +51,4 @@ const flowers = Array.from({ length: 9 }, (_, r) => Array.from({ length: 8 }, (_
   <path d="M64 203q-2-22 18-22t18 22q-18-8-36 0z" fill="#4B3426" />
   <path d="M60 226q22-14 44 0 6 10-2 16-20-10-40 0-8-6-2-16z" fill="#6B4C39" />
   <rect x="58" y="248" width="48" height="24" rx="12" fill="#2B1F1A" />
-</Layer>
-<Layer z={11}>
-  <circle cx="292" cy="454" r="13" fill="#A83A2C" /><path d="M292 443q1-6 6-9" stroke="#2B1F1A" stroke-width="2.5" fill="none" stroke-linecap="round" /><path d="M284 451q1-6 6-6" stroke="#E08A74" stroke-width="2.5" fill="none" stroke-linecap="round" />
-  <circle cx="60" cy="470" r="13" fill="#A83A2C" /><path d="M60 459q-1-6-6-9" stroke="#2B1F1A" stroke-width="2.5" fill="none" stroke-linecap="round" />
-  <g class="act roll">
-    <circle cx="118" cy="446" r="14" fill="#B5402F" /><path d="M118 434q1-7 7-9" stroke="#2B1F1A" stroke-width="2.5" fill="none" stroke-linecap="round" /><path d="M109 443q1-7 7-7" stroke="#E08A74" stroke-width="2.5" fill="none" stroke-linecap="round" />
-  </g>
 </Layer>
