@@ -1,7 +1,6 @@
 // 준비 중인 작품의 불 꺼진 상자. 순서는 docs/queue.md의 대기와 맞춘다. 작품을 싣는 PR에서 그 작품을 뺀다.
 // shape는 임시 윤곽(400x500 SVG 조각)이다. 실을 때 src/art/<slug>.astro에 근거 있는 장면을 새로 그린다.
 export const upcoming = [
-  { title: '변신', author: '프란츠 카프카', shape: `<ellipse cx="200" cy="300" rx="62" ry="100"/><circle cx="200" cy="190" r="30"/><path d="M140 250L70 210M138 300H60M144 350L76 400M260 250l70-40M262 300h78M256 350l68 50M190 164l-34-50M210 164l34-50" fill="none" stroke="#39435A" stroke-width="10"/>` },
   { title: '라쇼몽', author: '구로사와 아키라', shape: `<path d="M30 190q170-10 170-60 0 50 170 60l-24 34H54zM86 224h26v240H86zM186 224h26v240h-26zM288 224h26v240h-26z"/>` },
   { title: '어둠의 심연', author: '조지프 콘래드', shape: `<path d="M0 330q100-24 200 0t200 0V500H0zM110 320h190l-24 34H140zM170 280h70v40h-70zM196 220h16v60h-16z"/>` },
   { title: '한중록', author: '혜경궁 홍씨', shape: `<path d="M80 210h240v26H80zM96 236h208v160H96zM104 396h30v44h-30zM266 396h30v44h-30z"/>` },
