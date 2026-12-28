@@ -63,6 +63,7 @@
 - 왜 변했는지, 어떤 벌레인지. "저주"나 "벌"이라는 말도 없다.
 - 아버지가 돈 이야기로 거짓말을 했다는 말은 없다. 말하지 않았을 뿐이다.
 - 그가 스스로 굶어 죽기로 정했다는 말은 없다. 사라져야 한다는 생각에 동의했을 뿐이고, 머리는 뜻과 상관없이 떨어진다.
+- 식구들이 그레테에게 돌봄을 맡겼다는 말은 없다. 그레테가 스스로 떠맡았고, 방 청소를 자기 몫으로 지켰다("daß das Aufräumen von Gregors Zimmer ihr vorbehalten blieb").
 - 누이가 그를 죽이자고 한 적은 없다. "없애야 한다"(loswerden, weg)고 했다.
 
 ## 2. 인물
@@ -120,11 +121,11 @@
 
 - **A 스스로 물러났다**: 조켈: "The death of Gregor Samsa is self-imposed in the literal sense that it occurs only after the consent of the 'hero'"; "kills himself simply by his will"(494). 카프카가 약혼 전의 펠리체 바우어에게 쓴 편지: 주인공이 평화롭게, 모두와 화해하고 죽었다(조켈이 인용, 495). `일부 읽음`. 김혜진(서울대), 「카프카의 『변신』: 어느 세일즈맨의 기묘한 죽음」 초록: "아버지의 손을 빌린 자발적 자살의 성격을 지닌다"(학술지·연도 미확인, 초록만 읽음).
 - **B 가족이 밀어냈다**: 스프래그: 식구들의 혐오와 거부가 "his internalization of stigma, depression and premature death"로 이어진다. `일부 읽음`
-- 답: **하나로 못 정한다**: 스위니: "No one theory convincingly explains his end". 죽기로 골랐다, 뜻 없이 죽었다, 관계가 끊겨 말라 죽었다. / **맞는 먹이가 없었다**: 그레고르 [3] 하숙인 저녁 식사 대목.
+- 답: **하나로 못 정한다**: 스위니: "No one theory convincingly explains his end". 죽기로 골랐다, 고른 것이 아니라 벌레의 한살이가 다했다("not conscious choices but the course of the insect's life cycle"), 관계가 끊겨 말라 죽었다. / **맞는 먹이가 없었다**: 그레고르 [3] 하숙인 저녁 식사 대목.
 
 ### 4.6 마지막 나들이 (`outing`)
 
-- **A 새 삶의 시작이다**: 조켈: 그의 희생이 공동체가 새 삶에 들어서고 '새로운 꿈'을 품게 한다("allows the community to enter upon a new life and entertain 'new dreams'", 494). 식구들은 빚이자 죄(Schuld)에서 벗어나 산다. **한정**: 식구들은 여전히 죄가 있고("remain guilty") 다만 책임을 추궁받지 않는다(496). 비극의 화해다("that of tragedy").
+- **A 새 삶의 시작이다**: 조켈: 그의 희생이 공동체가 새 삶에 들어서고 '새로운 꿈'을 품게 한다("allows the community to enter upon a new life and entertain 'new dreams'", 494). 식구들은 빚이자 죄(Schuld)에서 벗어나 산다. 변하기 전에는 일해서 갚았고, 변한 뒤에는 갚으려 하지 않고 제 몸에 담는다("He no longer tries to pay back the Schuld; he incorporates it", 489). **한정**: 식구들은 여전히 죄가 있고("remain guilty") 다만 책임을 추궁받지 않는다(496). 비극의 화해다("that of tragedy").
 - **B 산 쪽의 힘이 이겼을 뿐이다**: 로버트슨 58~59쪽. 니체의 "life itself is the will to power"를 끌어와, 식구들도 이익이 위협받으면 폭력을 쓰고 강요할 수 있다("Gregor's family too can be violent and coercive when their interests are threatened"). 그레고르의 존재에서 풀려난 것을 축하하러 나간다("To celebrate their liberation from Gregor's presence"). 카프카는 금욕하는 쪽 편에 선다("Kafka, however, takes the side of the ascetic"). **이 문장은 이 작품만이 아니라 카프카의 여러 작품을 두고 한 일반론이다**(뒤에 굶는 개 이야기가 온다). `일부 읽음`
 - 답: **잘못 쓴 끝이다**: 카프카 일기 1914-01-19: "Großer Widerwillen vor ›Verwandlung‹. Unlesbares Ende. Unvollkommen fast bis in den Grund."(「변신」이 몹시 싫다. 읽을 수 없는 결말. 거의 바탕까지 불완전하다.) 출장으로 방해받지 않았다면 훨씬 나았을 것이라고 이어 쓴다. / **이제 그레테 차례다**: 스트라우스: "It is Grete who will now sell and be sold".
 
