@@ -97,6 +97,16 @@
 
 ---
 
+### 1회차 검수 뒤에 고친 사실
+- 때와 곳: 제목 자막 "Kyoto, in the twelfth century, when famines and civil wars had devastated the ancient capital."
+- 아내는 찔렀다고 말하지 않는다 [252~254]. 카미르는 아내만 아무 죄도 인정하지 않는다고 본다("the only one of the three characters… who does not admit to any criminal wrong"). 그래서 '셋 다 자기가 죽였다고 한다'고 쓰지 않는다. '아무도 남이 죽였다고 하지 않는다'까지만 쓴다.
+- 나무꾼은 칼 같은 것이 있었느냐는 물음에 "No, sir. Nothing at all."이라고 답한다 [55]. 빼고 말한 것이 아니라 거짓으로 답한 것이다.
+- 나무꾼은 덤불 뒤에서, 산적이 무릎 꿇은 때부터 보았다 [310]. '처음부터'가 아니다.
+- 달아나는 아내에게 산적이 칼을 휘두른다 [371].
+- 평민: "everyone wants to forget unpleasant things, so they make up stories. It's easier that way." [258]
+- 우드는 나무꾼의 이야기를 '진실'로 읽으라는 것은 아니라고 한다("We are not invited to read the woodcutter's story as "the truth"").
+- 마르티네스의 '침묵하는 남'은 재판관이 누구인지에 대한 답이 아니고, 요시모토의 읽기를 받아들인 위에서 한 말이다. 페이지에서 뺐다.
+
 ## 2. 인물
 
 - 나무꾼: 시무라 다카시. 첫 숏부터 끝까지. 아기를 데려간다.
@@ -117,7 +127,7 @@
   - 덧붙임: 스티븐 프린스, Criterion 에세이. "all are distorted in ways that flatter their narrators". 네 이야기 모두를 두고 한 말. 누구 말이 맞는지는 "One cannot tell". `일부 읽음`.
 - **B 저마다 믿는 대로 말했다.** 비평가 노먼 N. 홀랜드, asharperfocus.com. "It is hard to be sure, but each of these three people seems to believe what he or she is saying." "each character is telling what seems to them true, because they need it to be true." 세 사람은 거짓말로 얻을 것이 없다("can gain nothing by their lies"), 도덕이나 형이상학의 진실보다 센 사람의 필요 때문에 비튼다("distort out of sheer human need"). `일부 읽음`. 스스로 독자 반응 비평의 입장이라고 밝힌다.
 - **다른 답**
-  - 도널드 리치, *The Films of Akira Kurosawa*, 72쪽. "There is no shifting of blame. Each pleads guilty." 산적은 죽였다고, 아내는 죽였다고, 남편은 스스로 죽었다고 인정한다. `2차 인용`(카미르 각주 46). 포럼 글은 리치가 죄책감을 진실을 감추는 주된 까닭으로 본다고 전한다(같은 72쪽). 원문은 보지 못함.
+  - 도널드 리치, *The Films of Akira Kurosawa*, 72쪽. "There is no shifting of blame. Each pleads guilty." 산적은 죽였다고, 아내는 죽였다고, 남편은 스스로 죽었다고 인정한다. `2차 인용`(카미르 각주 47(사본에 따라 46)). 포럼 글은 리치가 죄책감을 진실을 감추는 주된 까닭으로 본다고 전한다(같은 72쪽). 원문은 보지 못함.
   - 작품 속 승려: 사람은 약해서 거짓말을 한다 [215].
   - 작품 속 평민: 불쾌한 것은 잊고 싶어서 이야기를 지어낸다 [258].
 
@@ -181,7 +191,7 @@
 - 원작: 아쿠타가와 류노스케, 「덤불 속」(藪の中, 『신초』 1922년 1월호), 「라쇼몽」(1915, 『데이코쿠분가쿠』). 「덤불 속」은 일곱 사람의 말만 늘어놓고, **나무꾼은 주검을 발견한 증언만 한다**. 문도, 비도, 아기도 없다. 출처: 위키백과 두 항목, 영어 대본 뒤에 실린 단편 전문.
 - 각본: 하시모토가 「덤불 속」으로 『雌雄』를 쓰고, 짧아서 「라쇼몽」을 더했다. 구로사와가 고쳐 쓰며 나무꾼의 목격담을 넣었다(일본어 위키백과). 결말의 아기를 누가 먼저 넣었는지는 자료가 엇갈린다(일본어 위키백과 안에서도 하시모토 원고에 버려진 아기 장면이 있었다는 말과 구로사와가 덧붙였다는 말이 함께 있음). **페이지에서는 누가 넣었는지 쓰지 않는다.**
 - 문: 구로사와는 원래 문의 크기를 알 수 없어 절의 문들을 참고했고, 지붕이 온전하면 기둥이 무너질 만큼 커서 지붕을 반만 지었다. 비가 하늘에 묻혀 안 보여서 물에 먹물을 탔다(자서전, e-flux).
-- 점령: 연합군 점령은 1952년 4월 28일에 끝났다(피츠버그대 japanpitt, 위키백과 일치). 그동안 영화 각본과 완성본이 검열을 받았다(위키백과 Civil Censorship Detachment). 구로사와는 처음에 문 둘레에 암시장 같은 노점을 두려 했다(폴 앤더러를 전한 BFI 재스퍼 샤프, 2020·2023; 포럼 글이 전한 요시모토).
+- 점령: 연합군 점령은 1952년 4월 28일에 끝났다(피츠버그대 japanpitt, 위키백과 일치). 점령 초기부터 각본(CIE)과 완성본(CCD)이 검열을 받았다. **영화 내용에 대한 사령부의 영향은 1949년 6월까지이고, 그 뒤는 업계 기구(映画倫理規程管理委員会, Eirin의 앞선 기구)가 맡았다**(제니퍼 코츠, *Visual Histories of Occupation*, 2021, 77·80쪽, `일부 읽음`, https://eprints.whiterose.ac.uk/176865/3/9781350167513.ch-003.pdf ; 영어 위키백과 Eirin). 1949년 6월 뒤에 남은 간섭의 범위는 `미확인`. 구로사와는 처음에 문 둘레에 암시장 같은 노점을 두려 했다(폴 앤더러를 전한 BFI 재스퍼 샤프, 2020·2023; 포럼 글이 전한 요시모토).
 - 개봉: 1950년 8월 25일 제국극장 상영, 26일 개봉. 88분. 1951년 9월 10일 베네치아 영화제 황금사자상. (akirakurosawa.info, 위키백과, EBSCO)
 
 ## 6. 인용 후보
