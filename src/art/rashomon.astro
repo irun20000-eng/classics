@@ -1,0 +1,47 @@
+---
+// 비 내리는 무너진 문(첫 장면과 문 아래 장면들). 반만 남은 지붕과 굵은 기둥(구로사와의 자서전), 큰 현판(숏 24, 407), 쓰러진 기둥(숏 6),
+// 처마에서 쏟아지는 비(숏 211), 문의 널빤지를 뜯어 피운 불(숏 22, 212), 비를 피하는 세 사람(숏 10).
+// 현판의 글자와 문 뒤 풍경은 확인하지 못해 그리지 않는다. 세 사람은 배우를 본뜨지 않은 그림자다. 동작: 비가 그친다(숏 393~395).
+import Layer from '../components/Layer.astro';
+const drops = Array.from({ length: 64 }, (_, i) => [(i * 67) % 440 - 20, (i * 113) % 520 - 30, 22 + (i * 7) % 20]);
+const eaves = Array.from({ length: 13 }, (_, i) => 26 + i * 20);
+---
+<Layer z={-3}>
+  <path d="M-30-30H430V540H-30z" fill="#A9ACA3" />
+  <path d="M-30-30H430V120Q300 96 210 118T-30 104z" fill="#969A91" />
+  <path d="M-30 412H430V540H-30z" fill="#6E736A" />
+</Layer>
+<Layer z={1}>
+  <path d="M70 210h22v204H70zM150 210h22v204h-22zM232 210h22v204h-22z" fill="#5E635A" />
+  <path d="M60 398H350V418H60z" fill="#555A51" />
+</Layer>
+<Layer z={3}>
+  <path d="M8 204Q52 188 74 126H262L272 140 266 152 282 160 274 172 290 182 284 204z" fill="#2B2F2A" />
+  <path d="M82 134L58 196M112 134L98 196M142 134L136 196M172 134L174 196M202 134L212 196M232 134L250 196" stroke="#4F544B" stroke-width="4" />
+  <path d="M66 118H262V130H66z" fill="#1F231F" />
+  <path d="M262 124L330 138M272 166L346 186M284 200H372" stroke="#2B2F2A" stroke-width="9" stroke-linecap="round" />
+  <path d="M20 204H372V222H20z" fill="#3A3F37" />
+  <path d="M136 176H208V232H136z" fill="#D5D6CC" stroke="#1F231F" stroke-width="6" />
+</Layer>
+<Layer z={5}>
+  <path d="M34 222H66V424H34zM282 222H314V424H282z" fill="#3A3F37" />
+  <path d="M42 230V416M290 230V416" stroke="#5E635A" stroke-width="4" />
+  <path d="M26 416H74V430H26zM274 416H322V430H274z" fill="#8B9087" />
+  <path d="M106 414q-2-38 18-46 20 8 20 46z" fill="#23272A" /><circle cx="124" cy="358" r="11" fill="#C9C4B4" />
+  <path d="M112 354q12-16 24 0z" fill="#23272A" />
+  <path d="M158 414q-4-44 16-52 22 8 20 52z" fill="#DCDCD2" /><circle cx="175" cy="352" r="11" fill="#C9C4B4" />
+  <path d="M236 414q-2-34 16-42 22 6 22 42z" fill="#4B4A40" /><circle cx="252" cy="362" r="11" fill="#C9C4B4" />
+  <path d="M202 412l28-7M202 405l28 7" stroke="#1F231F" stroke-width="6" stroke-linecap="round" />
+  <path d="M204 404q-3-15 9-26-1 9 6 13 2-6 0-11 12 12 7 24z" fill="#C98A4B" /><path d="M211 404q-1-8 5-13 5 7 3 13z" fill="#F0D9A6" />
+</Layer>
+<Layer z={7}>
+  <g class="act rain" stroke-linecap="round" fill="none">
+    {drops.map(([x, y, l]) => <path d={`M${x} ${y}l-3 ${l}`} stroke="#30352F" stroke-width="2" opacity=".5" />)}
+    {eaves.map((x) => <path d={`M${x} 224v${150 + (x % 7) * 6}`} stroke="#E4E6DE" stroke-width="2" stroke-dasharray="18 9" opacity=".7" />)}
+  </g>
+</Layer>
+<Layer z={10}>
+  <path d="M212 462L404 436V474L216 498z" fill="#2B2F2A" />
+  <ellipse cx="214" cy="480" rx="11" ry="19" fill="#6E736A" /><ellipse cx="214" cy="480" rx="5" ry="10" fill="#4F544B" />
+  <path d="M240 466L404 444" stroke="#5E635A" stroke-width="3" />
+</Layer>
