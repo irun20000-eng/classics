@@ -163,6 +163,10 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .play .roll{transform:translateX(74px) rotate(350deg)}
 .rain{transition:opacity .9s ease,transform .9s ease-in}
 .play .rain{opacity:0;transform:translateY(46px)}
+.sun{transition:transform .9s cubic-bezier(.4,0,.6,1)}
+.play .sun{transform:translateY(132px)}
+.dusk{opacity:0;transition:opacity .9s}
+.play .dusk{opacity:1}
 
 /* 서재와 작품 사이: 같은 이름(stage-<slug>)의 상자와 무대가 이어진다 */
 @view-transition{navigation:auto}

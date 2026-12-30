@@ -1,0 +1,59 @@
+---
+// 해가 지는 템스강 하구, 닻을 내린 요트 넬리호. 모두 1부 첫머리에 나온다.
+// 흔들림 없는 돛, 뒤쪽의 작은 돛대, 뱃머리의 중역, 뒤 돛대에 기대 책상다리로 앉은 말로, 깔개에 누운 변호사, 화자와 회계사.
+// 멀리 붉고 뾰족한 거룻배의 돛, 빛살 없는 검붉은 해, 상류 하늘에 엎드린 어두운 기운, 진흙 벌 위에 세 다리로 선 등대.
+// 밀물에 매인 배라 뱃머리가 바다(왼쪽)를 보고, 해와 어두운 기운은 상류인 서쪽(오른쪽)에 둔다.
+// 요트의 빛깔과 등대의 세부는 원문에 없어 그림자로만 둔다. 사람은 얼굴 없이 그린다. 동작: 해가 지고 등대와 물가에 불이 켜진다.
+import Layer from '../components/Layer.astro';
+const glints = Array.from({ length: 22 }, (_, i) => [(i * 83) % 420 - 10, 352 + (i * 31) % 130, 18 + (i * 13) % 34]);
+const shore = [[84, 309], [286, 307], [324, 305], [352, 308], [372, 304], [396, 307]];
+---
+<Layer z={-4}>
+  <path d="M-30-30H430V540H-30z" fill="#D8CDB0" />
+  <path d="M430-30H214Q262 60 236 130T300 226Q350 258 430 264z" fill="#A79B82" />
+  <path d="M430 50Q340 74 318 146T368 244L430 256z" fill="#857A66" />
+</Layer>
+<Layer z={-3}>
+  <circle class="act sun" cx="276" cy="226" r="36" fill="#A5472F" />
+</Layer>
+<Layer z={-1}>
+  <path d="M-30 300Q60 306 150 302T300 298 430 294V540H-30z" fill="#6D6552" />
+  <path d="M-30 318H430V540H-30z" fill="#B9AD90" />
+  <path d="M-30 312Q50 308 104 324V330H-30z" fill="#6D6552" />
+  <path d="M30 316L40 262M62 316L52 262M46 316V262" stroke="#3D3A33" stroke-width="4" />
+  <path d="M34 244H58V264H34zM31 240L46 228 61 240z" fill="#3D3A33" />
+</Layer>
+<Layer z={1}>
+  <path d="M118 324V268L144 318zM114 324V282L96 320z" fill="#8E4632" />
+  <path d="M92 322H150L143 331H98z" fill="#3D3A33" />
+</Layer>
+<Layer z={2}>
+  <g class="act dusk">
+    <path d="M-60-60H460V560H-60z" fill="#1B2230" opacity=".5" />
+    <circle cx="46" cy="254" r="30" fill="#F2DFA0" opacity=".35" />
+    <circle cx="46" cy="254" r="9" fill="#FFF3C4" />
+    <path d="M40 332h12l7 66h-26z" fill="#F2DFA0" opacity=".35" />
+    {shore.map(([x, y]) => <circle cx={x} cy={y} r="3" fill="#FFE7A3" />)}
+  </g>
+</Layer>
+<Layer z={3}>
+  {glints.map(([x, y, l]) => <path d={`M${x} ${y}h${l}`} stroke="#EAE2CB" stroke-width="2" opacity=".5" />)}
+</Layer>
+<Layer z={6}>
+  <path d="M176 412V136" stroke="#23262C" stroke-width="6" /><path d="M300 412V262" stroke="#23262C" stroke-width="5" />
+  <path d="M182 160Q190 270 184 372L276 384Q262 262 182 160z" fill="#4A4840" />
+  <path d="M170 152Q160 260 96 384L166 378z" fill="#59564B" />
+  <path d="M304 276Q308 330 305 374L346 380Q336 320 304 276z" fill="#4A4840" />
+  <path d="M96 400L26 384" stroke="#23262C" stroke-width="6" stroke-linecap="round" /><path d="M58 404L18 500" stroke="#23262C" stroke-width="2" />
+  <path d="M50 398H362L344 444Q210 462 92 444z" fill="#23262C" />
+  <path d="M64 408H354" stroke="#6D6552" stroke-width="3" />
+</Layer>
+<Layer z={8}>
+  <g fill="#14171D">
+    <path d="M84 400V366Q84 354 94 354T104 366V400z" /><circle cx="93" cy="345" r="8" />
+    <path d="M122 400Q124 384 146 386L166 392V400z" /><circle cx="120" cy="388" r="8" />
+    <path d="M202 400Q200 372 214 370T228 400z" /><circle cx="214" cy="361" r="8" />
+    <path d="M238 400Q236 374 249 372T262 400z" /><circle cx="248" cy="363" r="8" />
+    <path d="M272 401Q270 392 283 388L282 366Q290 356 298 366L297 388Q312 392 310 401z" /><circle cx="290" cy="351" r="9" />
+  </g>
+</Layer>

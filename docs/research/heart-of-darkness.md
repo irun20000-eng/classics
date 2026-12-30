@@ -62,7 +62,7 @@
 8. 이튿날 떠난다. 말로가 기적을 울려 사람들을 쫓는다. 강가의 여자만 움찔하지 않고 강 위로 맨팔을 뻗는다. 순례자들이 총을 쏘기 시작한다.
 9. 커츠는 서류 뭉치와 사진을 말로에게 맡긴다. 임종 때 "that ivory face"(그 상아 얼굴)에 음침한 자부심, 무자비한 힘, 겁에 질린 공포, 절망이 스친다. "He cried in a whisper at some image, at some vision—he cried out twice, a cry that was no more than a breath: 'The horror! The horror!'"(어떤 형상, 어떤 환영을 향해 속삭임으로 외쳤다. 두 번, 숨결에 지나지 않는 외침이었다. "무섭구나! 무서워!") 지배인의 심부름꾼이 알린다. 커츠 씨가 죽었다고.
 10. 말로도 병으로 죽을 뻔한다. 자기는 마지막에 할 말이 없었을 것 같다고 한다. "He had summed up—he had judged."(그는 요약했고 심판했다.) "It was an affirmation, a moral victory paid for by innumerable defeats, by abominable terrors, by abominable satisfactions. But it was a victory!"(그것은 긍정이었고, 셀 수 없는 패배와 끔찍한 공포와 끔찍한 만족으로 값을 치른 도덕적 승리였다. 그래도 승리였다!) 그래서 커츠에게 끝까지 충실했다고 한다.
-11. **무덤 같은 도시.** 회사 사람이 서류를 요구한다. 말로는 메모를 뜯어낸 보고서를 준다. 사촌은 커츠가 음악가였다고 하고, 기자는 "a splendid leader of an extreme party"(극단적인 당의 훌륭한 지도자)가 되었을 사람이라고 한다. 어느 당이냐는 물음에 "Any party"(아무 당이나). 보고서는 기자에게 간다.
+11. **무덤 같은 도시.** 회사 사람이 서류를 요구한다. 말로가 끝 메모를 뜯어낸 보고서를 내밀자("with the postscriptum torn off") 그는 업신여기며 물리친다. 사촌은 커츠가 음악가였다고 하고, 기자는 "a splendid leader of an extreme party"(극단적인 당의 훌륭한 지도자)가 되었을 사람이라고 한다. 어느 당이냐는 물음에 "Any party"(아무 당이나). 보고서는 기자에게 간다.
 12. **약혼녀.** 죽은 지 1년이 넘은 때, 해 질 녘. 긴 창 셋, "The tall marble fireplace had a cold and monumental whiteness"(높은 대리석 벽난로는 차갑고 기념비처럼 희었다), 석관처럼 번쩍이는 그랜드 피아노. 여자는 상복 차림. 가족이 약혼을 반대했다. 커츠가 떠난 까닭은 상대적인 가난을 견디지 못해서였다고 말로는 짐작한다("his impatience of comparative poverty that drove him out there").
 13. 여자가 팔을 뻗는 몸짓이 강가의 여자와 겹친다("resembling in this gesture another one … stretching bare brown arms over the glitter of the infernal stream"). 마지막 말을 알려 달라고 한다. "to live with"(안고 살아갈 수 있게). 방 안의 어둠이 그 말을 속삭이는 것 같다. 말로: "The last word he pronounced was—your name."(마지막으로 한 말은 당신의 이름이었습니다.) 여자: "I knew it—I was sure!"(알고 있었어요, 확신했어요!)
 14. 말로: "The heavens do not fall for such a trifle."(그런 하찮은 일로 하늘은 무너지지 않는다.) 커츠에게 마땅한 정의를 돌려주었다면 무너졌을까 묻고, "I could not tell her. It would have been too dark—too dark altogether…."(말할 수 없었다. 너무 어두웠을 것이다, 너무나 어두웠을 것이다.)
@@ -104,7 +104,7 @@
 - **B 승리라 부를 수 없다.** 피터 브룩스(Peter Brooks), "An Unreadable Report: Conrad's Heart of Darkness", *Reading for the Plot*, 1984. 아가타 코볼(Agata Kowol)의 논문이 전한 `2차 인용`(2007년 재수록본 121, 123쪽). "Kurtz's final words answer so poorly to all of Marlow's insistence on summing-up as a moment of final articulation of wisdom, truth and sincerity, as affirmation and as moral victory." "pointing to the unsayable dumbness of the heart of darkness and to the impossible end of the perfect narrative plot"(한정: "should perhaps be typed as more than anything else anaphoric").
 - **다른 답, 이언 와트**(Ian Watt), "Heart of Darkness and Nineteenth-Century Thought", *Partisan Review* 45권 1호, 1978, 108~119쪽. `읽음`. 116쪽: "when the dying Kurtz is said to have 'judged' his life, Marlow is surely implying the real existence of the conscience". 119쪽: "Marlow is horrified, and so, just before his end, is Kurtz, to understand what happens to a man who discovers his existential freedom under circumstances which enable him to put into practice the ultimate direction of nineteenth-century thought: to bestow on the individual all those powers and freedoms which had formerly been reserved for God." 요지: 신의 자리에 앉아 본 사람이 그 결과를 알고 놀랐다.
 - **다른 답, 펠릭스 뢰징**(Felix Lösing), *A 'Crisis of Whiteness' in the 'Heart of Darkness'*, transcript, 2020, 20쪽. `발췌`. "The 'horror' that Kurtz expressed before his death was not the violence of the colonisers, but the victory of the 'wilderness' and the corroding boundaries…"(문명과 야만의 경계가 무너지는 것). 백인의 두려움이라는 읽기.
-- 작품의 근거: 임종 얼굴 [3](양쪽), 말로의 긴 해석과 "I like to think" [3](A와 B), 순례자들의 저녁과 심부름꾼의 말 [3](B), 말로가 자기 병과 견줌 [3](A).
+- 작품의 근거: 임종 얼굴 [3](양쪽), 말로의 긴 해석 [3](A와 B). "I like to think my summing-up would not have been a word of careless contempt"는 말로 자신의 마지막 말을 두고 한 말이다, 순례자들의 저녁과 심부름꾼의 말 [3](B), 말로가 자기 병과 견줌 [3](A).
 
 ### Q5 약혼녀에게 한 거짓말은 지킬 만한 것을 지켰나
 
@@ -162,6 +162,7 @@
 - 서쪽의 어두운 기운: "a mournful gloom, brooding motionless".
 - 등대: "The Chapman light-house, a three-legged thing erect on a mud-flat, shone strongly". 세 다리와 불빛만.
 - 낮은 강기슭: "low shores that ran out to sea in vanishing flatness".
+- 방향: "The flood had made"(밀물이 들어와 있다), 중역은 뱃머리에서 바다를 본다. 그래서 뱃머리를 바다 쪽(왼쪽)으로, 서쪽 상류의 어두운 기운과 지는 해를 배 뒤쪽(오른쪽)에 둔다. 등대의 정확한 방향은 원문에 없다.
 - 동작: 해가 가라앉고 등대와 물가에 불이 켜진다("The sun set; the dusk fell on the stream, and lights began to appear along the shore").
 
 ## 7. 확인하지 못한 것
