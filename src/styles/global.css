@@ -164,7 +164,7 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .rain{transition:opacity .9s ease,transform .9s ease-in}
 .play .rain{opacity:0;transform:translateY(46px)}
 .sun{transition:transform .9s cubic-bezier(.4,0,.6,1)}
-.play .sun{transform:translateY(132px)}
+.play .sun{transform:translateY(110px)}
 .dusk{opacity:0;transition:opacity .9s}
 .play .dusk{opacity:1}
 
