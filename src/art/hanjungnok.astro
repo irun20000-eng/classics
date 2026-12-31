@@ -40,7 +40,7 @@ const at = ([x, y, s, d]: number[]) => `translate(${x} ${y}) scale(${s * d} ${s}
   </g>
 </Layer>
 <Layer z={5}>
-  <g class="perch">{[...roof, ...hop].map((b) => <g transform={at(b)}><path d={sit} fill="#15191C" /><path d={belly} fill="#F4F2E8" /></g>)}</g>
+  <g class="perch">{hop.map((b) => <path d="M0 2V12M5 2V12" transform={at(b)} stroke="#15191C" stroke-width="1.6" />)}{[...roof, ...hop].map((b) => <g transform={at(b)}><path d={sit} fill="#15191C" /><path d={belly} fill="#F4F2E8" /></g>)}</g>
   {sky.map((b) => <g transform={at(b)}><path d={wing} fill="#15191C" /><path d={patch} fill="#F4F2E8" /></g>)}
   <g class="act fly">{risen.map((b) => <g transform={at(b)}><path d={wing} fill="#15191C" /><path d={patch} fill="#F4F2E8" /></g>)}</g>
 </Layer>
