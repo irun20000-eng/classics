@@ -167,6 +167,10 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .play .sun{transform:translateY(110px)}
 .dusk{opacity:0;transition:opacity .9s}
 .play .dusk{opacity:1}
+.perch{transition:opacity .4s}
+.play .perch{opacity:0}
+.fly{opacity:0;transform:translate(10px,46px);transition:transform .9s cubic-bezier(.2,.6,.3,1),opacity .4s}
+.play .fly{opacity:1;transform:none}
 
 /* 서재와 작품 사이: 같은 이름(stage-<slug>)의 상자와 무대가 이어진다 */
 @view-transition{navigation:auto}
