@@ -1,0 +1,41 @@
+---
+// 뫼르소가 혼자 돌아온 오후의 해변(1부 6장). 사람과 무기는 그리지 않는다.
+// 바위의 작고 어두운 덩어리와 그것을 두른 눈부신 빛무리, 붉게 보이는 달군 모래, 숨을 몰아쉬는 듯한 잔물결, 수평선의 작은 증기선(검은 얼룩),
+// 모래와 하얗게 바랜 조개껍데기에서 칼처럼 튀는 빛: 모두 1부 6장의 살인 직전 대목에 나온다.
+// 바위와 배의 모양은 원문에 없어 그림자로만 둔다. 샘은 바위 뒤라 보이지 않는다. 그 대목의 해는 두 시간째 멈춰 있으므로 해는 움직이지 않는다. 동작: 바위를 두른 빛무리가 눈을 가릴 만큼 번진다.
+import Layer from '../components/Layer.astro';
+const waves = Array.from({ length: 16 }, (_, i) => [(i * 97) % 430 - 20, 296 + Math.floor(i / 4) * 15, 26 + (i * 11) % 30]);
+const shells = [[70, 420], [168, 452], [236, 404], [330, 470], [40, 480]];
+---
+<Layer z={-4}>
+  <path d="M-30-30H430V540H-30z" fill="#E09A62" />
+  <path d="M-30 190H430V290H-30z" fill="#EBB483" />
+</Layer>
+<Layer z={-3}>
+  <g>
+    <circle cx="132" cy="158" r="62" fill="#F3CFA0" />
+    <circle cx="132" cy="158" r="40" fill="#FFF4DA" />
+  </g>
+</Layer>
+<Layer z={-1}>
+  <path d="M-30 282H430V380H-30z" fill="#5F8792" />
+  {waves.map(([x, y, l]) => <path d={`M${x} ${y}q${l / 4}-5 ${l / 2} 0t${l / 2} 0`} stroke="#DCE6E2" stroke-width="2" fill="none" />)}
+  <path d="M52 282l4-8h26l4 8zM64 274v-9h6v9z" fill="#1B2230" />
+  <path d="M67 262q8-8 18-6t16-5" stroke="#1B2230" stroke-width="2" fill="none" opacity=".5" />
+</Layer>
+<Layer z={2}>
+  <path d="M-30 362Q60 346 170 358T430 340V540H-30z" fill="#F0C79B" />
+  <path d="M-30 372Q60 356 170 368T430 350V540H-30z" fill="#BF5B38" />
+</Layer>
+<Layer z={4}>
+  <ellipse cx="296" cy="338" rx="104" ry="74" fill="#FFF4DA" opacity=".45" />
+  <ellipse cx="296" cy="342" rx="84" ry="58" fill="#FFF4DA" opacity=".6" />
+  <g class="act glare"><ellipse cx="296" cy="338" rx="128" ry="92" fill="#FFF8E6" /></g>
+  <path d="M226 384Q232 340 262 326 284 296 312 312 346 318 356 350 368 366 370 384z" fill="#2E2A33" />
+  <path d="M370 384H226L190 400Q280 408 356 396z" fill="#7C3524" />
+</Layer>
+<Layer z={7}>
+  {shells.map(([x, y]) => (
+    <g transform={`translate(${x} ${y})`}><path d="M0-34L3-3 24 0 3 3 0 20-3 3-24 0-3-3z" fill="#FFF4DA" /><path d="M-9 8Q0-6 9 8z" fill="#EEF0EC" /></g>
+  ))}
+</Layer>
