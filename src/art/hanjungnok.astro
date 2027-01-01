@@ -1,0 +1,49 @@
+---
+// 까치 떼가 경춘전을 에워싼 한낮(3권, 임오년 윤5월 13일. "홀연 까치가 수를 모르게 경춘전을 에워싸고 우니", 때는 오정쯤).
+// 전각은 단층 팔작기와지붕, 정면 일곱 칸, 앞 가운데를 튼 모양: 1834년에 다시 지은 지금 건물을 따랐다. 1762년의 모습은 확인하지 못했다.
+// 뒤주(생김새를 말한 구절이 없다), 사람, 현판의 글자는 그리지 않는다. 동작: 까치가 날아오른다(원문에는 우는 것까지만 있다).
+import Layer from '../components/Layer.astro';
+const bays = Array.from({ length: 8 }, (_, i) => 52 + i * 42);
+const tiles = Array.from({ length: 19 }, (_, i) => 74 + i * 14);
+// 까치 [x, y, 크기, 방향]
+const roof = [[96, 222, .8, 1], [128, 194, .8, -1], [166, 194, .85, 1], [214, 194, .8, 1], [256, 194, .85, -1], [306, 224, .8, -1], [344, 262, .75, -1], [58, 262, .75, 1]];
+const yard = [[56, 440, 1.2, 1], [124, 452, 1.4, -1], [284, 450, 1.4, 1], [350, 438, 1.2, -1]];
+// 마당에서 날아오르는 둘. 휴대폰에서는 지붕이 잘려 이 둘이 동작을 보인다.
+const hop = [[176, 458, 1.1, -1], [232, 446, 1, 1]];
+const sky = [[70, 166, .9, 1], [334, 160, 1, -1], [24, 226, .8, 1], [378, 220, .8, -1]];
+const risen = [[104, 148, .8, -1], [146, 172, .75, 1], [190, 140, .9, 1], [236, 166, .75, -1], [282, 144, .85, -1], [300, 182, .7, 1], [150, 330, 1.1, -1], [262, 312, 1, 1]];
+const sit = 'M-26 6L-6-6Q0-15 9-13L17-10 10-7Q8 2-3 3z', belly = 'M-4-4Q3-6 6-3 2 3-5 2z';
+const wing = 'M-34 4L-8-6-22-30Q-2-26 6-12L17-9 10-6Q6 2-6 3zM2-10Q10-26 24-30 20-14 9-7z', patch = 'M-19-26Q-10-24-6-19L-8-13zM-4-3Q3-5 6-2 1 2-5 2z';
+const at = ([x, y, s, d]: number[]) => `translate(${x} ${y}) scale(${s * d} ${s})`;
+---
+<Layer z={-3}>
+  <path d="M-30-30H430V540H-30z" fill="#A9CBA8" />
+  <path d="M-30 340Q40 270 120 300T260 280T430 310V460H-30z" fill="#7FAE84" />
+</Layer>
+<Layer z={1}>
+  <g transform="translate(0 40)">
+  <path d="M-30 372H430V540H-30z" fill="#D9D3B8" />
+  <path d="M22 356H378V376H22z" fill="#B9B49C" /><path d="M10 374H390V390H10z" fill="#9C9882" />
+  <path d="M160 374H240V404H160zM152 390H248V404H152z" fill="#C9C4AC" />
+  </g>
+</Layer>
+<Layer z={3}>
+  <g transform="translate(0 40)">
+  <path d="M46 250H354V358H46z" fill="#E7E0C8" />
+  <path d="M178 254H220V358H178z" fill="#2C2620" />
+  {bays.slice(0, 7).map((x, i) => i !== 3 && <path d={`M${x + 5} 276h32v72h-32zM${x + 21} 276v72M${x + 5} 294h32M${x + 5} 312h32M${x + 5} 330h32`} fill="#F3EEDC" stroke="#4E7F5C" stroke-width="2" />)}
+  {bays.map((x) => <path d={`M${x - 4} 250h8v108h-8z`} fill="#8C3F30" />)}
+  <path d="M40 238H360V262H40z" fill="#2F6240" />
+  <path d="M14 250Q62 236 92 190L112 162H288L308 190Q338 236 386 250Q200 236 14 250z" fill="#3B4140" />
+  {tiles.map((x) => <path d={`M${200 + (x - 200) * .72} 170L${200 + (x - 200) * 1.18} 239`} stroke="#5A6260" stroke-width="3" />)}
+  <path d="M106 156H294V168H106z" fill="#23282A" /><path d="M110 166L88 204M290 166L312 204" stroke="#23282A" stroke-width="7" stroke-linecap="round" />
+  </g>
+</Layer>
+<Layer z={5}>
+  <g class="perch">{hop.map((b) => <path d="M0 2V12M5 2V12" transform={at(b)} stroke="#15191C" stroke-width="1.6" />)}{[...roof, ...hop].map((b) => <g transform={at(b)}><path d={sit} fill="#15191C" /><path d={belly} fill="#F4F2E8" /></g>)}</g>
+  {sky.map((b) => <g transform={at(b)}><path d={wing} fill="#15191C" /><path d={patch} fill="#F4F2E8" /></g>)}
+  <g class="act fly">{risen.map((b) => <g transform={at(b)}><path d={wing} fill="#15191C" /><path d={patch} fill="#F4F2E8" /></g>)}</g>
+</Layer>
+<Layer z={8}>
+  {yard.map((b) => <g transform={at(b)}><path d="M0 2V12M5 2V12" stroke="#15191C" stroke-width="1.6" /><path d={sit} fill="#15191C" /><path d={belly} fill="#F4F2E8" /></g>)}
+</Layer>
