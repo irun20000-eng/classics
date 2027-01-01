@@ -59,7 +59,7 @@
   - 33쪽: "the words 'to love' are meaningless" / "What we call a feeling is merely the abstract unity and the meaning of discontinuous impressions." / "For him, neither love nor individual loves exist. All that counts is the present and the concrete. He goes to see his mother when he feels like it, and that's that." / 이어서 한 발 물러서는 말: "But he still calls his mother by the tender, childish name of 'Mama,' and he never misses a chance to understand her and identify himself with her."
   - 35쪽: 시지프 신화는 부조리의 생각을, 이 소설은 느낌을 주려 한다. "absurdity means divorce, discrepancy" / 재판은 겪은 현실을 말과 이성으로 다시 짜 맞춘 것이다.
   - 36쪽: "an absurd justice, incapable of ever understanding or even of making contact with the deeds it intends to punish"
-  - 41쪽: "The sentences in The Outsider are islands." 현재완료(복합과거)를 쓴 까닭은 문장 하나하나를 떼어 놓으려는 것. 44쪽: "a classical work, an orderly work, composed about the absurd and against the absurd"
+  - 41쪽: "The sentences in The Outsider are islands." 복합과거를 쓴 까닭은 문장 하나하나를 떼어 놓으려는 것. 44쪽: "a classical work, an orderly work, composed about the absurd and against the absurd"
 - **롤랑 바르트, 「『이방인』, 태양의 소설」(1954년 4월)**. 읽음(전문을 옮긴 교사 블로그). https://bacfrancaisldd2015.over-blog.com/2016/03/barthes-a-propos-de-l-etranger-de-camus.html
   - "Meursault est un être charnellement soumis au Soleil" / "le Soleil est ici expérience si profonde du corps, qu'il en devient destin" / "Il n'y a aucun des trois épisodes du roman (l'enterrement, la plage, le procès), qui ne soit dominé par cette présence du soleil; le feu solaire fonctionne ici avec la rigueur même de la Nécessité antique." / 장례의 해는 끈적이게 하고, 해변의 해는 굳힌다: "il transforme toute matière en métal, la mer en épée, le sable en acier, le geste en meurtre" / 법정의 해는 "un soleil sec, un soleil-poussière"
 - **르네 지라르, 「카뮈의 이방인 재심」(Camus's Stranger Retried, PMLA 79, 1964)**. 원문은 유료라 못 읽음. 2차 인용 둘:
@@ -74,7 +74,7 @@
 - **데이비드 세인트아무어(David Saint-Amour), Underground with Meursault: Myth and Archetype in Camus's L'Etranger, International Fiction Review**. 읽음. https://journals.lib.unb.ca/index.php/IFR/article/download/13245/14328/17953 (권호와 연도는 내려받은 본문에 없음)
   - "Meursault, far from having achieved a dispassionate serenity, is in reality a profoundly troubled man. His consciousness, rather than the transparent surface described by Sartre, is almost opaque." / "it indicates not that Meursault is devoid of feelings, only that he represses them systematically" / 밤샘에서 심판받는 인상: "Beneath his taciturnity Meursault may indeed be accusing himself of abandoning his mother" / '조금은 잘못이 있다': "Behind the 'on' is a 'je'" / 살라마노의 울음에서 어머니를 떠올리고 곧 그 생각에서 돌아선다. 저녁을 굶고 자는 것은 "Perhaps he is even punishing himself" / "Not only are there things about which Meursault does not like to talk, there are things about which he prefers not to think." / 결말: "Meursault is indeed condemned for … repressing love, hate, and remorse" / 함성: "those cries will be the indirect and somewhat perverted expression of their solidarity with him; for in his supposed guilt they see mirrored their own" / 사람들은 그에게서 자기가 미워하는 것을 벌한다(희생양).
 - **코너 크루즈 오브라이언, 『카뮈』(1970)**. 2차 인용: Mangesh Kulkarni, The Ambiguous Fate of a Pied-Noir: Albert Camus and Colonialism, Economic and Political Weekly, 1997-06-28. 읽음. http://aplitmorse.weebly.com/uploads/1/3/4/9/13497129/the_ambiguous_fate_of_a_pied-noir-_albert_camus_and_colonialism.pdf
-  - 23쪽(법정을 아랍인과 프랑스인 사이에 공평하게 그린 것에 대해): "it implicitly denies the colonial reality and sustains the colonial fiction" / 쿨카르니의 요약: 실제로 알제리의 프랑스 법정은 자기에게 칼을 뽑았고 조금 전 다른 유럽인을 찌른 아랍인을 쏜 유럽인에게 사형을 내리지 않았을 것이다.
+  - 23쪽(법정을 아랍인과 프랑스인 사이에 공평하게 그린 것에 대해): "it implicitly denies the colonial reality and sustains the colonial fiction" / 이어서: "The impression of radical rejection and revolt which so many readers have received from the novel is therefore deceptive, because, concealed near its heart, there lies the specific social fiction vital to the status quo". 쿨카르니는 오브라이언이 소설을 "a projection of the 'myth of French Algeria'"로 보라고 권한다고 전한다. / 쿨카르니의 요약: 실제로 알제리의 프랑스 법정은 자기에게 칼을 뽑았고 조금 전 다른 유럽인을 찌른 아랍인을 쏜 유럽인에게 사형을 내리지 않았을 것이다.
   - 25쪽: "the man who is shot has no name" / "the reader does not quite feel that Meursault has killed a man. He has killed an Arab."
 - **망게시 쿨카르니**, 위의 글. 본인의 주장:
   - 카뮈의 이 시기 관심은 고독, 괴로움, 죽음, 세계와의 뜻 있는 관계 같은 실존의 주제였다. 재판정은 부르주아의 자기기만이 드러나는 곳이라는 흔한 읽기를 작품의 논리가 받쳐 준다. 인종의 불의를 덮으려는 시도로 읽는 것은 "both arbitrary and unnecessary". / 오브라이언과 사이드가 본 모순은 이 소설보다 카뮈의 후기 글에 더 맞는다("more true of his later writings"). / 이 소설은 "primarily as a classic fictional statement on the languages of absurdity and the absurdities of language"로 읽는 것이 아직 타당해 보인다("still seems valid"). / 그래도 식민지 비평에 통찰이 아주 없는 것은 아니며 아랍인들의 흐릿한 익명성을 짚은 것은 특히 흥미롭다고 인정한다.
@@ -125,14 +125,14 @@
 
 ## 6. 인용 후보 (페이지에는 여덟 번 안팎)
 
-- [1.1] "J'ai eu un moment l'impression ridicule qu'ils étaient là pour me juger." → 그들이 나를 심판하러 와 있다는 우스운 인상을 잠깐 받았다.
-- [1.6] "C'était le même soleil que le jour où j'avais enterré maman" → 어머니를 묻던 날과 같은 해였다.
-- [1.6] "La gâchette a cédé" → 방아쇠가 굴복했다.
-- [2.1] "Sans doute, j'aimais bien maman, mais cela ne voulait rien dire." → 아마 나는 어머니를 좋아했겠지만, 그것은 아무 뜻도 없었다.
+- [1.1] "J'ai eu un moment l'impression ridicule qu'ils étaient là pour me juger." → 나를 심판하러 와 있다는 우스운 인상(을 잠깐 받았다).
+- [1.6] "C'était le même soleil que le jour où j'avais enterré maman" → 어머니를 묻던 날과 같은 태양이었다.
+- [1.6] "La gâchette a cédé" → 방아쇠가 굴복했다(페이지에는 쓰지 않음).
+- [2.1] "Sans doute, j'aimais bien maman, mais cela ne voulait rien dire." → 아마 나는 어머니를 좋아했겠지만, 그것은 아무 뜻도 없다(간접 화법이라 현재로 옮김).
 - [2.1] "Non, parce que c'est faux." → 아니요, 그건 거짓이니까요.
-- [2.4] "c'était à cause du soleil" → 해 때문이었다.
+- [2.4] "c'était à cause du soleil" → 태양 때문이었다.
 - [2.5] "la tendre indifférence du monde" → 세계의 다정한 무관심.
-- [1.3] "je n'avais pas de raison de ne pas le contenter" → 그를 만족시키지 않을 까닭이 없었다.
+- [1.3] "je n'avais pas de raison de ne pas le contenter" → 그를 만족시키지 않을 이유가 없었다.
 
 ## 7. 색 후보
 
