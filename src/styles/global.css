@@ -173,6 +173,9 @@ details.plot[open] summary span.closed, details.plot:not([open]) summary span.op
 .play .fly{opacity:1;transform:none}
 .glare{opacity:0;transform:scale(.7);transform-origin:center;transition:opacity .9s ease-out,transform .9s ease-out}
 .play .glare{opacity:.85;transform:scale(1.25)}
+.leaf-l,.leaf-r{transform-origin:0 50%;transition:transform .9s cubic-bezier(.5,.05,.2,1)}
+.leaf-r{transform-origin:100% 50%}
+.play .leaf-l,.play .leaf-r{transform:scaleX(.16)}
 
 /* 서재와 작품 사이: 같은 이름(stage-<slug>)의 상자와 무대가 이어진다 */
 @view-transition{navigation:auto}
