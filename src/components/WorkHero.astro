@@ -1,6 +1,7 @@
 ---
 import Prose from './Prose.astro';
 import Scene from './Scene.astro';
+import { yearLabel } from '../lib/year';
 
 interface Props {
   slug: string;
@@ -18,7 +19,7 @@ const { slug, field, title, author, year, country, gist, reason } = Astro.props;
 <header class="wall" data-sec="top">
   <div class="wall-in">
     <h1>{title}</h1>
-    <p class="byline">{author}, {year}년, {country}</p>
+    <p class="byline">{author}, {yearLabel(year)}, {country}</p>
     <p class="gist">{gist}</p>
     <details class="why-yellow" open>
       <summary>이 색인 이유</summary>

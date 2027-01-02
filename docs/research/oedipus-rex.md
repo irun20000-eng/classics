@@ -108,7 +108,7 @@
 - **필립 벨라콧, 2차 인용(녹스·도즈 경유)**: "Oedipus knew the whole truth from the very beginning of the play"(녹스의 요약). 직접 인용: "The relentless clarity of these fourteen lines … is presented to a man who heard Apollo's prophecy at Delphi seventeen years ago and has not forgotten it." 책 Sophocles and Oedipus(1971) 114·124·161쪽. 도즈 41쪽 각주(1964년 논문에 대해): 오이디푸스는 막이 오르기 오래전에 태생을 짐작했을 것이고 죄책감을 안은 채 아무것도 하지 않았다는 주장으로 요약하고, 허구의 인물을 실제 사람처럼 다룬다고 비판. 녹스: "becomes harder to maintain as the play moves on". 벨라콧은 영국의 번역가(펭귄판 그리스 비극)로 알려졌으나 출처 미확인. 페이지에는 '고전극을 연구한'으로만.
 
 ### 3.6 테리 콜리츠 — 실제로 읽음
-"The Riddle of the Text: Sophocles' Oedipus the King", Sydney Studies in English. https://openjournals.library.sydney.edu.au/SSE/article/view/591/560 (권수와 해는 미확인).
+"The Riddle of the Text: Sophocles' Oedipus the King", Sydney Studies in English 32 (2006). https://openjournals.library.sydney.edu.au/SSE/article/view/591/560.
 - **샌더 굿하트, 2차 인용**: "Lēistas Ephaske: Oedipus and Laius' Many Murderers", Diacritics 8.1 (1978). "Goodhart proposes the scandalous possibility that Oedipus may not have killed Laius—or at least that his guilt for the crime is not forensically proven in the play. He argues that the assumption of Oedipus' guilt is made in the face of contrary evidence and represents a reversion to a myth-bound and oracular acceptance of Oedipus' destiny." 핵심 증인에게 '이 사람이냐'를 묻지도 않는다는 데 주목. "the question of Oedipus' guilt remains indeterminate at the end of the play". BMCR 2021.10.44(https://bmcr.brynmawr.edu/2021/2021.10.44/)도 굿하트 등이 흔한 이해가 "is actually based on far shakier testimony than a surface reading might suggest"임을 보였다고 전한다.
 - 맞서는 설명(콜리츠가 이름 없이 "One response"로 전함): "the unexpected arrival of the Corinthian messenger alters the direction of the dramatic narrative so sharply that the final, legalistic proof of Oedipus' guilt of the murder is unnecessary. The murder inquiry has been overtaken by a broader search for Oedipus' identity, so that once it is revealed that he is the child of Laius and Jocasta … spelling out the fact that he also happens to be his father's murderer would seem to be almost redundant, a clumsiness that Sophocles had the artistic tact to avoid."
 - 증인의 겁: 이오카스테의 말(758~763)이 "suggest a possible explanation of the man's prevarications over what happened at the cross-roads: he recognized the new king as the killer of Laius and was afraid. But this raises further problems", "suggestive but not conclusive".
@@ -152,10 +152,10 @@ W. H. Fyfe 옮김, Perseus: https://raw.githubusercontent.com/PerseusDL/canonica
 
 1. **prophecy-unheard 왜 눈앞의 답을 못 알아듣나** — A 작가가 시간을 끌었다(볼테르) / B 말 그대로일 리 없다고 들었다(태플린, 녹스 경유). 답: 마지막 말은 듣지 못했다(녹스) / 처음부터 알고 있었다(벨라콧) / 왕위를 노린 꾀로 들었다(작품 속 오이디푸스, 378~389). 장면: 353~362(양쪽: 분명한 말), 436~439(B), 447~462(A), 771~793(A: 같은 신탁을 떠올리고도 놀라지 않음).
 2. **crossroads 세 갈래 길에서 그는 살인죄를 지었나** — A 목숨을 지킨 것이다(소머스타인) / B 고의로 죽인 것이다(해리스, 소머스타인 경유). 답: 양쪽 다 잘못했다(키토) / 죽은 이가 누구냐에 달렸다(작품 속 오이디푸스, 813~820·842~847). 장면: 800~812, 813, 813~837(아무도 살인 자체를 걱정하지 않음), 228~229와 95~107(신의 판결: B).
-3. **proof 그가 범인이라는 것은 증명되었나** — A 끝내 증명되지 않았다(굿하트, 콜리츠 경유) / B 태생이 밝혀지며 증명됐다(콜리츠가 전하는 반론, 소머스타인). 답: 겁먹은 증인이 수를 속였다(콜리츠가 소개한 설명) / 이야기가 그를 범인으로 만든다(컬러) / 신의 말이 곧 증거다(작품 속 테이레시아스 362·376~377·461~462). 장면: 122~124, 758~763·842~847, 1110~1185.
+3. **proof 정말 그가 라이오스를 죽였나** — A 끝내 증명되지 않았다(굿하트, 콜리츠 경유) / B 태생이 밝혀지며 증명됐다(콜리츠가 전하는 반론, 소머스타인). 답: 겁먹은 증인이 수를 속였다(콜리츠가 소개한 설명) / 이야기가 그를 범인으로 만든다(컬러) / 신의 말이 곧 증거다(작품 속 테이레시아스 362·376~377·461~462). 장면: 122~124, 758~763·842~847, 1110~1185.
 4. **what-ruined-him 무엇이 그를 무너뜨렸나** — A 신들의 뜻이다(프로이트) / B 그 자신의 힘이다(도즈). 답: 뜻 없는 우연이다(월도크) / 정해진 길을 스스로 걸었다(김종환) / 오만이 떨어뜨렸다(합창단 873~879). 장면: 711~714·787~793(A), 1056~1068·1152~1170(B), 924~1042 사자의 우연(월도크, 양쪽).
 5. **self-blinding 왜 제 눈을 찔렀나** — A 세상과 끊으려고(도즈) / B 스스로 벌하려고(소머스타인). 답: 근친상간이 부른 광기다(드브뢰) / 아폴론이 이루었다(작품 속 오이디푸스 1329~1331). 물음을 "벌인가 끊음인가"로 좁힌다. 장면: 1271~1276(B), 1371~1389(A), 1327~1331, 1410~1412.
-6. **last-scene 마지막의 그는 다시 일어섰나** — A 다시 세상으로 올라온다(겔리) / B 제 운명도 쥐지 못한다(매클라우드). 답: 의지는 돌아왔고 다시 막혔다(데이비스) / 죽기 전에는 말할 수 없다(합창단 1528~1530). 장면: 1413~1415·1446~1457(A), 1462~1477(A), 1515~1523(B).
+6. **last-scene 마지막의 그는 꺾인 채 끝나나** — A 다시 세상으로 올라온다(겔리) / B 꺾인 채 남의 손에 놓인다(매클라우드). 답: 의지는 돌아왔고 다시 막혔다(데이비스) / 죽기 전에는 말할 수 없다(합창단 1528~1530). 장면: 1413~1415·1446~1457(A), 1462~1477(A), 1515~1523(B).
 
 도즈는 물음 4와 5의 한쪽, 소머스타인은 2와 5의 한쪽에 선다. 같은 물음의 양쪽에는 서지 않는다(3에서 소머스타인은 B쪽).
 
@@ -166,6 +166,8 @@ W. H. Fyfe 옮김, Perseus: https://raw.githubusercontent.com/PerseusDL/canonica
 - **발** (717~719, 1031~1036): Οἰδί-(부은)+πούς(발). 이름이 발목 상처에서 나왔다는 1036. 소머스타인도 부은 발을 중요하게 봄. 130행의 스핑크스는 「τὸ πρὸς ποσὶ σκοπεῖν」(발 앞의 것을 보라)고 했다(크레온의 말).
 - **기쁜 소식이 뒤집힌다** (911~1072): 아리스토텔레스 11장. 이오카스테의 기도 바로 뒤에 사자가 들어온다.
 - **하루와 문 하나** (438, 1261~1262, 1287~1296, 1429~1431, 1515~1523): 모든 사람이 왕궁 문 앞에서 말한다. 이오카스테가 뛰어 들어간 문, 부서지는 안쪽 문, 열리는 바깥문, 마지막에 그가 들어가는 문. 노트 작성자의 읽기. 공연 재구성은 녹스·태플린 논의 참고.
+- 관객은 이야기를 알고 있었다: 녹스, "Apollo's prophecy was so well known that the audience could not help thinking of it". 태플린도 "The audience interprets him easily".
+- 예언자는 아이(παῖ)에게 데려가 달라고 한다(444). 땅의 더러움 「μίασμα χώρας, ὡς τεθραμμένον χθονὶ ἐν τῇδʼ, ἐλαύνειν」(97~98).
 - **같은 낱말 튀케(우연, 행운)** (977, 1080): 노트 작성자의 읽기.
 
 130행 원문: 「ἡ ποικιλῳδὸς Σφὶγξ τὸ πρὸς ποσὶν σκοπεῖν μεθέντας ἡμᾶς τἀφανῆ προσήγετο」(노래를 꼬는 스핑크스가 드러나지 않은 것은 두고 발 앞의 것을 보게 했다, 130~131).
@@ -193,6 +195,5 @@ W. H. Fyfe 옮김, Perseus: https://raw.githubusercontent.com/PerseusDL/canonica
 
 - 해리스(2010), 키토(1966), 태플린(1978), 매클라우드, 데이비스(1982), 벨라콧(1964·1971), 굿하트(1978), 컬러(1981), 베르낭·비달나케, 월도크(1951), 도(2001·2006)의 원문: 2차 인용으로 밝힘.
 - 겔리 논문의 첫 쪽 밖, 드브뢰와 김종환 논문의 본문(초록만).
-- 콜리츠 글이 실린 권과 해.
 - 초연 연도의 확정(자료마다 다르고 본래 확실하지 않음).
 - 한국어 번역본과의 대조.

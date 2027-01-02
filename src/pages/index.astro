@@ -6,6 +6,7 @@ import Scene from '../components/Scene.astro';
 import { upcoming } from '../data/upcoming';
 import { getVisibleWorks } from '../lib/works';
 import { withBase } from '../lib/url';
+import { yearLabel } from '../lib/year';
 import '../styles/gallery.css';
 
 const works = await getVisibleWorks();
@@ -33,7 +34,7 @@ const gap = Math.min(0.35, 0.9 / Math.max(works.length, 1));
               <Scene slug={work.id} title={work.data.title} field={work.data.color.field} />
             </div>
             <h2>{work.data.title}</h2>
-            <p>{work.data.author}, {work.data.year}년</p>
+            <p>{work.data.author}, {yearLabel(work.data.year)}</p>
             <p>물음 {work.data.questions.length}개</p>
           </a>
         </li>

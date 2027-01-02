@@ -1,0 +1,34 @@
+---
+// 왕궁 문의 빗장이 열리는 순간(1294~1295행. "문의 빗장이 이렇게 열린다"). 문 안은 이오카스테가 목을 맨 집의 어둠이다(1263~1264행).
+// 제단: 왕궁 앞(16행), 아폴론의 것이 가장 가깝다(919행). 그 위의 화환과 향은 이오카스테가 들고 온 것(912~913행). 치웠다는 말은 없다.
+// 기둥, 처마, 계단, 문의 짝 수, 제단과 향로의 모양은 원문에 없어 단순한 그리스식으로 그렸다. 사람은 그리지 않는다. 동작: 문이 열린다.
+import Layer from '../components/Layer.astro';
+const leaves = Array.from({ length: 15 }, (_, i) => (i / 15) * 360);
+---
+<Layer z={-3}>
+  <path d="M-30-30H430V540H-30z" fill="#B48AA8" />
+  <path d="M-30 210Q60 170 150 200T330 186 430 206V420H-30z" fill="#A0769A" />
+</Layer>
+<Layer z={0}>
+  <path d="M34 196H366V420H34z" fill="#D9C3CF" />
+  <path d="M136 232H264V420H136z" fill="#1F1420" />
+  <g class="act dusk"><path d="M136 420L170 366H230L264 420z" fill="#5E2340" opacity=".8" /></g>
+</Layer>
+<Layer z={1}>
+  <g class="act leaf-l"><path d="M138 234H200V420H138z" fill="#6E3A56" /><path d="M146 246H192V318H146zM146 330H192V408H146z" fill="none" stroke="#8E5876" stroke-width="3" /><circle cx="191" cy="326" r="4" fill="#E4CFA0" /></g>
+  <g class="act leaf-r"><path d="M200 234H262V420H200z" fill="#6E3A56" /><path d="M208 246H254V318H208zM208 330H254V408H208z" fill="none" stroke="#8E5876" stroke-width="3" /><circle cx="209" cy="326" r="4" fill="#E4CFA0" /></g>
+  <path class="act perch" d="M172 320H228V332H172z" fill="#2B1926" />
+  <path d="M122 218H278V234H264V420H278V424H264V234H136V420H122z" fill="#F0E2E8" /><path d="M122 234H136V420H122zM264 234H278V420H264z" fill="#F0E2E8" />
+</Layer>
+<Layer z={3}>
+  <path d="M14 196H386V176H14z" fill="#F0E2E8" /><path d="M14 196H386V202H14z" fill="#8E6A82" />
+  <path d="M6 176L200 124 394 176z" fill="#E3D0DA" /><path d="M44 170L200 134 356 170z" fill="#C7A6BA" />
+  {[48, 92, 290, 334].map((x) => <g><path d={`M${x} 214h20l3 206h-26z`} fill="#F0E2E8" /><path d={`M${x + 6} 216l-2 202M${x + 14} 216l2 202`} stroke="#CDB2C2" stroke-width="2" /><path d={`M${x - 6} 202h32v6l-5 7h-22l-5-7z`} fill="#F7EEF2" /></g>)}
+  <path d="M10 420H390V436H10z" fill="#F0E2E8" /><path d="M-6 436H406V454H-6z" fill="#DCC7D2" />
+  <path d="M-30 454H430V540H-30z" fill="#7C5773" />
+</Layer>
+<Layer z={7}>
+  <path d="M56 410H132V424H56z" fill="#F7EEF2" /><path d="M64 424H124V482H64z" fill="#E3D0DA" /><path d="M54 482H134V496H54z" fill="#F7EEF2" />
+  <g transform="translate(94 396)">{leaves.map((a) => <path d="M0-19Q6-25 2-32-6-27 0-19z" transform={`scale(1 .5) rotate(${a})`} fill="#4F6B45" />)}<ellipse rx="21" ry="10" fill="none" stroke="#4F6B45" stroke-width="3" /></g>
+  <path d="M112 410q8 4 14 0l3-9h-20z" fill="#8A5A3C" /><path d="M119 400q-8-14 0-26t-1-28" fill="none" stroke="#F7EEF2" stroke-width="3" stroke-linecap="round" opacity=".8" />
+</Layer>
